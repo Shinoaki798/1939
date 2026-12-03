@@ -138,3 +138,7 @@ Each entry: problem → cause → fix → effect. Material for the "challenges" 
 33. **Hyphens inside a word do not match** (2026-12-03): the matcher treats spaces and hyphens between words as
     the same ("Lend-Lease" = "lend lease") but not a hyphen inside a word, so "black-out curtain" is not found as
     "blackout curtain". Accepted: blackout curtain still has 10 frames; the frequency of such terms is a lower bound.
+34. **Case-insensitive topic matching picked land surveys for Poland** (2026-12-03): the first RQ3 context build
+    reused `crosslingual.hits` / `passage`, which ignore case, so "poles to a stake" (a surveyor's unit) counted as
+    "Poles". -> Both functions take `ignore_case` (default unchanged, so the cross-lingual check is untouched); the RQ3
+    builder matches case-sensitively; rebuilt before freezing.

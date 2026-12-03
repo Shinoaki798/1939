@@ -10,7 +10,7 @@ war_europe,\b(European war|war in Europe|war clouds|danger of war|war scare|Magi
 spain,\b(Franco|Spain|Spanish)\b,\b(Franco|Spanien|spanisch\w*)\b
 low_countries,\b(Holland|Belgium|Netherlands|Switzerland|Sweden|Swiss)\b,\b(Holland|Belgien|Niederlande|Schweiz|Schweden)\b
 balkans,\b(Turkey|Turkish|Balkans?|Rumania|Rumanian|Yugoslavia)\b,\b(T(ü|ue)rkei|Balkan|Rum(ä|ae)nien|Jugoslawien)\b
-fission,\b(uranium|atomic energy|atom smash\w*|cyclotron|split(ting)? the atom)\b,\b(Uran|Atomenergie|Atomzertr(ü|ue)mmerung|Kernspaltung|Atomkern)\w*
+fission,\b(uranium|atomic energy|atom smash\w*|cyclotron|split(ting)? the atom)\b,\b(Uran|Uranium|Urankern\w*|Atomenergie|Atomzertr(ü|ue)mmerung|Kernspaltung|Atomkern\w*|Kernphysik)\b
 germany,\b(Hitler|Nazis?|Reich)\b,\b(F(ü|ue)hrer|Adolf Hitler|Gro(ss|ß)deutsch\w*|Reichskanzler)\b
-air_war,\b(air raids?|bombers?|air force|Royal Air Force|poison gas)\b,\b(Luftwaffe|Bomber|Luftangriff\w*|Giftgas)\b
+air_war,\b(air raids?|bombers?|air force|Royal Air Force|poison gas)\b,\b(Luftkrieg\w*|Bomber|Luftangriff\w*|Fliegerangriff\w*|Giftgas)\b
 league,\b(League of Nations|world peace|peace conference)\b,\b(V(ö|oe)lkerbund|Weltfrieden?)\b
