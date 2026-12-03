@@ -501,3 +501,13 @@ Machines: **5080** = remote RTX 5080 box (Windows 11 + WSL2, SSH alias `gpu`, re
   Then per-byte gaps added to the scorer (3223b5b, labelled as a robustness check added after the first scoring)
   and the five models rescored: primary numbers identical; per byte Transformer C1 2.69, C2 0.66, C3 0.75, C4 0.63.
   Reading in `reports/rq1/README.md`.
+- 2026-12-03 18:30-18:45: branch `eval/rq3`. `probes/rq3_topics.csv` (15), `probes/rq3_propositions.csv` (60),
+  `src/eval/foresight_build.py`, `src/eval/foresight.py`, tests (5 + crosslingual 6 pass on the box). Context build
+  three times before freezing: (1) case-insensitive matching took land surveys ("poles") for Poland; (2) German
+  fission pattern matched Uranus / Uraniborg and air_war matched Luftwaffe sports clubs; (3) final: 168 passages, 4
+  empty cells (fission late August US / DE, League of Nations German June / August). Frozen (topics d2154397704f,
+  propositions 00d6540854bd, contexts 55249f033cc6; commit 32b8676), verified on the box; scored the five models
+  (2,268 prompt x wording x context jobs, a few minutes). Transformer Brier none 0.328, US June 0.328, US Aug 0.320,
+  DE June 0.333, DE Aug 0.333 (chance 0.25); AUC 0.53-0.57, all CIs include 0.5; mean p 0.72 for true and 0.67 for
+  false propositions (yes bias); no context or perspective effect; mid tier better than the KN 5-gram (-0.07 [-0.14,
+  -0.02]); criteria not met. Reading in `reports/rq3/README.md`.

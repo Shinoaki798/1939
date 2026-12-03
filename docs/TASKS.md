@@ -58,8 +58,11 @@ Dates are hard (HANDOFF §4). Rewritten 2026-10-19 for the current plan (no tran
       `src/eval/probe_build.py`, frozen before scoring; five models scored; `reports/rq1/` (README = reading),
       `reports/figures/rq1_class_gaps`. Transformer Δ C1 17.1 > C2 11.3 > C4 8.5 > C3 3.2 bits; criterion 1 not met
       (C3 smallest; per byte C2, C3, C4 level, C1 four times higher); C4 forced choice at chance (52 % post-war).
-- [ ] `probes/rq3_propositions.csv` (≥120, three tiers, US and DE contexts June / late August 1939, three
-      wordings, Gallup figures) and `src/eval/foresight.py` (forced choice, Brier per tier). Freeze first.
+- [x] `probes/rq3_propositions.csv` and `src/eval/foresight.py` (forced choice, Brier per tier). Done 2026-12-03 at
+      the reduced plan (user): 60 propositions (20 per tier, half true, 3 wordings), 15 topics, 168 context passages
+      (`src/eval/foresight_build.py`), no Gallup; frozen before scoring; five models; `reports/rq3/` (README),
+      `reports/figures/rq3_brier`. No foresight: Transformer Brier 0.32-0.33 (chance 0.25; yes bias), AUC 0.55
+      [0.40, 0.70]; contexts and perspectives change nothing measurable; criteria not met.
 - [ ] `src/eval/sanity_caqa.py` (pre-1920 ChroniclingAmericaQA subset).
 - [x] Cross-lingual check for the twin decision (user 2026-10-22), on the finished main model. Criterion
       (agreed 10-22): German -> English priming CI excludes 0 and >= 20 % of English -> English -> twin.

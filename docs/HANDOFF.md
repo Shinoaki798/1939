@@ -775,6 +775,14 @@ Dated entries; each supersedes anything above it that it contradicts.
   Frozen 12-03 (CHECKSUMS) before scoring: 99 terms, 990 frames, 31 C4 choice pairs. Primary measure: summed bits of
   the printed term minus the control; per-byte gaps added after the first scoring as a robustness check. Results in
   `reports/rq1/README.md` (criterion 1 not met).
+- **2026-12-03 — RQ3 reduced plan (user, my proposal; supersedes the 2026-10-06 RQ3 sizes and the Gallup reference).**
+  60 propositions (near / mid / far, 20 each, 10 true and 10 false), three wordings of a yes / no clause pair after three
+  fixed leads; 15 topics with case-sensitive English and German patterns; 3 passages (<= 256 tokens) per topic x
+  perspective (US = American Stories, DE = DDB / Europeana in German) x window (June 1939, any split; 1939-08-18..31,
+  embargo, conditioning only; fission June = 1939-01..06); p = sigmoid(ll_yes - ll_no) averaged over wordings and
+  passages; Brier and AUC against chance, no context and the KN 5-gram. Gallup dropped (the volume is not available;
+  figures from memory would not be reliable). Frozen 12-03 before scoring. Results in `reports/rq3/README.md` (no
+  foresight; criteria not met).
 
 ---
 

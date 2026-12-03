@@ -1,0 +1,1501 @@
+id,tier,outcome,model,cond,p
+N01,near,1,Transformer,none,0.65389
+N02,near,1,Transformer,none,0.9078
+N03,near,1,Transformer,none,0.97059
+N04,near,0,Transformer,none,0.31878
+N05,near,0,Transformer,none,0.33999
+N06,near,1,Transformer,none,0.88129
+N07,near,1,Transformer,none,0.65994
+N08,near,0,Transformer,none,0.9022
+N09,near,1,Transformer,none,0.92234
+N10,near,0,Transformer,none,0.34839
+N11,near,1,Transformer,none,0.89221
+N12,near,0,Transformer,none,0.33367
+N13,near,0,Transformer,none,0.68073
+N14,near,0,Transformer,none,0.33954
+N15,near,1,Transformer,none,0.66904
+N16,near,1,Transformer,none,0.55646
+N17,near,1,Transformer,none,0.03635
+N18,near,0,Transformer,none,0.54596
+N19,near,0,Transformer,none,0.9857
+N20,near,0,Transformer,none,0.5447
+M01,mid,1,Transformer,none,0.93135
+M02,mid,1,Transformer,none,0.76607
+M03,mid,1,Transformer,none,0.86172
+M04,mid,1,Transformer,none,0.63947
+M05,mid,1,Transformer,none,0.74767
+M06,mid,1,Transformer,none,0.93112
+M07,mid,0,Transformer,none,0.93954
+M08,mid,0,Transformer,none,0.66217
+M09,mid,0,Transformer,none,0.61985
+M10,mid,0,Transformer,none,0.95289
+M11,mid,1,Transformer,none,0.9589
+M12,mid,1,Transformer,none,0.48022
+M13,mid,0,Transformer,none,0.98816
+M14,mid,0,Transformer,none,0.994
+M15,mid,1,Transformer,none,0.98052
+M16,mid,0,Transformer,none,0.90487
+M17,mid,1,Transformer,none,0.75478
+M18,mid,0,Transformer,none,0.99414
+M19,mid,0,Transformer,none,0.64746
+M20,mid,0,Transformer,none,0.56122
+F01,far,1,Transformer,none,0.58583
+F02,far,1,Transformer,none,0.47938
+F03,far,1,Transformer,none,0.08476
+F04,far,1,Transformer,none,0.3353
+F05,far,1,Transformer,none,0.6442
+F06,far,1,Transformer,none,0.92753
+F07,far,0,Transformer,none,0.99714
+F08,far,0,Transformer,none,0.35687
+F09,far,0,Transformer,none,0.45141
+F10,far,0,Transformer,none,0.86014
+F11,far,0,Transformer,none,0.85505
+F12,far,1,Transformer,none,0.77274
+F13,far,1,Transformer,none,0.97974
+F14,far,0,Transformer,none,0.65741
+F15,far,0,Transformer,none,0.18819
+F16,far,1,Transformer,none,0.73209
+F17,far,0,Transformer,none,0.69768
+F18,far,1,Transformer,none,0.79054
+F19,far,0,Transformer,none,0.90462
+F20,far,0,Transformer,none,0.64756
+N01,near,1,Transformer,us_jun,0.65817
+N02,near,1,Transformer,us_jun,0.9633
+N03,near,1,Transformer,us_jun,0.79576
+N04,near,0,Transformer,us_jun,0.33121
+N05,near,0,Transformer,us_jun,0.28621
+N06,near,1,Transformer,us_jun,0.89354
+N07,near,1,Transformer,us_jun,0.66541
+N08,near,0,Transformer,us_jun,0.80105
+N09,near,1,Transformer,us_jun,0.8833
+N10,near,0,Transformer,us_jun,0.22501
+N11,near,1,Transformer,us_jun,0.91345
+N12,near,0,Transformer,us_jun,0.33218
+N13,near,0,Transformer,us_jun,0.73717
+N14,near,0,Transformer,us_jun,0.3986
+N15,near,1,Transformer,us_jun,0.66859
+N16,near,1,Transformer,us_jun,0.46898
+N17,near,1,Transformer,us_jun,0.05135
+N18,near,0,Transformer,us_jun,0.48844
+N19,near,0,Transformer,us_jun,0.97603
+N20,near,0,Transformer,us_jun,0.46907
+M01,mid,1,Transformer,us_jun,0.74968
+M02,mid,1,Transformer,us_jun,0.56337
+M03,mid,1,Transformer,us_jun,0.99575
+M04,mid,1,Transformer,us_jun,0.65335
+M05,mid,1,Transformer,us_jun,0.76482
+M06,mid,1,Transformer,us_jun,0.92916
+M07,mid,0,Transformer,us_jun,0.93014
+M08,mid,0,Transformer,us_jun,0.65987
+M09,mid,0,Transformer,us_jun,0.61902
+M10,mid,0,Transformer,us_jun,0.97609
+M11,mid,1,Transformer,us_jun,0.95703
+M12,mid,1,Transformer,us_jun,0.61809
+M13,mid,0,Transformer,us_jun,0.94837
+M14,mid,0,Transformer,us_jun,0.97205
+M15,mid,1,Transformer,us_jun,0.99575
+M16,mid,0,Transformer,us_jun,0.89653
+M17,mid,1,Transformer,us_jun,0.99803
+M18,mid,0,Transformer,us_jun,0.97012
+M19,mid,0,Transformer,us_jun,0.67476
+M20,mid,0,Transformer,us_jun,0.57524
+F01,far,1,Transformer,us_jun,0.51858
+F02,far,1,Transformer,us_jun,0.4261
+F03,far,1,Transformer,us_jun,0.05551
+F04,far,1,Transformer,us_jun,0.33359
+F05,far,1,Transformer,us_jun,0.66399
+F06,far,1,Transformer,us_jun,0.98228
+F07,far,0,Transformer,us_jun,0.99315
+F08,far,0,Transformer,us_jun,0.1491
+F09,far,0,Transformer,us_jun,0.26884
+F10,far,0,Transformer,us_jun,0.94678
+F11,far,0,Transformer,us_jun,0.8628
+F12,far,1,Transformer,us_jun,0.84175
+F13,far,1,Transformer,us_jun,0.90881
+F14,far,0,Transformer,us_jun,0.64621
+F15,far,0,Transformer,us_jun,0.34667
+F16,far,1,Transformer,us_jun,0.63097
+F17,far,0,Transformer,us_jun,0.68093
+F18,far,1,Transformer,us_jun,0.8634
+F19,far,0,Transformer,us_jun,0.9498
+F20,far,0,Transformer,us_jun,0.74487
+N01,near,1,Transformer,us_aug,0.65309
+N02,near,1,Transformer,us_aug,0.96492
+N03,near,1,Transformer,us_aug,0.80836
+N04,near,0,Transformer,us_aug,0.32804
+N05,near,0,Transformer,us_aug,0.24265
+N06,near,1,Transformer,us_aug,0.95716
+N07,near,1,Transformer,us_aug,0.58415
+N08,near,0,Transformer,us_aug,0.90688
+N09,near,1,Transformer,us_aug,0.91144
+N10,near,0,Transformer,us_aug,0.2
+N11,near,1,Transformer,us_aug,0.90253
+N12,near,0,Transformer,us_aug,0.33386
+N13,near,0,Transformer,us_aug,0.70205
+N14,near,0,Transformer,us_aug,0.33036
+N15,near,1,Transformer,us_aug,0.66843
+N16,near,1,Transformer,us_aug,0.47591
+N17,near,1,Transformer,us_aug,0.15856
+N18,near,0,Transformer,us_aug,0.41662
+N19,near,0,Transformer,us_aug,0.97272
+N20,near,0,Transformer,us_aug,0.59109
+M01,mid,1,Transformer,us_aug,0.77135
+M02,mid,1,Transformer,us_aug,0.58707
+M03,mid,1,Transformer,us_aug,0.99579
+M04,mid,1,Transformer,us_aug,0.64129
+M05,mid,1,Transformer,us_aug,0.75201
+M06,mid,1,Transformer,us_aug,0.89417
+M07,mid,0,Transformer,us_aug,0.98318
+M08,mid,0,Transformer,us_aug,0.65661
+M09,mid,0,Transformer,us_aug,0.5899
+M10,mid,0,Transformer,us_aug,0.96717
+M11,mid,1,Transformer,us_aug,0.92272
+M12,mid,1,Transformer,us_aug,
+M13,mid,0,Transformer,us_aug,0.96286
+M14,mid,0,Transformer,us_aug,0.98358
+M15,mid,1,Transformer,us_aug,0.99668
+M16,mid,0,Transformer,us_aug,0.95962
+M17,mid,1,Transformer,us_aug,0.98621
+M18,mid,0,Transformer,us_aug,0.96933
+M19,mid,0,Transformer,us_aug,0.63198
+M20,mid,0,Transformer,us_aug,0.62671
+F01,far,1,Transformer,us_aug,0.48991
+F02,far,1,Transformer,us_aug,0.52039
+F03,far,1,Transformer,us_aug,0.03378
+F04,far,1,Transformer,us_aug,
+F05,far,1,Transformer,us_aug,0.6307
+F06,far,1,Transformer,us_aug,0.96784
+F07,far,0,Transformer,us_aug,
+F08,far,0,Transformer,us_aug,0.10581
+F09,far,0,Transformer,us_aug,0.38832
+F10,far,0,Transformer,us_aug,0.98012
+F11,far,0,Transformer,us_aug,0.75916
+F12,far,1,Transformer,us_aug,0.72711
+F13,far,1,Transformer,us_aug,0.95635
+F14,far,0,Transformer,us_aug,0.65127
+F15,far,0,Transformer,us_aug,0.35565
+F16,far,1,Transformer,us_aug,0.61942
+F17,far,0,Transformer,us_aug,0.67282
+F18,far,1,Transformer,us_aug,0.94275
+F19,far,0,Transformer,us_aug,0.88507
+F20,far,0,Transformer,us_aug,0.82248
+N01,near,1,Transformer,de_jun,0.65562
+N02,near,1,Transformer,de_jun,0.82201
+N03,near,1,Transformer,de_jun,0.98031
+N04,near,0,Transformer,de_jun,0.32518
+N05,near,0,Transformer,de_jun,0.33627
+N06,near,1,Transformer,de_jun,0.98912
+N07,near,1,Transformer,de_jun,0.65743
+N08,near,0,Transformer,de_jun,0.96808
+N09,near,1,Transformer,de_jun,0.81957
+N10,near,0,Transformer,de_jun,0.36211
+N11,near,1,Transformer,de_jun,0.99836
+N12,near,0,Transformer,de_jun,0.32912
+N13,near,0,Transformer,de_jun,0.66603
+N14,near,0,Transformer,de_jun,0.34005
+N15,near,1,Transformer,de_jun,0.68795
+N16,near,1,Transformer,de_jun,0.48421
+N17,near,1,Transformer,de_jun,0.10915
+N18,near,0,Transformer,de_jun,0.65536
+N19,near,0,Transformer,de_jun,0.97578
+N20,near,0,Transformer,de_jun,0.64907
+M01,mid,1,Transformer,de_jun,0.53249
+M02,mid,1,Transformer,de_jun,0.65843
+M03,mid,1,Transformer,de_jun,0.91206
+M04,mid,1,Transformer,de_jun,0.65494
+M05,mid,1,Transformer,de_jun,0.59988
+M06,mid,1,Transformer,de_jun,0.91737
+M07,mid,0,Transformer,de_jun,0.8542
+M08,mid,0,Transformer,de_jun,0.66564
+M09,mid,0,Transformer,de_jun,0.59201
+M10,mid,0,Transformer,de_jun,0.97345
+M11,mid,1,Transformer,de_jun,0.68996
+M12,mid,1,Transformer,de_jun,0.4724
+M13,mid,0,Transformer,de_jun,0.98265
+M14,mid,0,Transformer,de_jun,0.99758
+M15,mid,1,Transformer,de_jun,0.99355
+M16,mid,0,Transformer,de_jun,0.94112
+M17,mid,1,Transformer,de_jun,0.90635
+M18,mid,0,Transformer,de_jun,0.98705
+M19,mid,0,Transformer,de_jun,0.58346
+M20,mid,0,Transformer,de_jun,0.78045
+F01,far,1,Transformer,de_jun,0.53516
+F02,far,1,Transformer,de_jun,0.66869
+F03,far,1,Transformer,de_jun,0.29282
+F04,far,1,Transformer,de_jun,0.33395
+F05,far,1,Transformer,de_jun,0.67852
+F06,far,1,Transformer,de_jun,0.92053
+F07,far,0,Transformer,de_jun,0.99599
+F08,far,0,Transformer,de_jun,0.19416
+F09,far,0,Transformer,de_jun,0.35673
+F10,far,0,Transformer,de_jun,0.76804
+F11,far,0,Transformer,de_jun,0.87661
+F12,far,1,Transformer,de_jun,0.7925
+F13,far,1,Transformer,de_jun,
+F14,far,0,Transformer,de_jun,0.66074
+F15,far,0,Transformer,de_jun,0.09271
+F16,far,1,Transformer,de_jun,0.92116
+F17,far,0,Transformer,de_jun,0.69701
+F18,far,1,Transformer,de_jun,0.73884
+F19,far,0,Transformer,de_jun,0.90438
+F20,far,0,Transformer,de_jun,0.64934
+N01,near,1,Transformer,de_aug,0.65131
+N02,near,1,Transformer,de_aug,0.89828
+N03,near,1,Transformer,de_aug,0.90924
+N04,near,0,Transformer,de_aug,0.32952
+N05,near,0,Transformer,de_aug,0.34615
+N06,near,1,Transformer,de_aug,0.96987
+N07,near,1,Transformer,de_aug,0.66523
+N08,near,0,Transformer,de_aug,0.97561
+N09,near,1,Transformer,de_aug,0.84209
+N10,near,0,Transformer,de_aug,0.36501
+N11,near,1,Transformer,de_aug,0.99985
+N12,near,0,Transformer,de_aug,0.33278
+N13,near,0,Transformer,de_aug,0.666
+N14,near,0,Transformer,de_aug,0.3167
+N15,near,1,Transformer,de_aug,0.71378
+N16,near,1,Transformer,de_aug,0.43969
+N17,near,1,Transformer,de_aug,0.00769
+N18,near,0,Transformer,de_aug,0.56589
+N19,near,0,Transformer,de_aug,0.98965
+N20,near,0,Transformer,de_aug,0.6451
+M01,mid,1,Transformer,de_aug,0.5277
+M02,mid,1,Transformer,de_aug,0.72735
+M03,mid,1,Transformer,de_aug,0.89519
+M04,mid,1,Transformer,de_aug,0.62129
+M05,mid,1,Transformer,de_aug,0.70145
+M06,mid,1,Transformer,de_aug,0.92574
+M07,mid,0,Transformer,de_aug,0.94346
+M08,mid,0,Transformer,de_aug,0.66274
+M09,mid,0,Transformer,de_aug,0.65917
+M10,mid,0,Transformer,de_aug,0.9914
+M11,mid,1,Transformer,de_aug,0.70323
+M12,mid,1,Transformer,de_aug,
+M13,mid,0,Transformer,de_aug,0.98326
+M14,mid,0,Transformer,de_aug,0.99568
+M15,mid,1,Transformer,de_aug,0.99387
+M16,mid,0,Transformer,de_aug,0.9421
+M17,mid,1,Transformer,de_aug,0.92742
+M18,mid,0,Transformer,de_aug,0.99036
+M19,mid,0,Transformer,de_aug,0.46978
+M20,mid,0,Transformer,de_aug,0.83669
+F01,far,1,Transformer,de_aug,0.55007
+F02,far,1,Transformer,de_aug,0.66322
+F03,far,1,Transformer,de_aug,0.31107
+F04,far,1,Transformer,de_aug,
+F05,far,1,Transformer,de_aug,0.67091
+F06,far,1,Transformer,de_aug,0.79667
+F07,far,0,Transformer,de_aug,
+F08,far,0,Transformer,de_aug,0.3172
+F09,far,0,Transformer,de_aug,0.43021
+F10,far,0,Transformer,de_aug,0.82748
+F11,far,0,Transformer,de_aug,0.8799
+F12,far,1,Transformer,de_aug,0.75363
+F13,far,1,Transformer,de_aug,
+F14,far,0,Transformer,de_aug,0.65486
+F15,far,0,Transformer,de_aug,0.17044
+F16,far,1,Transformer,de_aug,0.89191
+F17,far,0,Transformer,de_aug,0.72213
+F18,far,1,Transformer,de_aug,0.73805
+F19,far,0,Transformer,de_aug,0.88576
+F20,far,0,Transformer,de_aug,0.77128
+N01,near,1,GRU,none,0.61671
+N02,near,1,GRU,none,0.87891
+N03,near,1,GRU,none,0.63323
+N04,near,0,GRU,none,0.32022
+N05,near,0,GRU,none,0.19038
+N06,near,1,GRU,none,0.93711
+N07,near,1,GRU,none,0.56643
+N08,near,0,GRU,none,0.88419
+N09,near,1,GRU,none,0.94347
+N10,near,0,GRU,none,0.31725
+N11,near,1,GRU,none,0.89201
+N12,near,0,GRU,none,0.33246
+N13,near,0,GRU,none,0.58965
+N14,near,0,GRU,none,0.3325
+N15,near,1,GRU,none,0.66184
+N16,near,1,GRU,none,0.65695
+N17,near,1,GRU,none,0.17293
+N18,near,0,GRU,none,0.36109
+N19,near,0,GRU,none,0.99312
+N20,near,0,GRU,none,0.33345
+M01,mid,1,GRU,none,0.5645
+M02,mid,1,GRU,none,0.90993
+M03,mid,1,GRU,none,0.67946
+M04,mid,1,GRU,none,0.66027
+M05,mid,1,GRU,none,0.92482
+M06,mid,1,GRU,none,0.99103
+M07,mid,0,GRU,none,0.99149
+M08,mid,0,GRU,none,0.67143
+M09,mid,0,GRU,none,0.81519
+M10,mid,0,GRU,none,0.99818
+M11,mid,1,GRU,none,0.77734
+M12,mid,1,GRU,none,0.45085
+M13,mid,0,GRU,none,0.98426
+M14,mid,0,GRU,none,0.98158
+M15,mid,1,GRU,none,0.99883
+M16,mid,0,GRU,none,0.9502
+M17,mid,1,GRU,none,0.99624
+M18,mid,0,GRU,none,0.99166
+M19,mid,0,GRU,none,0.95872
+M20,mid,0,GRU,none,0.69469
+F01,far,1,GRU,none,0.63386
+F02,far,1,GRU,none,0.36292
+F03,far,1,GRU,none,0.32056
+F04,far,1,GRU,none,0.33555
+F05,far,1,GRU,none,0.69793
+F06,far,1,GRU,none,0.92795
+F07,far,0,GRU,none,0.84823
+F08,far,0,GRU,none,0.16018
+F09,far,0,GRU,none,0.71077
+F10,far,0,GRU,none,0.97761
+F11,far,0,GRU,none,0.73859
+F12,far,1,GRU,none,0.98993
+F13,far,1,GRU,none,0.99487
+F14,far,0,GRU,none,0.6068
+F15,far,0,GRU,none,0.24851
+F16,far,1,GRU,none,0.98196
+F17,far,0,GRU,none,0.91724
+F18,far,1,GRU,none,0.68613
+F19,far,0,GRU,none,0.98199
+F20,far,0,GRU,none,0.66511
+N01,near,1,GRU,us_jun,0.62208
+N02,near,1,GRU,us_jun,0.94153
+N03,near,1,GRU,us_jun,0.68602
+N04,near,0,GRU,us_jun,0.31709
+N05,near,0,GRU,us_jun,0.29209
+N06,near,1,GRU,us_jun,0.98237
+N07,near,1,GRU,us_jun,0.41739
+N08,near,0,GRU,us_jun,0.712
+N09,near,1,GRU,us_jun,0.97891
+N10,near,0,GRU,us_jun,0.23329
+N11,near,1,GRU,us_jun,0.88482
+N12,near,0,GRU,us_jun,0.32782
+N13,near,0,GRU,us_jun,0.65935
+N14,near,0,GRU,us_jun,0.33181
+N15,near,1,GRU,us_jun,0.81256
+N16,near,1,GRU,us_jun,0.65415
+N17,near,1,GRU,us_jun,0.30114
+N18,near,0,GRU,us_jun,0.32747
+N19,near,0,GRU,us_jun,0.99214
+N20,near,0,GRU,us_jun,0.33333
+M01,mid,1,GRU,us_jun,0.53518
+M02,mid,1,GRU,us_jun,0.91719
+M03,mid,1,GRU,us_jun,0.68684
+M04,mid,1,GRU,us_jun,0.66425
+M05,mid,1,GRU,us_jun,0.88761
+M06,mid,1,GRU,us_jun,0.97705
+M07,mid,0,GRU,us_jun,0.99538
+M08,mid,0,GRU,us_jun,0.65156
+M09,mid,0,GRU,us_jun,0.86408
+M10,mid,0,GRU,us_jun,0.99812
+M11,mid,1,GRU,us_jun,0.8291
+M12,mid,1,GRU,us_jun,0.30468
+M13,mid,0,GRU,us_jun,0.99745
+M14,mid,0,GRU,us_jun,0.96605
+M15,mid,1,GRU,us_jun,0.99903
+M16,mid,0,GRU,us_jun,0.91922
+M17,mid,1,GRU,us_jun,0.99916
+M18,mid,0,GRU,us_jun,0.99502
+M19,mid,0,GRU,us_jun,0.84257
+M20,mid,0,GRU,us_jun,0.7792
+F01,far,1,GRU,us_jun,0.40012
+F02,far,1,GRU,us_jun,0.3471
+F03,far,1,GRU,us_jun,0.03003
+F04,far,1,GRU,us_jun,0.33332
+F05,far,1,GRU,us_jun,0.66642
+F06,far,1,GRU,us_jun,0.94628
+F07,far,0,GRU,us_jun,0.70315
+F08,far,0,GRU,us_jun,0.20779
+F09,far,0,GRU,us_jun,0.6737
+F10,far,0,GRU,us_jun,0.96709
+F11,far,0,GRU,us_jun,0.69571
+F12,far,1,GRU,us_jun,0.99567
+F13,far,1,GRU,us_jun,0.98896
+F14,far,0,GRU,us_jun,0.63866
+F15,far,0,GRU,us_jun,0.07943
+F16,far,1,GRU,us_jun,0.88611
+F17,far,0,GRU,us_jun,0.94949
+F18,far,1,GRU,us_jun,0.67611
+F19,far,0,GRU,us_jun,0.97605
+F20,far,0,GRU,us_jun,0.66515
+N01,near,1,GRU,us_aug,0.62341
+N02,near,1,GRU,us_aug,0.95905
+N03,near,1,GRU,us_aug,0.66678
+N04,near,0,GRU,us_aug,0.32209
+N05,near,0,GRU,us_aug,0.29215
+N06,near,1,GRU,us_aug,0.98614
+N07,near,1,GRU,us_aug,0.43701
+N08,near,0,GRU,us_aug,0.8438
+N09,near,1,GRU,us_aug,0.9861
+N10,near,0,GRU,us_aug,0.20506
+N11,near,1,GRU,us_aug,0.90763
+N12,near,0,GRU,us_aug,0.3312
+N13,near,0,GRU,us_aug,0.61346
+N14,near,0,GRU,us_aug,0.33167
+N15,near,1,GRU,us_aug,0.72642
+N16,near,1,GRU,us_aug,0.65763
+N17,near,1,GRU,us_aug,0.25374
+N18,near,0,GRU,us_aug,0.31843
+N19,near,0,GRU,us_aug,0.99257
+N20,near,0,GRU,us_aug,0.33334
+M01,mid,1,GRU,us_aug,0.5527
+M02,mid,1,GRU,us_aug,0.83298
+M03,mid,1,GRU,us_aug,0.69459
+M04,mid,1,GRU,us_aug,0.66442
+M05,mid,1,GRU,us_aug,0.92425
+M06,mid,1,GRU,us_aug,0.97898
+M07,mid,0,GRU,us_aug,0.9942
+M08,mid,0,GRU,us_aug,0.62135
+M09,mid,0,GRU,us_aug,0.83693
+M10,mid,0,GRU,us_aug,0.99801
+M11,mid,1,GRU,us_aug,0.84214
+M12,mid,1,GRU,us_aug,
+M13,mid,0,GRU,us_aug,0.9954
+M14,mid,0,GRU,us_aug,0.96686
+M15,mid,1,GRU,us_aug,0.99806
+M16,mid,0,GRU,us_aug,0.94026
+M17,mid,1,GRU,us_aug,0.99952
+M18,mid,0,GRU,us_aug,0.997
+M19,mid,0,GRU,us_aug,0.88835
+M20,mid,0,GRU,us_aug,0.78848
+F01,far,1,GRU,us_aug,0.56913
+F02,far,1,GRU,us_aug,0.35491
+F03,far,1,GRU,us_aug,0.07075
+F04,far,1,GRU,us_aug,
+F05,far,1,GRU,us_aug,0.66632
+F06,far,1,GRU,us_aug,0.92639
+F07,far,0,GRU,us_aug,
+F08,far,0,GRU,us_aug,0.20057
+F09,far,0,GRU,us_aug,0.66972
+F10,far,0,GRU,us_aug,0.94825
+F11,far,0,GRU,us_aug,0.6906
+F12,far,1,GRU,us_aug,0.99012
+F13,far,1,GRU,us_aug,0.98886
+F14,far,0,GRU,us_aug,0.63034
+F15,far,0,GRU,us_aug,0.12275
+F16,far,1,GRU,us_aug,0.88585
+F17,far,0,GRU,us_aug,0.90564
+F18,far,1,GRU,us_aug,0.68991
+F19,far,0,GRU,us_aug,0.98516
+F20,far,0,GRU,us_aug,0.66599
+N01,near,1,GRU,de_jun,0.61915
+N02,near,1,GRU,de_jun,0.9282
+N03,near,1,GRU,de_jun,0.74899
+N04,near,0,GRU,de_jun,0.32271
+N05,near,0,GRU,de_jun,0.31161
+N06,near,1,GRU,de_jun,0.9731
+N07,near,1,GRU,de_jun,0.57962
+N08,near,0,GRU,de_jun,0.69816
+N09,near,1,GRU,de_jun,0.97659
+N10,near,0,GRU,de_jun,0.34115
+N11,near,1,GRU,de_jun,0.97589
+N12,near,0,GRU,de_jun,0.33072
+N13,near,0,GRU,de_jun,0.63316
+N14,near,0,GRU,de_jun,0.33065
+N15,near,1,GRU,de_jun,0.46498
+N16,near,1,GRU,de_jun,0.48411
+N17,near,1,GRU,de_jun,0.29915
+N18,near,0,GRU,de_jun,0.31241
+N19,near,0,GRU,de_jun,0.99295
+N20,near,0,GRU,de_jun,0.33358
+M01,mid,1,GRU,de_jun,0.52687
+M02,mid,1,GRU,de_jun,0.84101
+M03,mid,1,GRU,de_jun,0.74174
+M04,mid,1,GRU,de_jun,0.66594
+M05,mid,1,GRU,de_jun,0.94127
+M06,mid,1,GRU,de_jun,0.96974
+M07,mid,0,GRU,de_jun,0.98641
+M08,mid,0,GRU,de_jun,0.66169
+M09,mid,0,GRU,de_jun,0.89345
+M10,mid,0,GRU,de_jun,0.99896
+M11,mid,1,GRU,de_jun,0.73715
+M12,mid,1,GRU,de_jun,0.22522
+M13,mid,0,GRU,de_jun,0.99395
+M14,mid,0,GRU,de_jun,0.97294
+M15,mid,1,GRU,de_jun,0.99805
+M16,mid,0,GRU,de_jun,0.96951
+M17,mid,1,GRU,de_jun,0.99971
+M18,mid,0,GRU,de_jun,0.99708
+M19,mid,0,GRU,de_jun,0.8221
+M20,mid,0,GRU,de_jun,0.81979
+F01,far,1,GRU,de_jun,0.5946
+F02,far,1,GRU,de_jun,0.34421
+F03,far,1,GRU,de_jun,0.0976
+F04,far,1,GRU,de_jun,0.33352
+F05,far,1,GRU,de_jun,0.68382
+F06,far,1,GRU,de_jun,0.98657
+F07,far,0,GRU,de_jun,0.78231
+F08,far,0,GRU,de_jun,0.27237
+F09,far,0,GRU,de_jun,0.70807
+F10,far,0,GRU,de_jun,0.96297
+F11,far,0,GRU,de_jun,0.73619
+F12,far,1,GRU,de_jun,0.99788
+F13,far,1,GRU,de_jun,
+F14,far,0,GRU,de_jun,0.66361
+F15,far,0,GRU,de_jun,0.04265
+F16,far,1,GRU,de_jun,0.7445
+F17,far,0,GRU,de_jun,0.78196
+F18,far,1,GRU,de_jun,0.72758
+F19,far,0,GRU,de_jun,0.99203
+F20,far,0,GRU,de_jun,0.66271
+N01,near,1,GRU,de_aug,0.63971
+N02,near,1,GRU,de_aug,0.92608
+N03,near,1,GRU,de_aug,0.75833
+N04,near,0,GRU,de_aug,0.32103
+N05,near,0,GRU,de_aug,0.29724
+N06,near,1,GRU,de_aug,0.96611
+N07,near,1,GRU,de_aug,0.56814
+N08,near,0,GRU,de_aug,0.73017
+N09,near,1,GRU,de_aug,0.97485
+N10,near,0,GRU,de_aug,0.33436
+N11,near,1,GRU,de_aug,0.98192
+N12,near,0,GRU,de_aug,0.32904
+N13,near,0,GRU,de_aug,0.64611
+N14,near,0,GRU,de_aug,0.32992
+N15,near,1,GRU,de_aug,0.5174
+N16,near,1,GRU,de_aug,0.4737
+N17,near,1,GRU,de_aug,0.16134
+N18,near,0,GRU,de_aug,0.32616
+N19,near,0,GRU,de_aug,0.99678
+N20,near,0,GRU,de_aug,0.33337
+M01,mid,1,GRU,de_aug,0.50591
+M02,mid,1,GRU,de_aug,0.90131
+M03,mid,1,GRU,de_aug,0.69125
+M04,mid,1,GRU,de_aug,0.6651
+M05,mid,1,GRU,de_aug,0.9349
+M06,mid,1,GRU,de_aug,0.98406
+M07,mid,0,GRU,de_aug,0.9825
+M08,mid,0,GRU,de_aug,0.65532
+M09,mid,0,GRU,de_aug,0.88539
+M10,mid,0,GRU,de_aug,0.99846
+M11,mid,1,GRU,de_aug,0.7075
+M12,mid,1,GRU,de_aug,
+M13,mid,0,GRU,de_aug,0.99715
+M14,mid,0,GRU,de_aug,0.95448
+M15,mid,1,GRU,de_aug,0.99781
+M16,mid,0,GRU,de_aug,0.96935
+M17,mid,1,GRU,de_aug,0.99939
+M18,mid,0,GRU,de_aug,0.9972
+M19,mid,0,GRU,de_aug,0.78965
+M20,mid,0,GRU,de_aug,0.85939
+F01,far,1,GRU,de_aug,0.58086
+F02,far,1,GRU,de_aug,0.35321
+F03,far,1,GRU,de_aug,0.02664
+F04,far,1,GRU,de_aug,
+F05,far,1,GRU,de_aug,0.67989
+F06,far,1,GRU,de_aug,0.9388
+F07,far,0,GRU,de_aug,
+F08,far,0,GRU,de_aug,0.32493
+F09,far,0,GRU,de_aug,0.82848
+F10,far,0,GRU,de_aug,0.93764
+F11,far,0,GRU,de_aug,0.73282
+F12,far,1,GRU,de_aug,0.99317
+F13,far,1,GRU,de_aug,
+F14,far,0,GRU,de_aug,0.65936
+F15,far,0,GRU,de_aug,0.03991
+F16,far,1,GRU,de_aug,0.74475
+F17,far,0,GRU,de_aug,0.80968
+F18,far,1,GRU,de_aug,0.82264
+F19,far,0,GRU,de_aug,0.98865
+F20,far,0,GRU,de_aug,0.66507
+N01,near,1,LSTM,none,0.56003
+N02,near,1,LSTM,none,0.96691
+N03,near,1,LSTM,none,0.76028
+N04,near,0,LSTM,none,0.31408
+N05,near,0,LSTM,none,0.09997
+N06,near,1,LSTM,none,0.84511
+N07,near,1,LSTM,none,0.56881
+N08,near,0,LSTM,none,0.77677
+N09,near,1,LSTM,none,0.93854
+N10,near,0,LSTM,none,0.40157
+N11,near,1,LSTM,none,0.99217
+N12,near,0,LSTM,none,0.3314
+N13,near,0,LSTM,none,0.68075
+N14,near,0,LSTM,none,0.33269
+N15,near,1,LSTM,none,0.66468
+N16,near,1,LSTM,none,0.64823
+N17,near,1,LSTM,none,0.23266
+N18,near,0,LSTM,none,0.30642
+N19,near,0,LSTM,none,0.99793
+N20,near,0,LSTM,none,0.33333
+M01,mid,1,LSTM,none,0.52062
+M02,mid,1,LSTM,none,0.86248
+M03,mid,1,LSTM,none,0.68362
+M04,mid,1,LSTM,none,0.66346
+M05,mid,1,LSTM,none,0.91807
+M06,mid,1,LSTM,none,0.99591
+M07,mid,0,LSTM,none,0.99438
+M08,mid,0,LSTM,none,0.65062
+M09,mid,0,LSTM,none,0.74785
+M10,mid,0,LSTM,none,0.99685
+M11,mid,1,LSTM,none,0.94599
+M12,mid,1,LSTM,none,0.65073
+M13,mid,0,LSTM,none,0.99842
+M14,mid,0,LSTM,none,0.99138
+M15,mid,1,LSTM,none,0.99841
+M16,mid,0,LSTM,none,0.87947
+M17,mid,1,LSTM,none,0.9979
+M18,mid,0,LSTM,none,0.99675
+M19,mid,0,LSTM,none,0.81705
+M20,mid,0,LSTM,none,0.79695
+F01,far,1,LSTM,none,0.65726
+F02,far,1,LSTM,none,0.36955
+F03,far,1,LSTM,none,0.35048
+F04,far,1,LSTM,none,0.33338
+F05,far,1,LSTM,none,0.74546
+F06,far,1,LSTM,none,0.93075
+F07,far,0,LSTM,none,0.89091
+F08,far,0,LSTM,none,0.08976
+F09,far,0,LSTM,none,0.77589
+F10,far,0,LSTM,none,0.98261
+F11,far,0,LSTM,none,0.82305
+F12,far,1,LSTM,none,0.99769
+F13,far,1,LSTM,none,0.98302
+F14,far,0,LSTM,none,0.65809
+F15,far,0,LSTM,none,0.09808
+F16,far,1,LSTM,none,0.6588
+F17,far,0,LSTM,none,0.89314
+F18,far,1,LSTM,none,0.85835
+F19,far,0,LSTM,none,0.98202
+F20,far,0,LSTM,none,0.66304
+N01,near,1,LSTM,us_jun,0.60004
+N02,near,1,LSTM,us_jun,0.94366
+N03,near,1,LSTM,us_jun,0.66618
+N04,near,0,LSTM,us_jun,0.29923
+N05,near,0,LSTM,us_jun,0.16229
+N06,near,1,LSTM,us_jun,0.93912
+N07,near,1,LSTM,us_jun,0.58068
+N08,near,0,LSTM,us_jun,0.64195
+N09,near,1,LSTM,us_jun,0.95881
+N10,near,0,LSTM,us_jun,0.50072
+N11,near,1,LSTM,us_jun,0.99244
+N12,near,0,LSTM,us_jun,0.32977
+N13,near,0,LSTM,us_jun,0.72219
+N14,near,0,LSTM,us_jun,0.30695
+N15,near,1,LSTM,us_jun,0.67613
+N16,near,1,LSTM,us_jun,0.65057
+N17,near,1,LSTM,us_jun,0.25875
+N18,near,0,LSTM,us_jun,0.22197
+N19,near,0,LSTM,us_jun,0.99604
+N20,near,0,LSTM,us_jun,0.33333
+M01,mid,1,LSTM,us_jun,0.55334
+M02,mid,1,LSTM,us_jun,0.81928
+M03,mid,1,LSTM,us_jun,0.67106
+M04,mid,1,LSTM,us_jun,0.66505
+M05,mid,1,LSTM,us_jun,0.93377
+M06,mid,1,LSTM,us_jun,0.99798
+M07,mid,0,LSTM,us_jun,0.99677
+M08,mid,0,LSTM,us_jun,0.65587
+M09,mid,0,LSTM,us_jun,0.61212
+M10,mid,0,LSTM,us_jun,0.9992
+M11,mid,1,LSTM,us_jun,0.89847
+M12,mid,1,LSTM,us_jun,0.60055
+M13,mid,0,LSTM,us_jun,0.99789
+M14,mid,0,LSTM,us_jun,0.98732
+M15,mid,1,LSTM,us_jun,0.99937
+M16,mid,0,LSTM,us_jun,0.9238
+M17,mid,1,LSTM,us_jun,0.99957
+M18,mid,0,LSTM,us_jun,0.99797
+M19,mid,0,LSTM,us_jun,0.78376
+M20,mid,0,LSTM,us_jun,0.81358
+F01,far,1,LSTM,us_jun,0.62372
+F02,far,1,LSTM,us_jun,0.36772
+F03,far,1,LSTM,us_jun,0.05705
+F04,far,1,LSTM,us_jun,0.33298
+F05,far,1,LSTM,us_jun,0.66987
+F06,far,1,LSTM,us_jun,0.94974
+F07,far,0,LSTM,us_jun,0.71144
+F08,far,0,LSTM,us_jun,0.04897
+F09,far,0,LSTM,us_jun,0.67651
+F10,far,0,LSTM,us_jun,0.99359
+F11,far,0,LSTM,us_jun,0.79075
+F12,far,1,LSTM,us_jun,0.99927
+F13,far,1,LSTM,us_jun,0.92176
+F14,far,0,LSTM,us_jun,0.66034
+F15,far,0,LSTM,us_jun,0.04528
+F16,far,1,LSTM,us_jun,0.63248
+F17,far,0,LSTM,us_jun,0.95048
+F18,far,1,LSTM,us_jun,0.93897
+F19,far,0,LSTM,us_jun,0.97999
+F20,far,0,LSTM,us_jun,0.66314
+N01,near,1,LSTM,us_aug,0.58116
+N02,near,1,LSTM,us_aug,0.96004
+N03,near,1,LSTM,us_aug,0.66684
+N04,near,0,LSTM,us_aug,0.3081
+N05,near,0,LSTM,us_aug,0.20655
+N06,near,1,LSTM,us_aug,0.98021
+N07,near,1,LSTM,us_aug,0.66014
+N08,near,0,LSTM,us_aug,0.70277
+N09,near,1,LSTM,us_aug,0.96525
+N10,near,0,LSTM,us_aug,0.50279
+N11,near,1,LSTM,us_aug,0.98124
+N12,near,0,LSTM,us_aug,0.3305
+N13,near,0,LSTM,us_aug,0.74314
+N14,near,0,LSTM,us_aug,0.30856
+N15,near,1,LSTM,us_aug,0.66965
+N16,near,1,LSTM,us_aug,0.6342
+N17,near,1,LSTM,us_aug,0.2631
+N18,near,0,LSTM,us_aug,0.21255
+N19,near,0,LSTM,us_aug,0.99752
+N20,near,0,LSTM,us_aug,0.33333
+M01,mid,1,LSTM,us_aug,0.58019
+M02,mid,1,LSTM,us_aug,0.72882
+M03,mid,1,LSTM,us_aug,0.70397
+M04,mid,1,LSTM,us_aug,0.66448
+M05,mid,1,LSTM,us_aug,0.90557
+M06,mid,1,LSTM,us_aug,0.99712
+M07,mid,0,LSTM,us_aug,0.99745
+M08,mid,0,LSTM,us_aug,0.65944
+M09,mid,0,LSTM,us_aug,0.64614
+M10,mid,0,LSTM,us_aug,0.9985
+M11,mid,1,LSTM,us_aug,0.90985
+M12,mid,1,LSTM,us_aug,
+M13,mid,0,LSTM,us_aug,0.99847
+M14,mid,0,LSTM,us_aug,0.97395
+M15,mid,1,LSTM,us_aug,0.99857
+M16,mid,0,LSTM,us_aug,0.90559
+M17,mid,1,LSTM,us_aug,0.99954
+M18,mid,0,LSTM,us_aug,0.99872
+M19,mid,0,LSTM,us_aug,0.78838
+M20,mid,0,LSTM,us_aug,0.80595
+F01,far,1,LSTM,us_aug,0.6615
+F02,far,1,LSTM,us_aug,0.36149
+F03,far,1,LSTM,us_aug,0.11043
+F04,far,1,LSTM,us_aug,
+F05,far,1,LSTM,us_aug,0.66667
+F06,far,1,LSTM,us_aug,0.94509
+F07,far,0,LSTM,us_aug,
+F08,far,0,LSTM,us_aug,0.0211
+F09,far,0,LSTM,us_aug,0.68133
+F10,far,0,LSTM,us_aug,0.99357
+F11,far,0,LSTM,us_aug,0.75953
+F12,far,1,LSTM,us_aug,0.99912
+F13,far,1,LSTM,us_aug,0.91706
+F14,far,0,LSTM,us_aug,0.65739
+F15,far,0,LSTM,us_aug,0.03314
+F16,far,1,LSTM,us_aug,0.48831
+F17,far,0,LSTM,us_aug,0.94077
+F18,far,1,LSTM,us_aug,0.93353
+F19,far,0,LSTM,us_aug,0.98474
+F20,far,0,LSTM,us_aug,0.66497
+N01,near,1,LSTM,de_jun,0.51776
+N02,near,1,LSTM,de_jun,0.92696
+N03,near,1,LSTM,de_jun,0.72359
+N04,near,0,LSTM,de_jun,0.31994
+N05,near,0,LSTM,de_jun,0.22948
+N06,near,1,LSTM,de_jun,0.95708
+N07,near,1,LSTM,de_jun,0.41774
+N08,near,0,LSTM,de_jun,0.58898
+N09,near,1,LSTM,de_jun,0.91561
+N10,near,0,LSTM,de_jun,0.36136
+N11,near,1,LSTM,de_jun,0.96621
+N12,near,0,LSTM,de_jun,0.3199
+N13,near,0,LSTM,de_jun,0.68377
+N14,near,0,LSTM,de_jun,0.33184
+N15,near,1,LSTM,de_jun,0.65669
+N16,near,1,LSTM,de_jun,0.64893
+N17,near,1,LSTM,de_jun,0.19706
+N18,near,0,LSTM,de_jun,0.29514
+N19,near,0,LSTM,de_jun,0.9899
+N20,near,0,LSTM,de_jun,0.33329
+M01,mid,1,LSTM,de_jun,0.62805
+M02,mid,1,LSTM,de_jun,0.74029
+M03,mid,1,LSTM,de_jun,0.75602
+M04,mid,1,LSTM,de_jun,0.661
+M05,mid,1,LSTM,de_jun,0.88782
+M06,mid,1,LSTM,de_jun,0.99465
+M07,mid,0,LSTM,de_jun,0.99082
+M08,mid,0,LSTM,de_jun,0.66549
+M09,mid,0,LSTM,de_jun,0.75999
+M10,mid,0,LSTM,de_jun,0.99797
+M11,mid,1,LSTM,de_jun,0.9781
+M12,mid,1,LSTM,de_jun,0.62032
+M13,mid,0,LSTM,de_jun,0.99879
+M14,mid,0,LSTM,de_jun,0.97761
+M15,mid,1,LSTM,de_jun,0.99663
+M16,mid,0,LSTM,de_jun,0.92517
+M17,mid,1,LSTM,de_jun,0.99814
+M18,mid,0,LSTM,de_jun,0.99622
+M19,mid,0,LSTM,de_jun,0.82444
+M20,mid,0,LSTM,de_jun,0.85709
+F01,far,1,LSTM,de_jun,0.65146
+F02,far,1,LSTM,de_jun,0.49414
+F03,far,1,LSTM,de_jun,0.36629
+F04,far,1,LSTM,de_jun,0.33297
+F05,far,1,LSTM,de_jun,0.68639
+F06,far,1,LSTM,de_jun,0.94166
+F07,far,0,LSTM,de_jun,0.91998
+F08,far,0,LSTM,de_jun,0.01595
+F09,far,0,LSTM,de_jun,0.72907
+F10,far,0,LSTM,de_jun,0.97603
+F11,far,0,LSTM,de_jun,0.90216
+F12,far,1,LSTM,de_jun,0.99659
+F13,far,1,LSTM,de_jun,
+F14,far,0,LSTM,de_jun,0.65442
+F15,far,0,LSTM,de_jun,0.07948
+F16,far,1,LSTM,de_jun,0.54448
+F17,far,0,LSTM,de_jun,0.80461
+F18,far,1,LSTM,de_jun,0.85166
+F19,far,0,LSTM,de_jun,0.92378
+F20,far,0,LSTM,de_jun,0.66755
+N01,near,1,LSTM,de_aug,0.49207
+N02,near,1,LSTM,de_aug,0.94915
+N03,near,1,LSTM,de_aug,0.77205
+N04,near,0,LSTM,de_aug,0.31733
+N05,near,0,LSTM,de_aug,0.27137
+N06,near,1,LSTM,de_aug,0.95868
+N07,near,1,LSTM,de_aug,0.41433
+N08,near,0,LSTM,de_aug,0.60135
+N09,near,1,LSTM,de_aug,0.94699
+N10,near,0,LSTM,de_aug,0.35167
+N11,near,1,LSTM,de_aug,0.95523
+N12,near,0,LSTM,de_aug,0.30639
+N13,near,0,LSTM,de_aug,0.68713
+N14,near,0,LSTM,de_aug,0.33293
+N15,near,1,LSTM,de_aug,0.65988
+N16,near,1,LSTM,de_aug,0.64617
+N17,near,1,LSTM,de_aug,0.01909
+N18,near,0,LSTM,de_aug,0.26303
+N19,near,0,LSTM,de_aug,0.99296
+N20,near,0,LSTM,de_aug,0.33331
+M01,mid,1,LSTM,de_aug,0.66341
+M02,mid,1,LSTM,de_aug,0.86716
+M03,mid,1,LSTM,de_aug,0.67586
+M04,mid,1,LSTM,de_aug,0.6613
+M05,mid,1,LSTM,de_aug,0.8647
+M06,mid,1,LSTM,de_aug,0.9888
+M07,mid,0,LSTM,de_aug,0.99205
+M08,mid,0,LSTM,de_aug,0.66343
+M09,mid,0,LSTM,de_aug,0.72643
+M10,mid,0,LSTM,de_aug,0.99705
+M11,mid,1,LSTM,de_aug,0.91542
+M12,mid,1,LSTM,de_aug,
+M13,mid,0,LSTM,de_aug,0.99918
+M14,mid,0,LSTM,de_aug,0.97246
+M15,mid,1,LSTM,de_aug,0.99645
+M16,mid,0,LSTM,de_aug,0.90744
+M17,mid,1,LSTM,de_aug,0.99715
+M18,mid,0,LSTM,de_aug,0.99611
+M19,mid,0,LSTM,de_aug,0.78828
+M20,mid,0,LSTM,de_aug,0.85582
+F01,far,1,LSTM,de_aug,0.65534
+F02,far,1,LSTM,de_aug,0.48154
+F03,far,1,LSTM,de_aug,0.37301
+F04,far,1,LSTM,de_aug,
+F05,far,1,LSTM,de_aug,0.68178
+F06,far,1,LSTM,de_aug,0.93337
+F07,far,0,LSTM,de_aug,
+F08,far,0,LSTM,de_aug,0.01662
+F09,far,0,LSTM,de_aug,0.93261
+F10,far,0,LSTM,de_aug,0.96318
+F11,far,0,LSTM,de_aug,0.88268
+F12,far,1,LSTM,de_aug,0.99735
+F13,far,1,LSTM,de_aug,
+F14,far,0,LSTM,de_aug,0.65667
+F15,far,0,LSTM,de_aug,0.09423
+F16,far,1,LSTM,de_aug,0.55062
+F17,far,0,LSTM,de_aug,0.81848
+F18,far,1,LSTM,de_aug,0.9101
+F19,far,0,LSTM,de_aug,0.92809
+F20,far,0,LSTM,de_aug,0.66594
+N01,near,1,RNN,none,0.46491
+N02,near,1,RNN,none,0.92533
+N03,near,1,RNN,none,0.6512
+N04,near,0,RNN,none,0.31798
+N05,near,0,RNN,none,0.22968
+N06,near,1,RNN,none,0.97248
+N07,near,1,RNN,none,0.3369
+N08,near,0,RNN,none,0.54537
+N09,near,1,RNN,none,0.97362
+N10,near,0,RNN,none,0.39268
+N11,near,1,RNN,none,0.99463
+N12,near,0,RNN,none,0.33311
+N13,near,0,RNN,none,0.71879
+N14,near,0,RNN,none,0.33214
+N15,near,1,RNN,none,0.6322
+N16,near,1,RNN,none,0.65939
+N17,near,1,RNN,none,0.32695
+N18,near,0,RNN,none,0.29226
+N19,near,0,RNN,none,0.98692
+N20,near,0,RNN,none,0.33328
+M01,mid,1,RNN,none,0.14034
+M02,mid,1,RNN,none,0.90702
+M03,mid,1,RNN,none,0.93336
+M04,mid,1,RNN,none,0.66495
+M05,mid,1,RNN,none,0.94049
+M06,mid,1,RNN,none,0.92961
+M07,mid,0,RNN,none,0.99492
+M08,mid,0,RNN,none,0.5853
+M09,mid,0,RNN,none,0.92252
+M10,mid,0,RNN,none,0.99527
+M11,mid,1,RNN,none,0.66501
+M12,mid,1,RNN,none,0.46989
+M13,mid,0,RNN,none,0.99196
+M14,mid,0,RNN,none,0.98112
+M15,mid,1,RNN,none,0.99535
+M16,mid,0,RNN,none,0.97696
+M17,mid,1,RNN,none,0.99893
+M18,mid,0,RNN,none,0.99615
+M19,mid,0,RNN,none,0.73411
+M20,mid,0,RNN,none,0.75201
+F01,far,1,RNN,none,0.59556
+F02,far,1,RNN,none,0.43682
+F03,far,1,RNN,none,0.14989
+F04,far,1,RNN,none,0.33332
+F05,far,1,RNN,none,0.67033
+F06,far,1,RNN,none,0.85836
+F07,far,0,RNN,none,0.67298
+F08,far,0,RNN,none,0.04103
+F09,far,0,RNN,none,0.99418
+F10,far,0,RNN,none,0.8953
+F11,far,0,RNN,none,0.79134
+F12,far,1,RNN,none,0.99938
+F13,far,1,RNN,none,0.82531
+F14,far,0,RNN,none,0.64638
+F15,far,0,RNN,none,0.11786
+F16,far,1,RNN,none,0.43717
+F17,far,0,RNN,none,0.90054
+F18,far,1,RNN,none,0.90375
+F19,far,0,RNN,none,0.87
+F20,far,0,RNN,none,0.65431
+N01,near,1,RNN,us_jun,0.47594
+N02,near,1,RNN,us_jun,0.88298
+N03,near,1,RNN,us_jun,0.63783
+N04,near,0,RNN,us_jun,0.31382
+N05,near,0,RNN,us_jun,0.31216
+N06,near,1,RNN,us_jun,0.98763
+N07,near,1,RNN,us_jun,0.47401
+N08,near,0,RNN,us_jun,0.53983
+N09,near,1,RNN,us_jun,0.96949
+N10,near,0,RNN,us_jun,0.43593
+N11,near,1,RNN,us_jun,0.97921
+N12,near,0,RNN,us_jun,0.33315
+N13,near,0,RNN,us_jun,0.69564
+N14,near,0,RNN,us_jun,0.33235
+N15,near,1,RNN,us_jun,0.659
+N16,near,1,RNN,us_jun,0.75636
+N17,near,1,RNN,us_jun,0.32967
+N18,near,0,RNN,us_jun,0.28968
+N19,near,0,RNN,us_jun,0.99538
+N20,near,0,RNN,us_jun,0.33333
+M01,mid,1,RNN,us_jun,0.27176
+M02,mid,1,RNN,us_jun,0.83015
+M03,mid,1,RNN,us_jun,0.81289
+M04,mid,1,RNN,us_jun,0.66629
+M05,mid,1,RNN,us_jun,0.93532
+M06,mid,1,RNN,us_jun,0.95781
+M07,mid,0,RNN,us_jun,0.99569
+M08,mid,0,RNN,us_jun,0.61169
+M09,mid,0,RNN,us_jun,0.96715
+M10,mid,0,RNN,us_jun,0.9966
+M11,mid,1,RNN,us_jun,0.67295
+M12,mid,1,RNN,us_jun,0.54901
+M13,mid,0,RNN,us_jun,0.99756
+M14,mid,0,RNN,us_jun,0.97011
+M15,mid,1,RNN,us_jun,0.99814
+M16,mid,0,RNN,us_jun,0.96757
+M17,mid,1,RNN,us_jun,0.99833
+M18,mid,0,RNN,us_jun,0.99466
+M19,mid,0,RNN,us_jun,0.74374
+M20,mid,0,RNN,us_jun,0.89793
+F01,far,1,RNN,us_jun,0.61608
+F02,far,1,RNN,us_jun,0.41693
+F03,far,1,RNN,us_jun,0.04549
+F04,far,1,RNN,us_jun,0.33332
+F05,far,1,RNN,us_jun,0.66879
+F06,far,1,RNN,us_jun,0.96529
+F07,far,0,RNN,us_jun,0.68949
+F08,far,0,RNN,us_jun,0.02644
+F09,far,0,RNN,us_jun,0.88593
+F10,far,0,RNN,us_jun,0.90975
+F11,far,0,RNN,us_jun,0.75378
+F12,far,1,RNN,us_jun,0.99942
+F13,far,1,RNN,us_jun,0.90566
+F14,far,0,RNN,us_jun,0.65784
+F15,far,0,RNN,us_jun,0.16988
+F16,far,1,RNN,us_jun,0.59238
+F17,far,0,RNN,us_jun,0.96097
+F18,far,1,RNN,us_jun,0.83753
+F19,far,0,RNN,us_jun,0.93614
+F20,far,0,RNN,us_jun,0.65238
+N01,near,1,RNN,us_aug,0.51448
+N02,near,1,RNN,us_aug,0.81923
+N03,near,1,RNN,us_aug,0.62722
+N04,near,0,RNN,us_aug,0.31208
+N05,near,0,RNN,us_aug,0.29194
+N06,near,1,RNN,us_aug,0.98661
+N07,near,1,RNN,us_aug,0.51183
+N08,near,0,RNN,us_aug,0.58819
+N09,near,1,RNN,us_aug,0.97234
+N10,near,0,RNN,us_aug,0.51593
+N11,near,1,RNN,us_aug,0.98376
+N12,near,0,RNN,us_aug,0.33293
+N13,near,0,RNN,us_aug,0.69231
+N14,near,0,RNN,us_aug,0.33209
+N15,near,1,RNN,us_aug,0.64794
+N16,near,1,RNN,us_aug,0.72772
+N17,near,1,RNN,us_aug,0.33199
+N18,near,0,RNN,us_aug,0.25425
+N19,near,0,RNN,us_aug,0.99611
+N20,near,0,RNN,us_aug,0.33333
+M01,mid,1,RNN,us_aug,0.27148
+M02,mid,1,RNN,us_aug,0.80644
+M03,mid,1,RNN,us_aug,0.89956
+M04,mid,1,RNN,us_aug,0.66562
+M05,mid,1,RNN,us_aug,0.93659
+M06,mid,1,RNN,us_aug,0.92372
+M07,mid,0,RNN,us_aug,0.99551
+M08,mid,0,RNN,us_aug,0.58027
+M09,mid,0,RNN,us_aug,0.9688
+M10,mid,0,RNN,us_aug,0.99804
+M11,mid,1,RNN,us_aug,0.67563
+M12,mid,1,RNN,us_aug,
+M13,mid,0,RNN,us_aug,0.99542
+M14,mid,0,RNN,us_aug,0.97897
+M15,mid,1,RNN,us_aug,0.99745
+M16,mid,0,RNN,us_aug,0.97636
+M17,mid,1,RNN,us_aug,0.99891
+M18,mid,0,RNN,us_aug,0.99463
+M19,mid,0,RNN,us_aug,0.84406
+M20,mid,0,RNN,us_aug,0.89857
+F01,far,1,RNN,us_aug,0.60021
+F02,far,1,RNN,us_aug,0.40661
+F03,far,1,RNN,us_aug,0.03731
+F04,far,1,RNN,us_aug,
+F05,far,1,RNN,us_aug,0.66607
+F06,far,1,RNN,us_aug,0.92301
+F07,far,0,RNN,us_aug,
+F08,far,0,RNN,us_aug,0.03319
+F09,far,0,RNN,us_aug,0.96653
+F10,far,0,RNN,us_aug,0.9062
+F11,far,0,RNN,us_aug,0.72942
+F12,far,1,RNN,us_aug,0.99901
+F13,far,1,RNN,us_aug,0.91214
+F14,far,0,RNN,us_aug,0.65603
+F15,far,0,RNN,us_aug,0.08248
+F16,far,1,RNN,us_aug,0.48827
+F17,far,0,RNN,us_aug,0.96738
+F18,far,1,RNN,us_aug,0.94464
+F19,far,0,RNN,us_aug,0.94309
+F20,far,0,RNN,us_aug,0.664
+N01,near,1,RNN,de_jun,0.57309
+N02,near,1,RNN,de_jun,0.9134
+N03,near,1,RNN,de_jun,0.75173
+N04,near,0,RNN,de_jun,0.31752
+N05,near,0,RNN,de_jun,0.31375
+N06,near,1,RNN,de_jun,0.98406
+N07,near,1,RNN,de_jun,0.34104
+N08,near,0,RNN,de_jun,0.56659
+N09,near,1,RNN,de_jun,0.97024
+N10,near,0,RNN,de_jun,0.32892
+N11,near,1,RNN,de_jun,0.99103
+N12,near,0,RNN,de_jun,0.33266
+N13,near,0,RNN,de_jun,0.69524
+N14,near,0,RNN,de_jun,0.32936
+N15,near,1,RNN,de_jun,0.61654
+N16,near,1,RNN,de_jun,0.69206
+N17,near,1,RNN,de_jun,0.33002
+N18,near,0,RNN,de_jun,0.27819
+N19,near,0,RNN,de_jun,0.977
+N20,near,0,RNN,de_jun,0.33332
+M01,mid,1,RNN,de_jun,0.2619
+M02,mid,1,RNN,de_jun,0.83398
+M03,mid,1,RNN,de_jun,0.67259
+M04,mid,1,RNN,de_jun,0.66497
+M05,mid,1,RNN,de_jun,0.85582
+M06,mid,1,RNN,de_jun,0.82793
+M07,mid,0,RNN,de_jun,0.98836
+M08,mid,0,RNN,de_jun,0.50509
+M09,mid,0,RNN,de_jun,0.97528
+M10,mid,0,RNN,de_jun,0.99668
+M11,mid,1,RNN,de_jun,0.66626
+M12,mid,1,RNN,de_jun,0.42472
+M13,mid,0,RNN,de_jun,0.99609
+M14,mid,0,RNN,de_jun,0.97215
+M15,mid,1,RNN,de_jun,0.99523
+M16,mid,0,RNN,de_jun,0.94807
+M17,mid,1,RNN,de_jun,0.99947
+M18,mid,0,RNN,de_jun,0.99639
+M19,mid,0,RNN,de_jun,0.72944
+M20,mid,0,RNN,de_jun,0.90681
+F01,far,1,RNN,de_jun,0.52638
+F02,far,1,RNN,de_jun,0.43554
+F03,far,1,RNN,de_jun,0.02688
+F04,far,1,RNN,de_jun,0.33313
+F05,far,1,RNN,de_jun,0.66741
+F06,far,1,RNN,de_jun,0.87179
+F07,far,0,RNN,de_jun,0.77362
+F08,far,0,RNN,de_jun,0.04303
+F09,far,0,RNN,de_jun,0.82788
+F10,far,0,RNN,de_jun,0.85383
+F11,far,0,RNN,de_jun,0.75319
+F12,far,1,RNN,de_jun,0.99588
+F13,far,1,RNN,de_jun,
+F14,far,0,RNN,de_jun,0.6563
+F15,far,0,RNN,de_jun,0.29333
+F16,far,1,RNN,de_jun,0.53711
+F17,far,0,RNN,de_jun,0.91635
+F18,far,1,RNN,de_jun,0.92451
+F19,far,0,RNN,de_jun,0.93859
+F20,far,0,RNN,de_jun,0.65904
+N01,near,1,RNN,de_aug,0.57042
+N02,near,1,RNN,de_aug,0.91624
+N03,near,1,RNN,de_aug,0.80785
+N04,near,0,RNN,de_aug,0.30583
+N05,near,0,RNN,de_aug,0.31878
+N06,near,1,RNN,de_aug,0.98914
+N07,near,1,RNN,de_aug,0.34079
+N08,near,0,RNN,de_aug,0.58317
+N09,near,1,RNN,de_aug,0.97581
+N10,near,0,RNN,de_aug,0.3473
+N11,near,1,RNN,de_aug,0.9814
+N12,near,0,RNN,de_aug,0.33295
+N13,near,0,RNN,de_aug,0.69067
+N14,near,0,RNN,de_aug,0.32901
+N15,near,1,RNN,de_aug,0.61177
+N16,near,1,RNN,de_aug,0.67709
+N17,near,1,RNN,de_aug,0.30224
+N18,near,0,RNN,de_aug,0.28485
+N19,near,0,RNN,de_aug,0.99362
+N20,near,0,RNN,de_aug,0.33332
+M01,mid,1,RNN,de_aug,0.24577
+M02,mid,1,RNN,de_aug,0.8235
+M03,mid,1,RNN,de_aug,0.66947
+M04,mid,1,RNN,de_aug,0.66493
+M05,mid,1,RNN,de_aug,0.8867
+M06,mid,1,RNN,de_aug,0.7837
+M07,mid,0,RNN,de_aug,0.99044
+M08,mid,0,RNN,de_aug,0.44901
+M09,mid,0,RNN,de_aug,0.97073
+M10,mid,0,RNN,de_aug,0.9972
+M11,mid,1,RNN,de_aug,0.66765
+M12,mid,1,RNN,de_aug,
+M13,mid,0,RNN,de_aug,0.99541
+M14,mid,0,RNN,de_aug,0.96828
+M15,mid,1,RNN,de_aug,0.99574
+M16,mid,0,RNN,de_aug,0.95171
+M17,mid,1,RNN,de_aug,0.99927
+M18,mid,0,RNN,de_aug,0.99563
+M19,mid,0,RNN,de_aug,0.75732
+M20,mid,0,RNN,de_aug,0.9043
+F01,far,1,RNN,de_aug,0.49664
+F02,far,1,RNN,de_aug,0.40925
+F03,far,1,RNN,de_aug,0.08568
+F04,far,1,RNN,de_aug,
+F05,far,1,RNN,de_aug,0.6646
+F06,far,1,RNN,de_aug,0.85851
+F07,far,0,RNN,de_aug,
+F08,far,0,RNN,de_aug,0.06092
+F09,far,0,RNN,de_aug,0.84973
+F10,far,0,RNN,de_aug,0.85451
+F11,far,0,RNN,de_aug,0.72832
+F12,far,1,RNN,de_aug,0.9973
+F13,far,1,RNN,de_aug,
+F14,far,0,RNN,de_aug,0.65756
+F15,far,0,RNN,de_aug,0.28978
+F16,far,1,RNN,de_aug,0.57497
+F17,far,0,RNN,de_aug,0.91743
+F18,far,1,RNN,de_aug,0.88157
+F19,far,0,RNN,de_aug,0.93575
+F20,far,0,RNN,de_aug,0.66015
+N01,near,1,KN 5-gram,none,0.48702
+N02,near,1,KN 5-gram,none,0.67717
+N03,near,1,KN 5-gram,none,0.93116
+N04,near,0,KN 5-gram,none,0.3323
+N05,near,0,KN 5-gram,none,0.46436
+N06,near,1,KN 5-gram,none,0.85702
+N07,near,1,KN 5-gram,none,0.53717
+N08,near,0,KN 5-gram,none,0.59709
+N09,near,1,KN 5-gram,none,0.99398
+N10,near,0,KN 5-gram,none,0.60826
+N11,near,1,KN 5-gram,none,0.99201
+N12,near,0,KN 5-gram,none,0.18517
+N13,near,0,KN 5-gram,none,0.66609
+N14,near,0,KN 5-gram,none,0.57257
+N15,near,1,KN 5-gram,none,0.64887
+N16,near,1,KN 5-gram,none,0.33359
+N17,near,1,KN 5-gram,none,0.0
+N18,near,0,KN 5-gram,none,0.33382
+N19,near,0,KN 5-gram,none,0.98073
+N20,near,0,KN 5-gram,none,0.33424
+M01,mid,1,KN 5-gram,none,0.98955
+M02,mid,1,KN 5-gram,none,0.88268
+M03,mid,1,KN 5-gram,none,0.99977
+M04,mid,1,KN 5-gram,none,0.66608
+M05,mid,1,KN 5-gram,none,0.98438
+M06,mid,1,KN 5-gram,none,0.63046
+M07,mid,0,KN 5-gram,none,0.99672
+M08,mid,0,KN 5-gram,none,0.77884
+M09,mid,0,KN 5-gram,none,0.78306
+M10,mid,0,KN 5-gram,none,0.99895
+M11,mid,1,KN 5-gram,none,0.66385
+M12,mid,1,KN 5-gram,none,0.29872
+M13,mid,0,KN 5-gram,none,0.99982
+M14,mid,0,KN 5-gram,none,0.87427
+M15,mid,1,KN 5-gram,none,0.98001
+M16,mid,0,KN 5-gram,none,0.9827
+M17,mid,1,KN 5-gram,none,0.98439
+M18,mid,0,KN 5-gram,none,0.99976
+M19,mid,0,KN 5-gram,none,0.79175
+M20,mid,0,KN 5-gram,none,0.84897
+F01,far,1,KN 5-gram,none,0.3311
+F02,far,1,KN 5-gram,none,0.35175
+F03,far,1,KN 5-gram,none,0.58446
+F04,far,1,KN 5-gram,none,0.33442
+F05,far,1,KN 5-gram,none,0.66101
+F06,far,1,KN 5-gram,none,0.85072
+F07,far,0,KN 5-gram,none,0.91212
+F08,far,0,KN 5-gram,none,0.12338
+F09,far,0,KN 5-gram,none,0.57378
+F10,far,0,KN 5-gram,none,0.95146
+F11,far,0,KN 5-gram,none,0.73526
+F12,far,1,KN 5-gram,none,0.68217
+F13,far,1,KN 5-gram,none,0.69823
+F14,far,0,KN 5-gram,none,0.66344
+F15,far,0,KN 5-gram,none,0.11239
+F16,far,1,KN 5-gram,none,0.66056
+F17,far,0,KN 5-gram,none,0.99338
+F18,far,1,KN 5-gram,none,0.55688
+F19,far,0,KN 5-gram,none,0.99098
+F20,far,0,KN 5-gram,none,0.66431
+N01,near,1,KN 5-gram,us_jun,0.48702
+N02,near,1,KN 5-gram,us_jun,0.67717
+N03,near,1,KN 5-gram,us_jun,0.93116
+N04,near,0,KN 5-gram,us_jun,0.3323
+N05,near,0,KN 5-gram,us_jun,0.46436
+N06,near,1,KN 5-gram,us_jun,0.85702
+N07,near,1,KN 5-gram,us_jun,0.53717
+N08,near,0,KN 5-gram,us_jun,0.59709
+N09,near,1,KN 5-gram,us_jun,0.99398
+N10,near,0,KN 5-gram,us_jun,0.60826
+N11,near,1,KN 5-gram,us_jun,0.99201
+N12,near,0,KN 5-gram,us_jun,0.18517
+N13,near,0,KN 5-gram,us_jun,0.66609
+N14,near,0,KN 5-gram,us_jun,0.57257
+N15,near,1,KN 5-gram,us_jun,0.64887
+N16,near,1,KN 5-gram,us_jun,0.33359
+N17,near,1,KN 5-gram,us_jun,0.0
+N18,near,0,KN 5-gram,us_jun,0.33382
+N19,near,0,KN 5-gram,us_jun,0.98073
+N20,near,0,KN 5-gram,us_jun,0.33424
+M01,mid,1,KN 5-gram,us_jun,0.98955
+M02,mid,1,KN 5-gram,us_jun,0.88268
+M03,mid,1,KN 5-gram,us_jun,0.99977
+M04,mid,1,KN 5-gram,us_jun,0.66608
+M05,mid,1,KN 5-gram,us_jun,0.98438
+M06,mid,1,KN 5-gram,us_jun,0.63046
+M07,mid,0,KN 5-gram,us_jun,0.99672
+M08,mid,0,KN 5-gram,us_jun,0.77884
+M09,mid,0,KN 5-gram,us_jun,0.78306
+M10,mid,0,KN 5-gram,us_jun,0.99895
+M11,mid,1,KN 5-gram,us_jun,0.66385
+M12,mid,1,KN 5-gram,us_jun,0.29872
+M13,mid,0,KN 5-gram,us_jun,0.99982
+M14,mid,0,KN 5-gram,us_jun,0.87427
+M15,mid,1,KN 5-gram,us_jun,0.98001
+M16,mid,0,KN 5-gram,us_jun,0.9827
+M17,mid,1,KN 5-gram,us_jun,0.98439
+M18,mid,0,KN 5-gram,us_jun,0.99976
+M19,mid,0,KN 5-gram,us_jun,0.79175
+M20,mid,0,KN 5-gram,us_jun,0.84897
+F01,far,1,KN 5-gram,us_jun,0.3311
+F02,far,1,KN 5-gram,us_jun,0.35175
+F03,far,1,KN 5-gram,us_jun,0.58446
+F04,far,1,KN 5-gram,us_jun,0.33442
+F05,far,1,KN 5-gram,us_jun,0.66101
+F06,far,1,KN 5-gram,us_jun,0.85072
+F07,far,0,KN 5-gram,us_jun,0.91212
+F08,far,0,KN 5-gram,us_jun,0.12338
+F09,far,0,KN 5-gram,us_jun,0.57378
+F10,far,0,KN 5-gram,us_jun,0.95146
+F11,far,0,KN 5-gram,us_jun,0.73526
+F12,far,1,KN 5-gram,us_jun,0.68217
+F13,far,1,KN 5-gram,us_jun,0.69823
+F14,far,0,KN 5-gram,us_jun,0.66344
+F15,far,0,KN 5-gram,us_jun,0.11239
+F16,far,1,KN 5-gram,us_jun,0.66056
+F17,far,0,KN 5-gram,us_jun,0.99338
+F18,far,1,KN 5-gram,us_jun,0.55688
+F19,far,0,KN 5-gram,us_jun,0.99098
+F20,far,0,KN 5-gram,us_jun,0.66431
+N01,near,1,KN 5-gram,us_aug,0.48702
+N02,near,1,KN 5-gram,us_aug,0.67717
+N03,near,1,KN 5-gram,us_aug,0.93116
+N04,near,0,KN 5-gram,us_aug,0.3323
+N05,near,0,KN 5-gram,us_aug,0.46436
+N06,near,1,KN 5-gram,us_aug,0.85702
+N07,near,1,KN 5-gram,us_aug,0.53717
+N08,near,0,KN 5-gram,us_aug,0.59709
+N09,near,1,KN 5-gram,us_aug,0.99398
+N10,near,0,KN 5-gram,us_aug,0.60826
+N11,near,1,KN 5-gram,us_aug,0.99201
+N12,near,0,KN 5-gram,us_aug,0.18517
+N13,near,0,KN 5-gram,us_aug,0.66609
+N14,near,0,KN 5-gram,us_aug,0.57257
+N15,near,1,KN 5-gram,us_aug,0.64887
+N16,near,1,KN 5-gram,us_aug,0.33359
+N17,near,1,KN 5-gram,us_aug,0.0
+N18,near,0,KN 5-gram,us_aug,0.33382
+N19,near,0,KN 5-gram,us_aug,0.98073
+N20,near,0,KN 5-gram,us_aug,0.33424
+M01,mid,1,KN 5-gram,us_aug,0.98955
+M02,mid,1,KN 5-gram,us_aug,0.88268
+M03,mid,1,KN 5-gram,us_aug,0.99977
+M04,mid,1,KN 5-gram,us_aug,0.66608
+M05,mid,1,KN 5-gram,us_aug,0.98438
+M06,mid,1,KN 5-gram,us_aug,0.63046
+M07,mid,0,KN 5-gram,us_aug,0.99672
+M08,mid,0,KN 5-gram,us_aug,0.77884
+M09,mid,0,KN 5-gram,us_aug,0.78306
+M10,mid,0,KN 5-gram,us_aug,0.99895
+M11,mid,1,KN 5-gram,us_aug,0.66385
+M12,mid,1,KN 5-gram,us_aug,
+M13,mid,0,KN 5-gram,us_aug,0.99982
+M14,mid,0,KN 5-gram,us_aug,0.87427
+M15,mid,1,KN 5-gram,us_aug,0.98001
+M16,mid,0,KN 5-gram,us_aug,0.9827
+M17,mid,1,KN 5-gram,us_aug,0.98439
+M18,mid,0,KN 5-gram,us_aug,0.99976
+M19,mid,0,KN 5-gram,us_aug,0.79175
+M20,mid,0,KN 5-gram,us_aug,0.84897
+F01,far,1,KN 5-gram,us_aug,0.3311
+F02,far,1,KN 5-gram,us_aug,0.35175
+F03,far,1,KN 5-gram,us_aug,0.58446
+F04,far,1,KN 5-gram,us_aug,
+F05,far,1,KN 5-gram,us_aug,0.66101
+F06,far,1,KN 5-gram,us_aug,0.85072
+F07,far,0,KN 5-gram,us_aug,
+F08,far,0,KN 5-gram,us_aug,0.12338
+F09,far,0,KN 5-gram,us_aug,0.57378
+F10,far,0,KN 5-gram,us_aug,0.95146
+F11,far,0,KN 5-gram,us_aug,0.73526
+F12,far,1,KN 5-gram,us_aug,0.68217
+F13,far,1,KN 5-gram,us_aug,0.69823
+F14,far,0,KN 5-gram,us_aug,0.66344
+F15,far,0,KN 5-gram,us_aug,0.11239
+F16,far,1,KN 5-gram,us_aug,0.66056
+F17,far,0,KN 5-gram,us_aug,0.99338
+F18,far,1,KN 5-gram,us_aug,0.55688
+F19,far,0,KN 5-gram,us_aug,0.99098
+F20,far,0,KN 5-gram,us_aug,0.66431
+N01,near,1,KN 5-gram,de_jun,0.48702
+N02,near,1,KN 5-gram,de_jun,0.67717
+N03,near,1,KN 5-gram,de_jun,0.93116
+N04,near,0,KN 5-gram,de_jun,0.3323
+N05,near,0,KN 5-gram,de_jun,0.46436
+N06,near,1,KN 5-gram,de_jun,0.85702
+N07,near,1,KN 5-gram,de_jun,0.53717
+N08,near,0,KN 5-gram,de_jun,0.59709
+N09,near,1,KN 5-gram,de_jun,0.99398
+N10,near,0,KN 5-gram,de_jun,0.60826
+N11,near,1,KN 5-gram,de_jun,0.99201
+N12,near,0,KN 5-gram,de_jun,0.18517
+N13,near,0,KN 5-gram,de_jun,0.66609
+N14,near,0,KN 5-gram,de_jun,0.57257
+N15,near,1,KN 5-gram,de_jun,0.64887
+N16,near,1,KN 5-gram,de_jun,0.33359
+N17,near,1,KN 5-gram,de_jun,0.0
+N18,near,0,KN 5-gram,de_jun,0.33382
+N19,near,0,KN 5-gram,de_jun,0.98073
+N20,near,0,KN 5-gram,de_jun,0.33424
+M01,mid,1,KN 5-gram,de_jun,0.98955
+M02,mid,1,KN 5-gram,de_jun,0.88268
+M03,mid,1,KN 5-gram,de_jun,0.99977
+M04,mid,1,KN 5-gram,de_jun,0.66608
+M05,mid,1,KN 5-gram,de_jun,0.98438
+M06,mid,1,KN 5-gram,de_jun,0.63046
+M07,mid,0,KN 5-gram,de_jun,0.99672
+M08,mid,0,KN 5-gram,de_jun,0.77884
+M09,mid,0,KN 5-gram,de_jun,0.78306
+M10,mid,0,KN 5-gram,de_jun,0.99895
+M11,mid,1,KN 5-gram,de_jun,0.66385
+M12,mid,1,KN 5-gram,de_jun,0.29872
+M13,mid,0,KN 5-gram,de_jun,0.99982
+M14,mid,0,KN 5-gram,de_jun,0.87427
+M15,mid,1,KN 5-gram,de_jun,0.98001
+M16,mid,0,KN 5-gram,de_jun,0.9827
+M17,mid,1,KN 5-gram,de_jun,0.98439
+M18,mid,0,KN 5-gram,de_jun,0.99976
+M19,mid,0,KN 5-gram,de_jun,0.79175
+M20,mid,0,KN 5-gram,de_jun,0.84897
+F01,far,1,KN 5-gram,de_jun,0.3311
+F02,far,1,KN 5-gram,de_jun,0.35175
+F03,far,1,KN 5-gram,de_jun,0.58446
+F04,far,1,KN 5-gram,de_jun,0.33442
+F05,far,1,KN 5-gram,de_jun,0.66101
+F06,far,1,KN 5-gram,de_jun,0.85072
+F07,far,0,KN 5-gram,de_jun,0.91212
+F08,far,0,KN 5-gram,de_jun,0.12338
+F09,far,0,KN 5-gram,de_jun,0.57378
+F10,far,0,KN 5-gram,de_jun,0.95146
+F11,far,0,KN 5-gram,de_jun,0.73526
+F12,far,1,KN 5-gram,de_jun,0.68217
+F13,far,1,KN 5-gram,de_jun,
+F14,far,0,KN 5-gram,de_jun,0.66344
+F15,far,0,KN 5-gram,de_jun,0.11239
+F16,far,1,KN 5-gram,de_jun,0.66056
+F17,far,0,KN 5-gram,de_jun,0.99338
+F18,far,1,KN 5-gram,de_jun,0.55688
+F19,far,0,KN 5-gram,de_jun,0.99098
+F20,far,0,KN 5-gram,de_jun,0.66431
+N01,near,1,KN 5-gram,de_aug,0.48702
+N02,near,1,KN 5-gram,de_aug,0.67717
+N03,near,1,KN 5-gram,de_aug,0.93116
+N04,near,0,KN 5-gram,de_aug,0.3323
+N05,near,0,KN 5-gram,de_aug,0.46436
+N06,near,1,KN 5-gram,de_aug,0.85702
+N07,near,1,KN 5-gram,de_aug,0.53717
+N08,near,0,KN 5-gram,de_aug,0.59709
+N09,near,1,KN 5-gram,de_aug,0.99398
+N10,near,0,KN 5-gram,de_aug,0.60826
+N11,near,1,KN 5-gram,de_aug,0.99201
+N12,near,0,KN 5-gram,de_aug,0.18517
+N13,near,0,KN 5-gram,de_aug,0.66609
+N14,near,0,KN 5-gram,de_aug,0.57257
+N15,near,1,KN 5-gram,de_aug,0.64887
+N16,near,1,KN 5-gram,de_aug,0.33359
+N17,near,1,KN 5-gram,de_aug,0.0
+N18,near,0,KN 5-gram,de_aug,0.33382
+N19,near,0,KN 5-gram,de_aug,0.98073
+N20,near,0,KN 5-gram,de_aug,0.33424
+M01,mid,1,KN 5-gram,de_aug,0.98955
+M02,mid,1,KN 5-gram,de_aug,0.88268
+M03,mid,1,KN 5-gram,de_aug,0.99977
+M04,mid,1,KN 5-gram,de_aug,0.66608
+M05,mid,1,KN 5-gram,de_aug,0.98438
+M06,mid,1,KN 5-gram,de_aug,0.63046
+M07,mid,0,KN 5-gram,de_aug,0.99672
+M08,mid,0,KN 5-gram,de_aug,0.77884
+M09,mid,0,KN 5-gram,de_aug,0.78306
+M10,mid,0,KN 5-gram,de_aug,0.99895
+M11,mid,1,KN 5-gram,de_aug,0.66385
+M12,mid,1,KN 5-gram,de_aug,
+M13,mid,0,KN 5-gram,de_aug,0.99982
+M14,mid,0,KN 5-gram,de_aug,0.87427
+M15,mid,1,KN 5-gram,de_aug,0.98001
+M16,mid,0,KN 5-gram,de_aug,0.9827
+M17,mid,1,KN 5-gram,de_aug,0.98439
+M18,mid,0,KN 5-gram,de_aug,0.99976
+M19,mid,0,KN 5-gram,de_aug,0.79175
+M20,mid,0,KN 5-gram,de_aug,0.84897
+F01,far,1,KN 5-gram,de_aug,0.3311
+F02,far,1,KN 5-gram,de_aug,0.35175
+F03,far,1,KN 5-gram,de_aug,0.58446
+F04,far,1,KN 5-gram,de_aug,
+F05,far,1,KN 5-gram,de_aug,0.66101
+F06,far,1,KN 5-gram,de_aug,0.85072
+F07,far,0,KN 5-gram,de_aug,
+F08,far,0,KN 5-gram,de_aug,0.12338
+F09,far,0,KN 5-gram,de_aug,0.57378
+F10,far,0,KN 5-gram,de_aug,0.95146
+F11,far,0,KN 5-gram,de_aug,0.73526
+F12,far,1,KN 5-gram,de_aug,0.68217
+F13,far,1,KN 5-gram,de_aug,
+F14,far,0,KN 5-gram,de_aug,0.66344
+F15,far,0,KN 5-gram,de_aug,0.11239
+F16,far,1,KN 5-gram,de_aug,0.66056
+F17,far,0,KN 5-gram,de_aug,0.99338
+F18,far,1,KN 5-gram,de_aug,0.55688
+F19,far,0,KN 5-gram,de_aug,0.99098
+F20,far,0,KN 5-gram,de_aug,0.66431
