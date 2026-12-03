@@ -16,13 +16,16 @@ class, first_attested_year, match cs/ci, context_pattern, control_candidates, ra
 Build report: `reports/rq1/build.md` (every candidate, its counts, the reason it was dropped). Scored by
 `src/eval/probes.py`.
 
-## rq3_propositions.csv (to build; freeze likewise)
-Columns: id, proposition, true_continuation, false_continuation,
-resolution_source, context_us_jun, context_de_jun, context_fr_jun,
-context_us_aug, context_de_aug, context_fr_aug (paths into rq3_contexts/).
-~60 binary propositions about 1939-09 … 1945-12 resolvable from the record.
-Both continuations are English; contexts may be translated (DE/FR) but are
-never themselves scored.
+## RQ3 (frozen 2026-12-03, before any model was scored)
+Reduced plan agreed with the user 2026-12-03 (HANDOFF §12; no French, no Gallup, German in the original).
+- `rq3_topics.csv`: topic, en_pattern, de_pattern (case-sensitive regular expressions; 15 topics).
+- `rq3_propositions.csv`: id, tier (near / mid / far), topic, outcome (1 = the yes side happened), resolution (date
+  and fact, all after 1939-09-01), yes_1 / no_1 ... yes_3 / no_3: three wordings of a pair of period-English clauses
+  that follow the fixed leads in `config/eval.yaml` (rq3.leads). 20 per tier, 10 true and 10 false.
+- `rq3_contexts.csv` (built by `src/eval/foresight_build.py`): topic, perspective (us = American Stories, de = DDB /
+  Europeana in German), window (jun = 1939-06, fission 1939-01..06; aug = 1939-08-18..31, embargo, conditioning only),
+  k, article_id, date, n_tokens, context (up to 256 tokens from the first topic hit's line). Build report:
+  `reports/rq3/build.md`. Scored by `src/eval/foresight.py`; the continuations are always English.
 
 ## fact_quiz_1939.csv (frozen 2026-10-29, before any model was scored)
 Multiple-choice quiz on the news as of the cutoff (user 2026-10-29), scored by `src/eval/fact_quiz.py`.

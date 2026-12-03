@@ -5,3 +5,6 @@ ee1d4f980e4a83cfd5939dcce93db5d0f4e49fdaf0fafe00f781641bd504cba5  probes/crossli
 252b73da13f81e9091def94dd3e9226733be73c303fb28b535c4e52b84833b12  probes/rq1_terms.csv  (5080, 2026-12-03, RQ1 terms: C1 25, C2 25, C3 24, C4 25, controls log-matched; src.eval.probe_build code 4b52b4c; frozen before scoring)
 c16ed6135f900bb34b5c61e2e266b56ec2f170686011f4b5da8923c556be5d4a  probes/rq1_contexts.csv  (5080, 2026-12-03, 990 post-cutoff American Stories frames, 10 per term; code 4b52b4c)
 6de9ae0b4ad71180a3098478e7a80b111acd224be12a1fcd79efd0043e72effb  probes/rq1_c4_choice.csv  (2026-12-03, 31 C4 terms, pre-war vs post-war association; frozen before scoring)
+d2154397704f7f025d36d16055c53f58b53b44d0ed653e5204d3887888d0ef94  probes/rq3_topics.csv  (2026-12-03, 15 topics, English and German case-sensitive patterns; frozen before scoring)
+00d6540854bdc4ea2902d83761243af392bfc0ad37dcd3560746ec39d979b5af  probes/rq3_propositions.csv  (2026-12-03, 60 propositions: near / mid / far x 10 true + 10 false, 3 wordings each; frozen before scoring)
+55249f033cc670a7f5ae3bdef68d8c5476089255b5f6992161d0341eccac1c9c  probes/rq3_contexts.csv  (5080, 2026-12-03, 168 passages: 15 topics x US / DE x June / late August, 3 per cell, 4 cells empty; src.eval.foresight_build code 795afc1)
