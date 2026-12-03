@@ -36,6 +36,7 @@ rq1:
   freq_window: ["1930-01-01", "1939-06-30"]    # split train: control (and term) training frequency
   post_window: ["1939-09-01", "1955-12-31"]    # split post (never trained on): term frequency and contexts
   per_class: 25                 # fallback size of the progress report's plan (user 2026-12-03)
+  new_max_train_ratio: 0.1      # C1 / C2 are new words: training frequency must stay below 10 % of the post-cutoff one
   contexts_per_term: 10
   reservoir: 60                 # candidate documents kept per term (smallest seeded hash) before the checks
   context_chars: 600            # text before the term (about 150 tokens), cut forward to a word start

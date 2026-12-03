@@ -13,7 +13,11 @@ Then per term, frames are taken in hash order if they are long enough, letter sh
 occurrence of the term or of any of its control candidates (any case), and do not end like a frame already taken
 (same last 120 characters: a reprint); up to contexts_per_term. Control = the candidate whose training frequency is
 closest in log to the term's post-cutoff frequency ("as common in the 1930s as the term became after the war").
+C1 and C2 claim words that did not exist before the war: a C1 / C2 term whose training frequency is at least
+new_max_train_ratio (10 %) of its post-cutoff frequency is dropped (added 2026-12-03 after the first build: superpower
+had 0.69 per million training words, the 1920s electric "super-power", against 0.08 after the war).
 Per class, the first per_class terms in file order with contexts_per_term frames and a control are kept.
+The merged scan is cached (data/eval/rq1/scan_<key>.pkl, key = strings, patterns and scan settings) and reused.
 
 Matching: whole words ((?<![A-Za-z0-9]) ... (?![A-Za-z0-9])); spaces and hyphens between the words of a multi-word
 string are interchangeable ("Lend-Lease" = "lend lease"; a hyphen inside a word is not: "black-out" is not "blackout");
@@ -31,6 +35,7 @@ import hashlib
 import heapq
 import json
 import math
+import pickle
 import re
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
@@ -187,13 +192,24 @@ def main() -> None:
     tman = json.loads((troot / "MANIFEST.json").read_text(encoding="utf-8"))
     files = [froot / k for k in sorted(tman["outputs"]) if k.split("/")[0] == "en" and k.split("/")[1] in rq["sources"]]
     c = cand[["term", "cs", "controls", "context_pattern"]].to_dict("list")
-    words, train, post, res = Counter(), Counter(), Counter(), {}
-    with ProcessPoolExecutor(int(rq["workers"])) as ex:
-        for i, o in enumerate(ex.map(scan, [(f, c, rq, seed) for f in files])):
-            words.update(o["words"]), train.update(o["train"]), post.update(o["post"])
-            for t, items in o["res"].items():
-                res.setdefault(t, []).extend(items)
-            print(f"{i + 1}/{len(files)} files; words train {words['train']:,} post {words['post']:,}", flush=True)
+    # the scan depends on the strings, patterns and scan settings only; a cached scan is reused when they match
+    scan_key = hashlib.sha256(json.dumps([c, {k: rq[k] for k in ("freq_window", "post_window", "ocr_gates",
+                                         "context_chars", "reservoir", "sources")}, seed, [str(f) for f in files]],
+                                         sort_keys=True, default=str).encode()).hexdigest()
+    cache = repo_path(cfg["data_root"]) / "eval" / "rq1" / f"scan_{scan_key[:12]}.pkl"
+    if cache.exists():
+        words, train, post, res = pickle.loads(cache.read_bytes())
+        print(f"reusing {cache}", flush=True)
+    else:
+        words, train, post, res = Counter(), Counter(), Counter(), {}
+        with ProcessPoolExecutor(int(rq["workers"])) as ex:
+            for i, o in enumerate(ex.map(scan, [(f, c, rq, seed) for f in files])):
+                words.update(o["words"]), train.update(o["train"]), post.update(o["post"])
+                for t, items in o["res"].items():
+                    res.setdefault(t, []).extend(items)
+                print(f"{i + 1}/{len(files)} files; words train {words['train']:,} post {words['post']:,}", flush=True)
+        cache.parent.mkdir(parents=True, exist_ok=True)
+        cache.write_bytes(pickle.dumps((words, train, post, res)))
     per_m = lambda cnt, win, s, cs: cnt[key(s, cs)] / words[win] * 1e6 if words[win] else 0.0   # noqa: E731
     rows, frames = [], []
     kept = Counter()
@@ -204,7 +220,10 @@ def main() -> None:
         tpost = per_m(post, "post", t, cs)
         control = choose_control(tpost, ctrls, tf)
         got = pick_frames(items, [word_regex(x, False) for x in [t] + ctrls], rq)
+        ttrain = per_m(train, "train", t, cs)
+        not_new = cl in ("C1", "C2") and ttrain >= float(rq["new_max_train_ratio"]) * tpost
         reason = ("no control with training occurrences" if control is None else
+                  f"not new: training {ttrain:.3f} >= {rq['new_max_train_ratio']} x post" if not_new else
                   f"{len(got)} frames < {rq['contexts_per_term']}" if len(got) < int(rq["contexts_per_term"]) else
                   f"class already has {rq['per_class']}" if kept[cl] >= int(rq["per_class"]) else "")
         if not reason:

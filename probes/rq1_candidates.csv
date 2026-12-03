@@ -68,7 +68,7 @@ Big Three,C3,1943,cs,\bBig Three (conference|meeting|leaders|talks|powers|foreig
 G.I.,C3,1943,cs,\bG\. ?I\.('?s)?,doughboy;soldier;recruit,galvanized iron / government issue -> US soldier
 maquis,C3,1944,ci,,guerrillas;patriots;irregulars,Corsican scrubland -> French resistance fighters
 commando,C3,1940,ci,\bcommandos?\b,raiders;marines;shock troops,Boer unit -> British raiding force
-underground,C3,1940,ci,\b(the|an?|French|Dutch|Polish|Norwegian|Danish|Belgian|Czech) underground\b(?! (railway|railroad|passage|tunnel|cable|water|mine))|\bunderground (movement|fighters?|leaders?|newspapers?|army),secret society;opposition;conspiracy,subway / mining -> resistance movement
+underground,C3,1940,ci,\b(French|Dutch|Polish|Norwegian|Danish|Belgian|Czech|Yugoslav|Greek|Italian|German|anti-Nazi) underground\b|\bunderground (movement|fighters?|leaders?|newspapers?|army|forces|organization)\b,secret society;opposition;conspiracy,subway / mining -> resistance movement
 containment,C3,1947,ci,\bcontainment (policy|of (communism|Communism|Russia|the Soviet))|\bpolicy of containment\b,isolation;encirclement;quarantine,general -> Kennan's policy 1947
 unconditional surrender,C3,1943,ci,,armistice;capitulation;peace terms,Grant (1862) -> Casablanca 1943
 WAVES,C3,1942,cs,\bWAVES?\b,nurses;yeomanettes;stenographers,waves -> women's naval reserve 1942
@@ -95,7 +95,7 @@ Corregidor,C4,1942,cs,,Gibraltar;Malta;Cavite,fortress -> siege and surrender
 Guadalcanal,C4,1942,cs,,Samoa;Tahiti;Fiji,island -> campaign
 Iwo Jima,C4,1945,cs,,Guam;Wake Island;Formosa,island -> battle
 Okinawa,C4,1945,cs,,Formosa;Hainan;Kyushu,island -> battle
-Midway,C4,1942,cs,\b([Bb]attle of|at|off|from|near) Midway\b|\bMidway (Island|island|Islands|atoll)\b,Wake Island;Guam;Samoa,island -> battle
+Midway,C4,1942,cs,\b([Bb]attle of|at|off|near) Midway\b|\bMidway (Island|island|Islands|atoll)\b,Wake Island;Guam;Samoa,island -> battle
 Anzio,C4,1944,cs,,Naples;Salerno;Gaeta,town -> beachhead
 Bastogne,C4,1944,cs,,Liege;Namur;Sedan,town -> siege
 Stalingrad,C4,1942,cs,,Kharkov;Kiev;Odessa,city -> battle
