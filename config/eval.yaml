@@ -80,6 +80,19 @@ rq3:
     - {name: RNN, run: rnn_50m, checkpoint: step_045776.pt}
     - {name: KN 5-gram, kenlm: ngram_kn5}
 
+caqa_sanity:
+  # success criterion 5 (HANDOFF §2; design agreed with the user 2026-12-03): answer bits per byte on the frozen
+  # ChroniclingAmericaQA test items of the fine-tuning pairs (data/finetune, sha256 in probes/CHECKSUMS), with the
+  # passage and with the question only; scored by src.eval.sanity_caqa
+  before: "1919-12-31"          # the pre-1920 subset (passage dates from the page id); "all" adds the 1920 pages
+  batch_rows: 16
+  models:                       # the first is the base of every paired difference
+    - {name: Transformer, run: main_s335m, checkpoint: step_045776.pt}
+    - {name: GRU, run: gru_50m, checkpoint: step_045776.pt}
+    - {name: LSTM, run: lstm_50m, checkpoint: step_045776.pt}
+    - {name: RNN, run: rnn_50m, checkpoint: step_045776.pt}
+    - {name: KN 5-gram, kenlm: ngram_kn5}
+
 crosslingual:
   # twin decision (user 2026-10-22, criterion agreed; HANDOFF §12): does a German article make a native English
   # sentence on the same topic more probable than a German article on another topic?
