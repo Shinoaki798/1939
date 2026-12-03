@@ -11,6 +11,20 @@ bpb_by_year:
   stride: 2048                  # documents longer than the context: windows of `context` advancing by this
   batch_tokens: {transformer: 16384, recurrent: 131072}
 
+ocr_covariate:
+  # OCR quality regressed out of the per-year curve (HANDOFF §5.3, criterion 2; design agreed 2026-12-03, user):
+  # byte-weighted LS with year fixed effects on the per-document scores of bpb_by_year; CIs resample documents
+  # within each year and refit
+  runs: [main_s335m, gru_50m, lstm_50m, rnn_50m, ngram_kn5]
+  variants:                     # covariate sets; "raw" = none. A missing OCR score (< 20 scorable tokens) is filled
+    raw: []                     # with the pooled mean and flagged by ocr_missing (missing-indicator method)
+    ocr: [ocr_hit, ocr_word_share, ocr_missing]                    # the reported adjustment
+    ocr_length: [ocr_hit, ocr_word_share, ocr_missing, log_bytes]  # robustness only (length is not in HANDOFF)
+  cutoff: "1939-07-01"          # t = 0 of the step / slope fit
+  window: ["1930-01-01", "1945-12-31"]     # Test-A + 1939 H1 + Test-B (embargo already excluded from the sets)
+  local: [["1939-01-01", "1939-06-30"], ["1939-09-01", "1939-12-31"]]   # last held-out months before vs first after
+  gap: [[1930, 1938], [1940, 1955]]        # mean of yearly values, post minus pre (the number reported since 10-22)
+
 crosslingual:
   # twin decision (user 2026-10-22, criterion agreed; HANDOFF §12): does a German article make a native English
   # sentence on the same topic more probable than a German article on another topic?
