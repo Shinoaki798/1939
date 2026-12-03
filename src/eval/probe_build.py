@@ -15,8 +15,9 @@ occurrence of the term or of any of its control candidates (any case), and do no
 closest in log to the term's post-cutoff frequency ("as common in the 1930s as the term became after the war").
 Per class, the first per_class terms in file order with contexts_per_term frames and a control are kept.
 
-Matching: whole words ((?<![A-Za-z0-9]) ... (?![A-Za-z0-9])); spaces and hyphens inside a multi-word string are
-interchangeable ("black-out curtain"); match cs = case-sensitive, ci = any case (candidates follow their term). The
+Matching: whole words ((?<![A-Za-z0-9]) ... (?![A-Za-z0-9])); spaces and hyphens between the words of a multi-word
+string are interchangeable ("Lend-Lease" = "lend lease"; a hyphen inside a word is not: "black-out" is not "blackout");
+match cs = case-sensitive, ci = any case (candidates follow their term). The
 surface form as printed is kept for scoring.
 
     python -m src.eval.probe_build [--dry-run]

@@ -13,10 +13,10 @@ RQ = {"freq_window": ["1930-01-01", "1939-06-30"], "post_window": ["1939-09-01",
 
 
 def test_matcher_whole_words_case_and_separators():
-    m = Matcher([("blackout curtain", False), ("radar", False), ("NATO", True), ("Big Three", True)])
-    text = "Black-out  curtain; radars, Radar. NATO nato Big Three big three"
+    m = Matcher([("Lend-Lease", False), ("radar", False), ("NATO", True), ("Big Three", True)])
+    text = "lend  lease; radars, Radar. NATO nato Big Three big three"
     got = [(text[s:e], k) for s, e, k in m.find(text)]
-    assert ("Black-out  curtain", key("blackout curtain", False)) in got
+    assert ("lend  lease", key("Lend-Lease", False)) in got
     assert ("Radar", ("radar", False)) in got and not any(g[0] == "radars" for g in got)
     assert ("NATO", ("NATO", True)) in got and not any(g[0] == "nato" for g in got)
     assert [g[0] for g in got].count("Big Three") == 1 and "big three" not in [g[0] for g in got]
