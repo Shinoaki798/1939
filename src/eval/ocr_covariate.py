@@ -46,6 +46,7 @@ from src.data.download import load_config, repo_path
 from src.eval.bpb_by_year import scores_path
 
 OCR = ("ocr_hit", "ocr_word_share")
+STEP = ("pre_slope", "jump", "slope_change", "post_slope")
 
 
 def sha256(path) -> str:
@@ -177,18 +178,20 @@ def analyse(d: pd.DataFrame, oc: dict, n_boot: int, seed: int) -> dict:
             boot[v].append(statistics(d, wb, names, groups, masks, gap_idx))
     r = lambda x: round(float(x), 5)                                     # noqa: E731
     ci = lambda p, s: [r(p), r(np.nanpercentile(s, 2.5)), r(np.nanpercentile(s, 97.5))]   # noqa: E731
-    out = {}
+    out, draws = {}, {}
     for v, names in oc["variants"].items():
         p, B = point[v], boot[v]
         adj_b = np.stack([b["adj"] for b in B])
+        draws[v] = {"point": {**dict(zip(STEP, p["step"])), "local": p["local"], "gap": p["gap"]},
+                    "boot": {**{k: np.array([b["step"][j] for b in B]) for j, k in enumerate(STEP)},
+                             "local": np.array([b["local"] for b in B]), "gap": np.array([b["gap"] for b in B])}}
         out[v] = {
             "covariates": names,
             "coef": {n: ci(p["b"][j], [b["b"][j] for b in B]) for j, n in enumerate(names)},
             "r2_within": r(p["r2"]),
             "years": [{"year": int(y), "adjusted": r(p["adj"][i]), "ci_lo": r(np.percentile(adj_b[:, i], 2.5)),
                        "ci_hi": r(np.percentile(adj_b[:, i], 97.5))} for i, y in enumerate(years)],
-            "step": {k: ci(p["step"][j], [b["step"][j] for b in B])
-                     for j, k in enumerate(("pre_slope", "jump", "slope_change", "post_slope"))},
+            "step": {k: ci(p["step"][j], [b["step"][j] for b in B]) for j, k in enumerate(STEP)},
             "local": ci(p["local"], [b["local"] for b in B]),
             "gap": ci(p["gap"], [b["gap"] for b in B]),
         }
@@ -204,7 +207,15 @@ def analyse(d: pd.DataFrame, oc: dict, n_boot: int, seed: int) -> dict:
     info = {"documents": int(len(d)), "ocr_missing_documents": int(d["ocr_missing"].sum()),
             "ocr_missing_bytes_share": r(d.loc[d["ocr_missing"] == 1, "w"].sum() / d["w"].sum()),
             "undated_documents": int((~dated).sum()), **{f"{k}_documents": int(m.sum()) for k, m in masks.items()}}
-    return {"info": info, "years": yr, "variants": out}
+    return {"info": info, "years": yr, "variants": out, "_draws": draws}
+
+
+def paired(base: dict, other: dict, variant: str) -> dict:
+    """other minus base for every step statistic; CIs from the shared resamples (same documents, same draws)."""
+    a, b = base[variant], other[variant]
+    return {k: [round(float(b["point"][k] - a["point"][k]), 5),
+                round(float(np.nanpercentile(b["boot"][k] - a["boot"][k], 2.5)), 5),
+                round(float(np.nanpercentile(b["boot"][k] - a["boot"][k], 97.5)), 5)] for k in a["point"]}
 
 
 def ts(oc: dict, date: str) -> float:
@@ -238,6 +249,14 @@ def summary(results: dict) -> str:
                 st = s["step"]
                 out.append(f"| {run} | {v} | {coef} | {s['r2_within']:.3f} | {fmt(st['jump'])} | {fmt(st['slope_change'])} "
                            f"| {fmt(st['pre_slope'])} | {fmt(st['post_slope'])} | {fmt(s['local'])} | {fmt(s['gap'])} |")
+        out.append("")
+        base = rows[0][0]
+        out += [f"Paired differences, model minus {base} (same documents and resamples):", "",
+                "| model | variant | jump | slope change | post slope | local | gap |", "|---|---|---|---|---|---|---|"]
+        for run, res in rows[1:]:
+            for v, s in res[f"paired_minus_{base}"].items():
+                out.append(f"| {run} | {v} | {fmt(s['jump'])} | {fmt(s['slope_change'])} | {fmt(s['post_slope'])} "
+                           f"| {fmt(s['local'])} | {fmt(s['gap'])} |")
         out.append("")
         run, res = rows[0]
         adj = {v: {y["year"]: y for y in s["years"]} for v, s in res["variants"].items()}
@@ -284,6 +303,14 @@ def main() -> None:
             print(f"{run} {lang}: b {ocr['coef']}, R2w {ocr['r2_within']}, jump {ocr['step']['jump']}, "
                   f"slope change {ocr['step']['slope_change']}, gap raw {res['variants']['raw']['gap']} "
                   f"-> {ocr['gap']}", flush=True)
+        base = runs[0]
+        for run in runs:                                  # paired differences need every run's draws first
+            res = results[run][lang]
+            if run != base:
+                res[f"paired_minus_{base}"] = {v: paired(results[base][lang]["_draws"], res["_draws"], v)
+                                               for v in oc["variants"]}
+        for run in runs:
+            results[run][lang].pop("_draws")
     created = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     for run, res in results.items():
         (out_dir / f"{run}.json").write_text(json.dumps({"run": run, "created_at": created, "config": oc} | res,

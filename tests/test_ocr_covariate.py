@@ -5,7 +5,7 @@ import math
 import numpy as np
 import pandas as pd
 
-from src.eval.ocr_covariate import analyse, fit, prepare, resample_counts, step
+from src.eval.ocr_covariate import analyse, fit, paired, prepare, resample_counts, step
 
 OC = {"variants": {"raw": [], "ocr": ["ocr_hit", "ocr_word_share", "ocr_missing"]},
       "cutoff": "1939-07-01", "window": ["1930-01-01", "1945-12-31"],
@@ -96,3 +96,14 @@ def test_analyse_end_to_end():
     assert abs(ocr["gap"][0] - 0.2) < 0.02 and abs(ocr["local"][0] - 0.2) < 0.03
     assert len(res["years"]) == 16 and res["info"]["undated_documents"] == 0
     assert all(y["ci_lo"] <= y["adjusted"] <= y["ci_hi"] for y in ocr["years"])
+
+
+def test_paired_difference_uses_the_shared_resamples():
+    scores, cov = synthetic(n_per_year=80)
+    a = analyse(prepare(scores, cov, "1939-07-01"), OC, n_boot=40, seed=5)
+    s2 = scores.assign(nll=scores["nll"] + 0.05 * np.log(2) * scores["n_bytes"] * (scores["year"] >= 1940))
+    b = analyse(prepare(s2, cov, "1939-07-01"), OC, n_boot=40, seed=5)
+    same = paired(a["_draws"], a["_draws"], "ocr")
+    assert all(v == [0.0, 0.0, 0.0] for v in same.values())
+    gap = paired(a["_draws"], b["_draws"], "ocr")["gap"]
+    assert abs(gap[0] - 0.05) < 1e-6 and gap[2] - gap[1] < 1e-6      # a constant shift: no spread across resamples
