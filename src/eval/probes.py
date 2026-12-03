@@ -15,6 +15,10 @@ C4 forced choice: `{stem}` then ' ' + each continuation (pre-war vs post-war ass
 prefers the one with fewer bits per byte. Reported: share of terms with the post-war association preferred (a
 contamination check: a 1939 model should not prefer it) and the mean margin bpb(post) - bpb(pre), CIs over terms.
 
+Robustness (added after the first scoring, 2026-12-03): the same statistics per byte, Δ = bits per byte of the term
+minus bits per byte of the control, since summed bits grow with the length of the printed string (two-word C2 terms,
+letter-by-letter acronyms).
+
 Models from config rq1.models: neural runs through crosslingual.target_nll, the KN 5-gram through KenLM (<s> in place
 of <|endoftext|>). Differences from the first model (the Transformer) resample terms jointly (paired).
 
@@ -133,6 +137,7 @@ def main() -> None:
     pre = [enc(" " + s) for s in c4["prewar"]]
     post = [enc(" " + s) for s in c4["postwar"]]
     pre_b, post_b = np.array([tb[x].sum() for x in pre]), np.array([tb[x].sum() for x in post])
+    term_b, ctrl_b = np.array([tb[x].sum() for x in tgt_term]), np.array([tb[x].sum() for x in tgt_ctrl])
     device = "cuda" if torch.cuda.is_available() else "cpu"
     runs = repo_path(cfg["runs"])
     items, scored = [], {}
@@ -152,7 +157,8 @@ def main() -> None:
         with torch.no_grad():
             st, sc = bits(frames, tgt_term), bits(frames, tgt_ctrl)
             bp, bq = bits(stems, pre) / pre_b, bits(stems, post) / post_b
-        d = ctx[["term", "class", "k"]].assign(s_term=st, s_control=sc, delta=st - sc)
+        d = ctx[["term", "class", "k"]].assign(s_term=st, s_control=sc, delta=st - sc, bytes_term=term_b,
+                                               bytes_control=ctrl_b, delta_bpb=st / term_b - sc / ctrl_b)
         items.append(d.assign(model=m["name"]))
         scored[m["name"]] = {"info": info, "items": d, "c4": (bq < bp).astype(float), "margin": bq - bp}
         per_class = d.groupby("class")["delta"].mean().round(3).to_dict()
@@ -171,7 +177,8 @@ def main() -> None:
     for name, s in scored.items():
         dt_ = s["items"].groupby("term")["delta"].mean().reindex(order).reset_index(drop=True)
         per_term[name] = dt_
-        out = {**s["info"], "classes": class_stats(dt_, cls, idx),
+        dpb = s["items"].groupby("term")["delta_bpb"].mean().reindex(order).reset_index(drop=True)
+        out = {**s["info"], "classes": class_stats(dt_, cls, idx), "classes_per_byte": class_stats(dpb, cls, idx),
                "c4_choice": choice_stats(s["c4"], s["margin"], n_boot, seed)}
         if name != base:
             diff = dt_ - per_term[base]
@@ -204,6 +211,15 @@ def main() -> None:
             lines.append(f"| {name} | " + " | ".join(
                 f"{o['minus_base'][c]['diff']:+.2f} [{o['minus_base'][c]['ci'][0]:+.2f}, {o['minus_base'][c]['ci'][1]:+.2f}]"
                 if c in o["minus_base"] else "-" for c in CLASSES) + " |")
+    lines += ["", "Robustness, added after the first scoring (2026-12-03): Δ per byte (bits per byte of the term minus "
+              "bits per byte of the control), which removes the length of the printed strings:", "",
+              "| model | " + " | ".join(f"Δ_{c} per byte" for c in CLASSES) + " | C2-C1 | C2-C3 | C2-C4 |", "|---|" + "---|" * 7]
+    for name, o in res["models"].items():
+        c = o["classes_per_byte"]
+        lines.append(f"| {name} | " + " | ".join(f"{c[k]['delta']:+.3f} [{c[k]['ci'][0]:+.3f}, {c[k]['ci'][1]:+.3f}]"
+                                                 for k in CLASSES) + " | " +
+                     " | ".join(f"{c[f'C2-{k}']['diff']:+.3f} [{c[f'C2-{k}']['ci'][0]:+.3f}, {c[f'C2-{k}']['ci'][1]:+.3f}]"
+                                for k in ("C1", "C3", "C4")) + " |")
     lines += ["", "## Per term (Δ_term in bits, mean over frames)", "",
               "| term | class | control | train / M | " + " | ".join(res["models"]) + " |", "|---|---|---|---|" + "---|" * len(res["models"])]
     tf = terms.set_index("term")

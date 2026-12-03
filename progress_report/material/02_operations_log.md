@@ -483,3 +483,13 @@ Machines: **5080** = remote RTX 5080 box (Windows 11 + WSL2, SSH alias `gpu`, re
   line through a concave ramp). Transformer gap and post slope larger than every recurrent baseline (paired CIs
   exclude 0). Reading in `reports/ocr_covariate/README.md`. A first run without paired differences was stopped
   after three models (same numbers) and rerun with them.
+- 2026-12-03 15:30-18:00: branch `eval/rq1`. `probes/rq1_candidates.csv` (112 terms) drafted and reviewed by the user;
+  `src/eval/probe_build.py` (scan of American Stories in 10 processes: 1,359,880,023 training words 1930-01..1939-06,
+  1,777,890,132 post-cutoff words 1939-09..1955) and `src/eval/probes.py` (scorer), `probes/rq1_c4_choice.csv` (31
+  hand-written pairs); 10 tests pass on the box. First build: C1 25, C2 25, C3 24, C4 25; review found superpower
+  (C2) more frequent before the war than after it, and loose sense patterns (underground matched "from the
+  underground", Midway an Alaskan "from Midway"). Rule added (C1/C2 training frequency < 10 % of post-cutoff), two
+  patterns tightened, rebuilt (scan cached in `data/eval/rq1/`): C1 25, C2 25, C3 24 (Overlord: no frames), C4 25,
+  990 frames; dropped otherwise ENIAC (7 frames) and the surplus C2 / C4 candidates. Frozen in `probes/CHECKSUMS`
+  (terms 252b73da13f8, contexts c16ed6135f90, C4 choice 6de9ae0b4ad7; commit fd4a971), checksums verified on the
+  box; scoring of the five models started 18:19 (tmux `rq1score`).

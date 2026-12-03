@@ -129,3 +129,12 @@ Each entry: problem → cause → fix → effect. Material for the "challenges" 
 31. **1939 mixes documents from both sides of the cutoff** (2026-12-03): one fixed effect for 1939 would let the
     January-June vs September-December contrast leak into the OCR coefficient. -> The fixed-effect groups split 1939
     at the cutoff; the yearly adjusted value is the byte-weighted mean of the per-document adjusted bpb (same formula).
+32. **A "new" compound that was old** (2026-12-03): the first RQ1 build kept superpower as a C2 coinage, but it has
+    937 training hits (0.69 per million words; the 1920s-30s electric "super-power" grids) against 0.08 per million
+    after the war. -> Rule for C1 / C2 (training frequency < 10 % of post-cutoff), applied before any scoring; it drops
+    only superpower. Other spot checks: "Iwo Jima" is rare in post-cutoff American Stories (3 hits in 1945, "Iwo"
+    alone 40; OCR), sonar's frames are mostly a Key West paper's sports columns ("Fleet Sonar School" teams) -- kept
+    by the rule, noted as a limitation.
+33. **Hyphens inside a word do not match** (2026-12-03): the matcher treats spaces and hyphens between words as
+    the same ("Lend-Lease" = "lend lease") but not a hyphen inside a word, so "black-out curtain" is not found as
+    "blackout curtain". Accepted: blackout curtain still has 10 frames; the frequency of such terms is a lower bound.
