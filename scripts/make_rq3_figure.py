@@ -23,8 +23,7 @@ sys.path.insert(0, str(REPO / "scripts"))
 from make_baselines_figure import GRID, INK, MAIN, MUTED, RUNS, SURFACE  # noqa: E402
 
 CONDS = ("none", "us_jun", "us_aug", "de_jun", "de_aug")
-LABEL = {"none": "no context", "us_jun": "US June", "us_aug": "US late Aug.", "de_jun": "German June",
-         "de_aug": "German late Aug."}
+LABEL = {"none": "none", "us_jun": "US Jun", "us_aug": "US Aug", "de_jun": "DE Jun", "de_aug": "DE Aug"}
 COLOR = {"Transformer": MAIN[2], "GRU": RUNS[0][2], "LSTM": RUNS[1][2], "RNN": RUNS[2][2], "KN 5-gram": RUNS[3][2]}
 TIER_COLOR = {"near": "#2a78d6", "mid": "#eb6834", "far": "#1baf7a"}
 
