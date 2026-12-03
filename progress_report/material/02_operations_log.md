@@ -511,3 +511,8 @@ Machines: **5080** = remote RTX 5080 box (Windows 11 + WSL2, SSH alias `gpu`, re
   DE June 0.333, DE Aug 0.333 (chance 0.25); AUC 0.53-0.57, all CIs include 0.5; mean p 0.72 for true and 0.67 for
   false propositions (yes bias); no context or perspective effect; mid tier better than the KN 5-gram (-0.07 [-0.14,
   -0.02]); criteria not met. Reading in `reports/rq3/README.md`.
+- 2026-12-03 18:43-18:50: branch `eval/caqa`. `src/eval/sanity_caqa.py` (+ test; 8 tests pass with test_finetune)
+  on the 5080 -> `reports/caqa_sanity/{caqa.json,caqa.md}`. 2,000 items (1,990 pre-1920). With the passage /
+  question only (bpb): Transformer 1.277 / 1.771 (gain +0.494 [+0.467, +0.522]), GRU 1.990 / 2.098, LSTM 1.954 /
+  2.037, RNN 2.136 / 2.150, KN 5-gram 2.264 / 2.264 (gain 0: the 5-gram never sees the passage). The Transformer's
+  1.2766 matches the fine-tuning evaluation's "before" 1.2765. Reading in `reports/caqa_sanity/README.md`.

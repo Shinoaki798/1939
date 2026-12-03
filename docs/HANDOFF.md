@@ -783,6 +783,9 @@ Dated entries; each supersedes anything above it that it contradicts.
   passages; Brier and AUC against chance, no context and the KN 5-gram. Gallup dropped (the volume is not available;
   figures from memory would not be reliable). Frozen 12-03 before scoring. Results in `reports/rq3/README.md` (no
   foresight; criteria not met).
+- **2026-12-03 — ChroniclingAmericaQA sanity check (user, my proposal; criterion 5).** The frozen caqa_test items of
+  the fine-tuning pairs (no new test set); answer bits per byte with the passage and with the question only, five
+  models, CIs over items; exact match not used. Results in `reports/caqa_sanity/README.md`.
 
 ---
 

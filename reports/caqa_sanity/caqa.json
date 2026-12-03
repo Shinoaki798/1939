@@ -1,0 +1,256 @@
+{
+ "pairs_sha256": "3cb236de8f295236ccf32b04b5eaf128f133cca42e6967a535f85bddcdeb3951",
+ "items": 2000,
+ "created_at": "2026-12-03T23:44:29+00:00",
+ "git_sha": "ddce8dd05a692d34bb7784605fd00a6c2e8e5239",
+ "base": "Transformer",
+ "models": {
+  "Transformer": {
+   "run": "main_s335m",
+   "checkpoint": "step_045776.pt",
+   "step": 45776,
+   "pre1920": {
+    "question_only": 1.77141,
+    "question_only_ci": [
+     1.7323,
+     1.81085
+    ],
+    "passage": 1.27704,
+    "passage_ci": [
+     1.2413,
+     1.31317
+    ],
+    "passage_gain": 0.49437,
+    "passage_gain_ci": [
+     0.46653,
+     0.52168
+    ],
+    "items": 1990
+   },
+   "all": {
+    "question_only": 1.77059,
+    "question_only_ci": [
+     1.73002,
+     1.81158
+    ],
+    "passage": 1.27655,
+    "passage_ci": [
+     1.23746,
+     1.31142
+    ],
+    "passage_gain": 0.49404,
+    "passage_gain_ci": [
+     0.46911,
+     0.52145
+    ],
+    "items": 2000
+   }
+  },
+  "GRU": {
+   "run": "gru_50m",
+   "checkpoint": "step_045776.pt",
+   "step": 45776,
+   "pre1920": {
+    "question_only": 2.09818,
+    "question_only_ci": [
+     2.05564,
+     2.13825
+    ],
+    "passage": 1.98971,
+    "passage_ci": [
+     1.94961,
+     2.0295
+    ],
+    "passage_gain": 0.10847,
+    "passage_gain_ci": [
+     0.10092,
+     0.11603
+    ],
+    "items": 1990,
+    "passage_minus_base": 0.71267,
+    "passage_minus_base_ci": [
+     0.68248,
+     0.74053
+    ]
+   },
+   "all": {
+    "question_only": 2.0972,
+    "question_only_ci": [
+     2.05264,
+     2.14157
+    ],
+    "passage": 1.98906,
+    "passage_ci": [
+     1.9465,
+     2.03025
+    ],
+    "passage_gain": 0.10813,
+    "passage_gain_ci": [
+     0.10005,
+     0.11519
+    ],
+    "items": 2000,
+    "passage_minus_base": 0.71251,
+    "passage_minus_base_ci": [
+     0.68273,
+     0.7419
+    ]
+   }
+  },
+  "LSTM": {
+   "run": "lstm_50m",
+   "checkpoint": "step_045776.pt",
+   "step": 45776,
+   "pre1920": {
+    "question_only": 2.03734,
+    "question_only_ci": [
+     1.99526,
+     2.07584
+    ],
+    "passage": 1.95395,
+    "passage_ci": [
+     1.91358,
+     1.99269
+    ],
+    "passage_gain": 0.08338,
+    "passage_gain_ci": [
+     0.07517,
+     0.09179
+    ],
+    "items": 1990,
+    "passage_minus_base": 0.67691,
+    "passage_minus_base_ci": [
+     0.64794,
+     0.70541
+    ]
+   },
+   "all": {
+    "question_only": 2.03659,
+    "question_only_ci": [
+     1.9905,
+     2.07909
+    ],
+    "passage": 1.95316,
+    "passage_ci": [
+     1.91004,
+     1.99525
+    ],
+    "passage_gain": 0.08343,
+    "passage_gain_ci": [
+     0.07559,
+     0.0912
+    ],
+    "items": 2000,
+    "passage_minus_base": 0.67661,
+    "passage_minus_base_ci": [
+     0.64788,
+     0.70611
+    ]
+   }
+  },
+  "RNN": {
+   "run": "rnn_50m",
+   "checkpoint": "step_045776.pt",
+   "step": 45776,
+   "pre1920": {
+    "question_only": 2.15028,
+    "question_only_ci": [
+     2.10555,
+     2.19175
+    ],
+    "passage": 2.136,
+    "passage_ci": [
+     2.09289,
+     2.17695
+    ],
+    "passage_gain": 0.01428,
+    "passage_gain_ci": [
+     0.00965,
+     0.01939
+    ],
+    "items": 1990,
+    "passage_minus_base": 0.85896,
+    "passage_minus_base_ci": [
+     0.82764,
+     0.88959
+    ]
+   },
+   "all": {
+    "question_only": 2.14988,
+    "question_only_ci": [
+     2.10468,
+     2.19413
+    ],
+    "passage": 2.13552,
+    "passage_ci": [
+     2.09098,
+     2.1788
+    ],
+    "passage_gain": 0.01436,
+    "passage_gain_ci": [
+     0.00942,
+     0.01897
+    ],
+    "items": 2000,
+    "passage_minus_base": 0.85897,
+    "passage_minus_base_ci": [
+     0.82864,
+     0.89109
+    ]
+   }
+  },
+  "KN 5-gram": {
+   "kenlm": "ngram_kn5",
+   "pre1920": {
+    "question_only": 2.2644,
+    "question_only_ci": [
+     2.22309,
+     2.30372
+    ],
+    "passage": 2.2644,
+    "passage_ci": [
+     2.22309,
+     2.30372
+    ],
+    "passage_gain": 0.0,
+    "passage_gain_ci": [
+     0.0,
+     0.0
+    ],
+    "items": 1990,
+    "passage_minus_base": 0.98736,
+    "passage_minus_base_ci": [
+     0.95399,
+     1.01956
+    ]
+   },
+   "all": {
+    "question_only": 2.26395,
+    "question_only_ci": [
+     2.22097,
+     2.30626
+    ],
+    "passage": 2.26395,
+    "passage_ci": [
+     2.22097,
+     2.30626
+    ],
+    "passage_gain": 0.0,
+    "passage_gain_ci": [
+     0.0,
+     0.0
+    ],
+    "items": 2000,
+    "passage_minus_base": 0.98739,
+    "passage_minus_base_ci": [
+     0.95691,
+     1.01901
+    ]
+   }
+  }
+ },
+ "sensible": {
+  "pre1920": false,
+  "all": false
+ }
+}

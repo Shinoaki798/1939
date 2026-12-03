@@ -63,7 +63,9 @@ Dates are hard (HANDOFF §4). Rewritten 2026-10-19 for the current plan (no tran
       (`src/eval/foresight_build.py`), no Gallup; frozen before scoring; five models; `reports/rq3/` (README),
       `reports/figures/rq3_brier`. No foresight: Transformer Brier 0.32-0.33 (chance 0.25; yes bias), AUC 0.55
       [0.40, 0.70]; contexts and perspectives change nothing measurable; criteria not met.
-- [ ] `src/eval/sanity_caqa.py` (pre-1920 ChroniclingAmericaQA subset).
+- [x] `src/eval/sanity_caqa.py` (pre-1920 ChroniclingAmericaQA subset). Done 2026-12-03 (design agreed with the
+      user): frozen caqa_test items, answer bpb with and without the passage, five models; `reports/caqa_sanity/`
+      (README). Transformer 1.277 with the passage, gain +0.49; every neural model gains; KN 5-gram 0 by construction.
 - [x] Cross-lingual check for the twin decision (user 2026-10-22), on the finished main model. Criterion
       (agreed 10-22): German -> English priming CI excludes 0 and >= 20 % of English -> English -> twin.
       `src/eval/crosslingual.py`, topics `probes/crosslingual_topics.csv` (75), items frozen before scoring.
