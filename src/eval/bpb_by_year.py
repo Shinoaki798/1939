@@ -17,7 +17,9 @@ resampling documents (config `bootstrap`). The Kneser-Ney 5-gram is scored the s
     python -m src.eval.bpb_by_year --run lstm_50m [--checkpoint step_045776.pt] [--langs en,de]
     python -m src.eval.bpb_by_year --kenlm ngram_kn5
     python -m src.eval.bpb_by_year --build-set                     # only (re)build the document sets
-Output: reports/<run>/bpb_by_year.json and .csv (lang, year, documents, tokens, bytes, bpb, ci_lo, ci_hi).
+Output: reports/<run>/bpb_by_year.json and .csv (lang, year, documents, tokens, bytes, bpb, ci_lo, ci_hi), and the
+per-document scores data/eval/bpb_by_year/scores/<run>/<lang>.parquet (article_id, year, n_tokens, n_bytes, nll in
+nats), the input of the OCR covariate regression (src.eval.ocr_covariate).
 """
 from __future__ import annotations
 
@@ -158,6 +160,18 @@ def summarize(d: pd.DataFrame, nll: np.ndarray, lang: str, n_boot: int, seed: in
     return rows
 
 
+def scores_path(cfg: dict, name: str, lang: str) -> Path:
+    return repo_path(cfg["data_root"]) / "eval" / "bpb_by_year" / "scores" / name / f"{lang}.parquet"
+
+
+def save_scores(d: pd.DataFrame, nll: np.ndarray, path: Path) -> str:
+    """Per-document NLL (nats) next to the set's columns; returns the file's sha256."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    t = d[["article_id", "year", "n_tokens", "n_bytes"]].assign(nll=np.asarray(nll, dtype=np.float64))
+    pq.write_table(pa.Table.from_pandas(t, preserve_index=False), path, compression="zstd")
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--run", help="runs/<name>/ of a neural model")
@@ -179,7 +193,7 @@ def main() -> None:
     run_dir = repo_path(cfg["runs"]) / name
     troot = repo_path(cfg["tokenized"])
     rows, info = [], {"run": name, "created_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
-                      "sets_sha256": {k: v[1] for k, v in sets.items()}}
+                      "sets_sha256": {k: v[1] for k, v in sets.items()}, "scores_sha256": {}}
     if args.run:
         run = yaml.safe_load((run_dir / "config.yaml").read_text(encoding="utf-8"))
         ck_name = args.checkpoint or (run_dir / "checkpoints" / "latest.txt").read_text(encoding="utf-8").strip()
@@ -194,10 +208,12 @@ def main() -> None:
             nll = neural_nll(model, document_tokens(d, troot), ctx, int(ecfg["bpb_by_year"]["stride"]),
                              int(ecfg["bpb_by_year"]["batch_tokens"][kind]), device)
             rows += summarize(d, nll, lang, int(ecfg["bootstrap"]), int(ecfg["seed"]))
+            info["scores_sha256"][lang] = save_scores(d, nll, scores_path(cfg, name, lang))
     else:
         for lang, (d, _) in sets.items():
             nll = kenlm_nll(run_dir / "model.binary", document_tokens(d, troot))
             rows += summarize(d, nll, lang, int(ecfg["bootstrap"]), int(ecfg["seed"]))
+            info["scores_sha256"][lang] = save_scores(d, nll, scores_path(cfg, name, lang))
     out = repo_path(cfg["reports"]) / name
     out.mkdir(parents=True, exist_ok=True)
     (out / "bpb_by_year.json").write_text(json.dumps(info | {"rows": rows}, indent=1), encoding="utf-8")

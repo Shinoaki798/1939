@@ -5,7 +5,7 @@ import numpy as np
 import pandas as pd
 import torch
 
-from src.eval.bpb_by_year import neural_nll, pieces, summarize
+from src.eval.bpb_by_year import neural_nll, pieces, save_scores, summarize
 
 
 def test_windows_score_every_token_once_with_history():
@@ -38,3 +38,17 @@ def test_uniform_model_gives_log2_vocab_per_token():
     rows = summarize(d, nll, "en", 200, 0)
     assert rows[0]["bpb"] == round(14 * math.log2(50) / 28, 5)
     assert rows[0]["ci_lo"] <= rows[0]["bpb"] <= rows[0]["ci_hi"]
+
+
+def test_saved_scores_reproduce_the_yearly_bpb(tmp_path):
+    import pyarrow.parquet as pq
+    d = pd.DataFrame({"article_id": ["a", "b", "c"], "year": [1930, 1930, 1941], "n_tokens": [3, 11, 5],
+                      "n_bytes": [7, 21, 12], "bin": ["x", "x", "y"]})
+    nll = np.array([4.0, 9.5, 6.25])
+    sha = save_scores(d, nll, tmp_path / "s" / "en.parquet")
+    t = pq.read_table(tmp_path / "s" / "en.parquet").to_pandas()
+    assert len(sha) == 64 and list(t.columns) == ["article_id", "year", "n_tokens", "n_bytes", "nll"]
+    rows = summarize(d, nll, "en", 10, 0)
+    for r in rows:
+        g = t[t["year"] == r["year"]]
+        assert round(g["nll"].sum() / math.log(2) / g["n_bytes"].sum(), 5) == r["bpb"]
