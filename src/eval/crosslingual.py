@@ -82,15 +82,15 @@ def holdout_texts(cfg: dict, lang: str, sources: list[str], d0: str, d1: str) ->
     return pd.concat(parts, ignore_index=True)
 
 
-def hits(texts, pattern: str) -> np.ndarray:
+def hits(texts, pattern: str, ignore_case: bool = True) -> np.ndarray:
     arr = texts if isinstance(texts, pa.Array) else pa.array(list(texts), type=pa.large_string())
-    return pc.count_substring_regex(arr, pattern, ignore_case=True).to_numpy(zero_copy_only=False)
+    return pc.count_substring_regex(arr, pattern, ignore_case=ignore_case).to_numpy(zero_copy_only=False)
 
 
-def passage(text: str, pattern: str, tok, n_tokens: int, back: int = 200) -> list[int]:
+def passage(text: str, pattern: str, tok, n_tokens: int, back: int = 200, ignore_case: bool = True) -> list[int]:
     """Up to n_tokens tokens from the first hit's line start, or from `back` characters before the hit (at a word
     start) when the line is longer: whole newspaper pages run for thousands of characters without a break."""
-    m = re.search(pattern, text, flags=re.IGNORECASE)
+    m = re.search(pattern, text, flags=re.IGNORECASE if ignore_case else 0)
     if m is None:
         return []
     start = text.rfind("\n", 0, m.start()) + 1

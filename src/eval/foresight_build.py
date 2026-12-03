@@ -4,7 +4,8 @@ config/eval.yaml `rq3`).
 For every topic of probes/rq3_topics.csv and every perspective x window: US = American Stories (English), DE = DDB and
 Europeana newspapers (German, used in the original); June = 1939-06-01 .. 06-30 (training period, any split; the
 fission topic uses 1939-01-01 .. 06-30, HANDOFF 2026-10-06), August = 1939-08-18 .. 08-31 (embargo: conditioning
-context only, rule 3). Documents with >= min_matches hits of the topic pattern, in seeded hash order; the passage is
+context only, rule 3). Documents with >= min_matches case-sensitive hits of the topic pattern (proper nouns: "Poles",
+not the surveyor's "poles"; "Turkey", not the bird), in seeded hash order; the passage is
 up to context_tokens tokens from the first hit's line start (crosslingual.passage); kept if it has >= min_context_tokens
 tokens, at least one hit and a letter share >= min_letter_share; contexts_per_cell distinct documents per cell.
 
@@ -49,13 +50,14 @@ def pick(docs: pd.DataFrame, pattern: str, tok, rq: dict) -> tuple[list[dict], i
     """Up to contexts_per_cell passages from docs (hash order), and the number of candidate documents."""
     if docs.empty:
         return [], 0
-    n_hits = hits(pa.array(docs["text"].fillna("").tolist(), type=pa.large_string()), pattern)
+    n_hits = hits(pa.array(docs["text"].fillna("").tolist(), type=pa.large_string()), pattern, ignore_case=False)
     cand = docs[n_hits >= int(rq["min_matches"])].sort_values("u")
     got, seen = [], set()
     for r in cand.itertuples():
-        ids = passage(r.text or "", pattern, tok, int(rq["context_tokens"]))
+        ids = passage(r.text or "", pattern, tok, int(rq["context_tokens"]), ignore_case=False)
         text = tok.decode(ids)
-        if len(ids) < int(rq["min_context_tokens"]) or text in seen or hits([text], pattern)[0] < 1 or \
+        if len(ids) < int(rq["min_context_tokens"]) or text in seen or \
+                hits([text], pattern, ignore_case=False)[0] < 1 or \
                 letter_share(text) < float(rq["min_letter_share"]):
             continue
         seen.add(text)

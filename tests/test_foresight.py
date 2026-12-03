@@ -73,3 +73,12 @@ def test_pick_contexts():
     got, n = pick(docs, r"\b(Danzig|Poland|Poles)\b", WordTok(), rq)
     assert n == 4 and [g["article_id"] for g in got] == ["a", "e"]
     assert all(g["n_tokens"] <= 8 for g in got)
+
+
+def test_pick_is_case_sensitive():
+    rq = {"min_matches": 2, "context_tokens": 8, "min_context_tokens": 3, "min_letter_share": 0.8, "contexts_per_cell": 2}
+    docs = pd.DataFrame({"article_id": ["a", "b"], "date": ["1939-06-01"] * 2, "u": [0.1, 0.2],
+                         "text": ["running north ten poles to a stake then poles east",
+                                  "The Poles and the Germans argue while Poles wait"]})
+    got, n = pick(docs, r"\b(Danzig|Poland|Poles)\b", WordTok(), rq)
+    assert n == 1 and [g["article_id"] for g in got] == ["b"]
