@@ -456,3 +456,30 @@ Machines: **5080** = remote RTX 5080 box (Windows 11 + WSL2, SSH alias `gpu`, re
 
 - 2026-11-22: progress report revised against the rubric review of 11-21 (user: fix the high and medium items). TinyTeX reinstalled on the 2080 after the system reinstall (`%APPDATA%\TinyTeX`, plus environ, lineno, units, trimspaces via tlmgr) and matplotlib + PyMuPDF (pip --user). Changes in `progress_report/progress_report.tex`: RQ1-RQ3 and bits per byte defined in the project description; the 9-step data paragraph replaced by Table 1 (pipeline, one row per step, with counts: 236.3M ingested, 67.6M selected, dedup EN -3.66M / DE -18k, held out Val 0.93M / test 0.43M articles, paragraphs EN 166M / DE 155M words, OCR gates keep EN 97 % / DE 81 % of words, 12.00B seen, 2.93M rows) and Table 2 (per source x language: training-split words, share kept by the gates, tokens seen per period; from `reports/audit_v1.md` sections 5 and 8), as the TA asked in the proposal feedback; token floor corrected to 20 (articles, speeches, cases) / 50 (pages); Table 3 caption no longer says "same data" (the 5-gram saw the first 1B tokens, per-year sets only); new baseline diagram (`figures/make_baseline.py`, 5.5 in, fonts >= 7.5 pt); feasibility as a dated plan (Table 5: RQ1 probes 29 Nov, RQ3 propositions 2 Dec, scoring 4 Dec, OCR covariate 25 Nov; fallbacks 25 terms per class, 60 propositions, rented GPU; dates and fallbacks proposed by Claude, to be confirmed by the user). Text trimmed to stay at 3 pages of main text; margins and fonts of the course template untouched (user suggested wider margins; not done, the rubric requires the template). `figures/make_results.py`: height 2.05 -> 1.72 in, end labels spaced. Checked with PyMuPDF: references start on page 4, no figure text below 7.5 pt, no overfull boxes.
 - 2026-11-22: name and student number moved out of the committed source too (user: commit a version without e-mail and without name; the user uploads the named build). `progress_report.tex` now prints `\authorid`, empty unless the gitignored `progress_report/author_private.tex` defines it (name, student number, e-mail). Public `progress_report.pdf`: no name, student number or e-mail (text and PDF metadata checked); `progress_report_submission.pdf` (gitignored): all three. Both 3 pages of main text + references.
+
+- 2026-12-02/03: new session on a new local PC (the previous one is out of use; RTX 2080 SUPER 8 GB, repo copied to
+  `C:\Users\27409\Desktop\1939`, clean at 32c7ca4). Tailscale 1.104.7 installed with winget (user OK), signed in by
+  the user. The 5080 had been offline on Tailscale since ~11-11; after the user fixed it over ToDesk it is back
+  (direct route, 280 ms), up since 2026-12-03 ~08:50 EST, WSL and its keepalive task running, nothing else running.
+  Verified on the box: all final checkpoints (main_s335m step_045776, both fine-tuned runs, RNN/LSTM/GRU, KN 5-gram
+  model.binary), `data/{shards,tokenized,filtered,eval,finetune}` present, 734 GB free. The box's VPN (Forest,
+  127.0.0.1:7890) is not running after the reboot; `remote_pull.sh` fell back to a direct GitHub fetch (slow but it
+  worked); small updates go as git bundles (2.1 MB in 74 s).
+- 2026-12-03 09:25: branch `eval/ocr-covariate`. `src.eval.bpb_by_year` now also writes per-document NLL
+  (`data/eval/bpb_by_year/scores/<run>/<lang>.parquet`, sha256 in `bpb_by_year.json`); 3 tests pass on the box.
+  `scripts/rescore_docs.sh` (tmux `rescore`, log `logs/rescore_docs.log`) re-scores the same frozen sets (EN
+  222,843 documents, sha256 522290378170; DE 7,328, b26dc60ba722) for main_s335m, GRU, LSTM, RNN (step_045776) and
+  the KN 5-gram; the yearly numbers must come out unchanged.
+- 2026-12-03 10:15: rescoring done (50 min; main 12 min, each recurrent model ~7 min, KN 5-gram 10 min). All five
+  `reports/<run>/bpb_by_year.csv` are byte-identical to the committed ones; the JSONs differ only in `created_at`
+  and the new `scores_sha256`.
+- 2026-12-03 13:17-13:22: `src.eval.ocr_covariate` (code 940db42; 1,000 resamples within years, paired across models)
+  on the 5080 -> `reports/ocr_covariate/{<run>.json,summary.md}`, figure `reports/figures/ocr_adjusted_bpb_by_year`
+  (`scripts/make_ocr_figure.py`); 10 tests pass (bpb_by_year 3, ocr_covariate 7). English: OCR scores
+  explain 56-65 % of within-year document variance; OCR falls after 1939 (hit rate 0.970 in 1938 -> 0.954 in 1947);
+  Transformer gap 1940-55 minus 1930-38 0.212 raw -> 0.140 [0.135, 0.144] adjusted; adjusted pre-cutoff slope
+  +0.0004 [-0.0008, +0.0016] per year (flat), post-cutoff +0.0235 [+0.0213, +0.0257] until ~1943, then flat;
+  1939-09..12 minus 1939-01..06 +0.0005 [-0.022, +0.023] (no immediate step; the piecewise `jump` +0.035 is the
+  line through a concave ramp). Transformer gap and post slope larger than every recurrent baseline (paired CIs
+  exclude 0). Reading in `reports/ocr_covariate/README.md`. A first run without paired differences was stopped
+  after three models (same numbers) and rerun with them.

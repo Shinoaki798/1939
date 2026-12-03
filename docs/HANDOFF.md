@@ -757,6 +757,16 @@ Dated entries; each supersedes anything above it that it contradicts.
   (`src/eval/fact_quiz.py`, `config/eval.yaml` fact_quiz): tiers standing / recent (last year before the cutoff) /
   post (control, >= 1939-09-01); four candidates; Q&A-column question and statement; length-normalised forced
   choice as RQ1-C4 / RQ3. The items are period English written for the quiz, like the RQ3 continuations.
+- **2026-12-03 — machines and remaining work (user).** The old local PC is out of use; a new PC (RTX 2080 SUPER,
+  repo at the same path, Tailscale installed 12-02) replaces it. Remaining work in the progress report's order:
+  OCR covariate, RQ1, RQ3, ChroniclingAmericaQA sanity check; RQ1 and RQ3 at the fallback sizes (25 terms per
+  class, 60 propositions).
+- **2026-12-03 — OCR covariate design (user, my proposal; §5.3, criterion 2).** Per held-out document, bpb on the
+  filter stage's two OCR scores (lexicon hit rate, word-like share; a missing score is filled with the pooled mean and
+  flagged), byte-weighted LS with year fixed effects (the cutoff year split at the cutoff), adjusted curve at the
+  pooled OCR quality. Step vs slope: piecewise-linear fit (jump and slope change at 1939-07-01) on 1930-01 .. 1945-12
+  by document date, plus 1939-09..12 minus 1939-01..06. Log length only as a robustness variant. All five models
+  (paired differences from shared resamples); German reported. Results in `reports/ocr_covariate/README.md`.
 
 ---
 

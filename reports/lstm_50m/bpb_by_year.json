@@ -1,9 +1,13 @@
 {
  "run": "lstm_50m",
- "created_at": "2026-10-20T11:39:23+00:00",
+ "created_at": "2026-12-03T14:58:17+00:00",
  "sets_sha256": {
   "en": "522290378170ba1dffc379aea96eb4f54024b3ff7ca3e632a24ebd75ddc7685a",
   "de": "b26dc60ba722ecb057db4397cd49e32709bd9649826007495c0c4a9d07ef5d65"
+ },
+ "scores_sha256": {
+  "en": "346e6815e4fa5d3d795073179fcb6584f9a3ae48b90b7baff8db1a92c0778d0e",
+  "de": "dc95278479b35ffbc5ec9790371f2675a66d61885374e8a860a33dadde9ce504"
  },
  "checkpoint": "step_045776.pt",
  "step": 45776,

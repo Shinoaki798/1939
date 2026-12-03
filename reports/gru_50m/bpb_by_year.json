@@ -1,9 +1,13 @@
 {
  "run": "gru_50m",
- "created_at": "2026-10-21T12:31:18+00:00",
+ "created_at": "2026-12-03T14:51:01+00:00",
  "sets_sha256": {
   "en": "522290378170ba1dffc379aea96eb4f54024b3ff7ca3e632a24ebd75ddc7685a",
   "de": "b26dc60ba722ecb057db4397cd49e32709bd9649826007495c0c4a9d07ef5d65"
+ },
+ "scores_sha256": {
+  "en": "2835344958911ecd14d7bd1925c88bfd448cf870b8568fc277b152a71ce2448b",
+  "de": "dd9a980325b6d400a59350be69ca70413399a906fb9555993ae8663c62a2e06a"
  },
  "checkpoint": "step_045776.pt",
  "step": 45776,

@@ -120,3 +120,12 @@ Each entry: problem → cause → fix → effect. Material for the "challenges" 
     text width, printed at 5-6 pt). -> Every figure drawn at 5.5 in with 7.5-8.5 pt fonts, nothing scaled; the
     scripts assert that labels stay inside their boxes; smallest figure text in the built PDF 7.5 pt. The larger
     figures cost about 10 lines, recovered by shorter captions and a few trimmed sentences.
+29. **The per-year curve could not be OCR-adjusted from the saved results** (2026-12-03): `bpb_by_year.py` kept
+    only yearly totals. -> It now also writes per-document NLL; all five models were rescored on the same frozen
+    sets (50 min) and the yearly numbers came out byte-identical, which doubles as a reproducibility check.
+30. **6.7 % of English held-out documents have no OCR score** (2026-12-03): fewer than 20 scorable tokens give NaN
+    (held-out documents are not gated, so they stay in the sets). Dropping them would change the reported curve. ->
+    Pooled mean plus an indicator (missing-indicator method); they are 0.8 % of bytes, indicator coefficient +0.30 bpb.
+31. **1939 mixes documents from both sides of the cutoff** (2026-12-03): one fixed effect for 1939 would let the
+    January-June vs September-December contrast leak into the OCR coefficient. -> The fixed-effect groups split 1939
+    at the cutoff; the yearly adjusted value is the byte-weighted mean of the per-document adjusted bpb (same formula).

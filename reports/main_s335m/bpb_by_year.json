@@ -1,9 +1,13 @@
 {
  "run": "main_s335m",
- "created_at": "2026-10-27T07:28:18+00:00",
+ "created_at": "2026-12-03T14:25:46+00:00",
  "sets_sha256": {
   "en": "522290378170ba1dffc379aea96eb4f54024b3ff7ca3e632a24ebd75ddc7685a",
   "de": "b26dc60ba722ecb057db4397cd49e32709bd9649826007495c0c4a9d07ef5d65"
+ },
+ "scores_sha256": {
+  "en": "10ce8ed4cdc2d1b5cb7669ea925feb60f3470d8d3db51f3e68f8c15320aa8219",
+  "de": "3918240fbb679fbee3254de98adddb7d415fb3ff03961bb466d472df588b7bce"
  },
  "checkpoint": "step_045776.pt",
  "step": 45776,

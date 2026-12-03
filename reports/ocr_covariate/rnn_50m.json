@@ -1,0 +1,3364 @@
+{
+ "run": "rnn_50m",
+ "created_at": "2026-12-03T18:22:03+00:00",
+ "config": {
+  "runs": [
+   "main_s335m",
+   "gru_50m",
+   "lstm_50m",
+   "rnn_50m",
+   "ngram_kn5"
+  ],
+  "variants": {
+   "raw": [],
+   "ocr": [
+    "ocr_hit",
+    "ocr_word_share",
+    "ocr_missing"
+   ],
+   "ocr_length": [
+    "ocr_hit",
+    "ocr_word_share",
+    "ocr_missing",
+    "log_bytes"
+   ]
+  },
+  "cutoff": "1939-07-01",
+  "window": [
+   "1930-01-01",
+   "1945-12-31"
+  ],
+  "local": [
+   [
+    "1939-01-01",
+    "1939-06-30"
+   ],
+   [
+    "1939-09-01",
+    "1939-12-31"
+   ]
+  ],
+  "gap": [
+   [
+    1930,
+    1938
+   ],
+   [
+    1940,
+    1955
+   ]
+  ]
+ },
+ "en": {
+  "info": {
+   "documents": 222843,
+   "ocr_missing_documents": 15029,
+   "ocr_missing_bytes_share": 0.0075,
+   "undated_documents": 0,
+   "window_documents": 69239,
+   "local_pre_documents": 2671,
+   "local_post_documents": 1689,
+   "scores_sha256": "7f325813f354e179560ac1d62ada7e363427cdf40943f726290c78c439351e07",
+   "covariates_sha256": "25c5e8947f7ace8a8e781c86175ce4baacb2b0172dea5657de29be10eac2e84a",
+   "set_sha256": "522290378170ba1dffc379aea96eb4f54024b3ff7ca3e632a24ebd75ddc7685a"
+  },
+  "years": [
+   {
+    "year": 1900,
+    "documents": 1830,
+    "bytes": 1550799,
+    "bpb": 1.80449,
+    "ocr_hit": 0.96695,
+    "ocr_word_share": 0.93148,
+    "missing_bytes_share": 0.00942
+   },
+   {
+    "year": 1901,
+    "documents": 1866,
+    "bytes": 1570992,
+    "bpb": 1.78134,
+    "ocr_hit": 0.96977,
+    "ocr_word_share": 0.9293,
+    "missing_bytes_share": 0.01007
+   },
+   {
+    "year": 1902,
+    "documents": 1970,
+    "bytes": 1706329,
+    "bpb": 1.78736,
+    "ocr_hit": 0.96957,
+    "ocr_word_share": 0.92898,
+    "missing_bytes_share": 0.0081
+   },
+   {
+    "year": 1903,
+    "documents": 1925,
+    "bytes": 1641307,
+    "bpb": 1.74947,
+    "ocr_hit": 0.9712,
+    "ocr_word_share": 0.93389,
+    "missing_bytes_share": 0.00903
+   },
+   {
+    "year": 1904,
+    "documents": 2078,
+    "bytes": 1745733,
+    "bpb": 1.77398,
+    "ocr_hit": 0.97009,
+    "ocr_word_share": 0.9341,
+    "missing_bytes_share": 0.00861
+   },
+   {
+    "year": 1905,
+    "documents": 2039,
+    "bytes": 1743913,
+    "bpb": 1.78483,
+    "ocr_hit": 0.96808,
+    "ocr_word_share": 0.93165,
+    "missing_bytes_share": 0.00763
+   },
+   {
+    "year": 1906,
+    "documents": 2589,
+    "bytes": 2203164,
+    "bpb": 1.78837,
+    "ocr_hit": 0.96735,
+    "ocr_word_share": 0.92853,
+    "missing_bytes_share": 0.00822
+   },
+   {
+    "year": 1907,
+    "documents": 3091,
+    "bytes": 2513536,
+    "bpb": 1.73186,
+    "ocr_hit": 0.97239,
+    "ocr_word_share": 0.93717,
+    "missing_bytes_share": 0.01009
+   },
+   {
+    "year": 1908,
+    "documents": 3801,
+    "bytes": 3178237,
+    "bpb": 1.74202,
+    "ocr_hit": 0.97094,
+    "ocr_word_share": 0.9347,
+    "missing_bytes_share": 0.00904
+   },
+   {
+    "year": 1909,
+    "documents": 4464,
+    "bytes": 3688225,
+    "bpb": 1.74396,
+    "ocr_hit": 0.97087,
+    "ocr_word_share": 0.9328,
+    "missing_bytes_share": 0.00975
+   },
+   {
+    "year": 1910,
+    "documents": 4378,
+    "bytes": 3654125,
+    "bpb": 1.77073,
+    "ocr_hit": 0.9679,
+    "ocr_word_share": 0.93004,
+    "missing_bytes_share": 0.0089
+   },
+   {
+    "year": 1911,
+    "documents": 4581,
+    "bytes": 3687040,
+    "bpb": 1.73665,
+    "ocr_hit": 0.97074,
+    "ocr_word_share": 0.93444,
+    "missing_bytes_share": 0.00893
+   },
+   {
+    "year": 1912,
+    "documents": 4510,
+    "bytes": 3704267,
+    "bpb": 1.73239,
+    "ocr_hit": 0.97025,
+    "ocr_word_share": 0.93546,
+    "missing_bytes_share": 0.00922
+   },
+   {
+    "year": 1913,
+    "documents": 4433,
+    "bytes": 3669344,
+    "bpb": 1.74453,
+    "ocr_hit": 0.96982,
+    "ocr_word_share": 0.93172,
+    "missing_bytes_share": 0.00876
+   },
+   {
+    "year": 1914,
+    "documents": 4591,
+    "bytes": 3709289,
+    "bpb": 1.74636,
+    "ocr_hit": 0.96786,
+    "ocr_word_share": 0.93618,
+    "missing_bytes_share": 0.01006
+   },
+   {
+    "year": 1915,
+    "documents": 4490,
+    "bytes": 3696629,
+    "bpb": 1.74352,
+    "ocr_hit": 0.96726,
+    "ocr_word_share": 0.93451,
+    "missing_bytes_share": 0.00884
+   },
+   {
+    "year": 1916,
+    "documents": 4598,
+    "bytes": 3708067,
+    "bpb": 1.73627,
+    "ocr_hit": 0.96822,
+    "ocr_word_share": 0.93372,
+    "missing_bytes_share": 0.01084
+   },
+   {
+    "year": 1917,
+    "documents": 4538,
+    "bytes": 3715434,
+    "bpb": 1.71885,
+    "ocr_hit": 0.96929,
+    "ocr_word_share": 0.93454,
+    "missing_bytes_share": 0.00825
+   },
+   {
+    "year": 1918,
+    "documents": 4383,
+    "bytes": 3692517,
+    "bpb": 1.74297,
+    "ocr_hit": 0.96799,
+    "ocr_word_share": 0.93431,
+    "missing_bytes_share": 0.00876
+   },
+   {
+    "year": 1919,
+    "documents": 4256,
+    "bytes": 3686763,
+    "bpb": 1.7358,
+    "ocr_hit": 0.96643,
+    "ocr_word_share": 0.93244,
+    "missing_bytes_share": 0.0078
+   },
+   {
+    "year": 1920,
+    "documents": 4493,
+    "bytes": 3683024,
+    "bpb": 1.75375,
+    "ocr_hit": 0.96448,
+    "ocr_word_share": 0.93145,
+    "missing_bytes_share": 0.00853
+   },
+   {
+    "year": 1921,
+    "documents": 4314,
+    "bytes": 3669741,
+    "bpb": 1.73967,
+    "ocr_hit": 0.96564,
+    "ocr_word_share": 0.93141,
+    "missing_bytes_share": 0.00807
+   },
+   {
+    "year": 1922,
+    "documents": 4401,
+    "bytes": 3641652,
+    "bpb": 1.7515,
+    "ocr_hit": 0.96439,
+    "ocr_word_share": 0.9296,
+    "missing_bytes_share": 0.00811
+   },
+   {
+    "year": 1923,
+    "documents": 4510,
+    "bytes": 3719635,
+    "bpb": 1.68285,
+    "ocr_hit": 0.97175,
+    "ocr_word_share": 0.93477,
+    "missing_bytes_share": 0.01013
+   },
+   {
+    "year": 1924,
+    "documents": 4251,
+    "bytes": 3718279,
+    "bpb": 1.69239,
+    "ocr_hit": 0.96987,
+    "ocr_word_share": 0.93384,
+    "missing_bytes_share": 0.00885
+   },
+   {
+    "year": 1925,
+    "documents": 4592,
+    "bytes": 3709837,
+    "bpb": 1.66822,
+    "ocr_hit": 0.97187,
+    "ocr_word_share": 0.93642,
+    "missing_bytes_share": 0.00908
+   },
+   {
+    "year": 1926,
+    "documents": 4602,
+    "bytes": 3681004,
+    "bpb": 1.69475,
+    "ocr_hit": 0.96918,
+    "ocr_word_share": 0.93146,
+    "missing_bytes_share": 0.01018
+   },
+   {
+    "year": 1927,
+    "documents": 4409,
+    "bytes": 3728988,
+    "bpb": 1.64761,
+    "ocr_hit": 0.97197,
+    "ocr_word_share": 0.93572,
+    "missing_bytes_share": 0.00821
+   },
+   {
+    "year": 1928,
+    "documents": 4123,
+    "bytes": 3691778,
+    "bpb": 1.70038,
+    "ocr_hit": 0.96729,
+    "ocr_word_share": 0.93028,
+    "missing_bytes_share": 0.00678
+   },
+   {
+    "year": 1929,
+    "documents": 4240,
+    "bytes": 3716615,
+    "bpb": 1.66532,
+    "ocr_hit": 0.97032,
+    "ocr_word_share": 0.93159,
+    "missing_bytes_share": 0.00647
+   },
+   {
+    "year": 1930,
+    "documents": 4351,
+    "bytes": 3713525,
+    "bpb": 1.65814,
+    "ocr_hit": 0.97041,
+    "ocr_word_share": 0.92976,
+    "missing_bytes_share": 0.00747
+   },
+   {
+    "year": 1931,
+    "documents": 4385,
+    "bytes": 3739655,
+    "bpb": 1.61724,
+    "ocr_hit": 0.97338,
+    "ocr_word_share": 0.93267,
+    "missing_bytes_share": 0.00643
+   },
+   {
+    "year": 1932,
+    "documents": 4095,
+    "bytes": 3722728,
+    "bpb": 1.61141,
+    "ocr_hit": 0.9739,
+    "ocr_word_share": 0.93284,
+    "missing_bytes_share": 0.00642
+   },
+   {
+    "year": 1933,
+    "documents": 4186,
+    "bytes": 3747362,
+    "bpb": 1.62029,
+    "ocr_hit": 0.97253,
+    "ocr_word_share": 0.93525,
+    "missing_bytes_share": 0.00613
+   },
+   {
+    "year": 1934,
+    "documents": 4270,
+    "bytes": 3705940,
+    "bpb": 1.62911,
+    "ocr_hit": 0.97197,
+    "ocr_word_share": 0.93131,
+    "missing_bytes_share": 0.00648
+   },
+   {
+    "year": 1935,
+    "documents": 4260,
+    "bytes": 3711572,
+    "bpb": 1.63336,
+    "ocr_hit": 0.97254,
+    "ocr_word_share": 0.93156,
+    "missing_bytes_share": 0.00642
+   },
+   {
+    "year": 1936,
+    "documents": 4277,
+    "bytes": 3679524,
+    "bpb": 1.64411,
+    "ocr_hit": 0.97109,
+    "ocr_word_share": 0.92956,
+    "missing_bytes_share": 0.00746
+   },
+   {
+    "year": 1937,
+    "documents": 4506,
+    "bytes": 3693811,
+    "bpb": 1.64962,
+    "ocr_hit": 0.97034,
+    "ocr_word_share": 0.93046,
+    "missing_bytes_share": 0.00704
+   },
+   {
+    "year": 1938,
+    "documents": 4563,
+    "bytes": 3674916,
+    "bpb": 1.65416,
+    "ocr_hit": 0.97057,
+    "ocr_word_share": 0.92843,
+    "missing_bytes_share": 0.0077
+   },
+   {
+    "year": 1939,
+    "documents": 4360,
+    "bytes": 3674545,
+    "bpb": 1.66054,
+    "ocr_hit": 0.96919,
+    "ocr_word_share": 0.9306,
+    "missing_bytes_share": 0.00618
+   },
+   {
+    "year": 1940,
+    "documents": 4181,
+    "bytes": 3637643,
+    "bpb": 1.71049,
+    "ocr_hit": 0.96713,
+    "ocr_word_share": 0.92629,
+    "missing_bytes_share": 0.0064
+   },
+   {
+    "year": 1941,
+    "documents": 4497,
+    "bytes": 3644959,
+    "bpb": 1.75097,
+    "ocr_hit": 0.96394,
+    "ocr_word_share": 0.92824,
+    "missing_bytes_share": 0.00696
+   },
+   {
+    "year": 1942,
+    "documents": 4421,
+    "bytes": 3624857,
+    "bpb": 1.75646,
+    "ocr_hit": 0.96751,
+    "ocr_word_share": 0.92808,
+    "missing_bytes_share": 0.00592
+   },
+   {
+    "year": 1943,
+    "documents": 4515,
+    "bytes": 3624477,
+    "bpb": 1.77683,
+    "ocr_hit": 0.96657,
+    "ocr_word_share": 0.9298,
+    "missing_bytes_share": 0.00601
+   },
+   {
+    "year": 1944,
+    "documents": 4369,
+    "bytes": 3591465,
+    "bpb": 1.7986,
+    "ocr_hit": 0.96425,
+    "ocr_word_share": 0.92518,
+    "missing_bytes_share": 0.00588
+   },
+   {
+    "year": 1945,
+    "documents": 4003,
+    "bytes": 3566589,
+    "bpb": 1.83921,
+    "ocr_hit": 0.9611,
+    "ocr_word_share": 0.92115,
+    "missing_bytes_share": 0.00552
+   },
+   {
+    "year": 1946,
+    "documents": 3711,
+    "bytes": 3519025,
+    "bpb": 1.86054,
+    "ocr_hit": 0.95626,
+    "ocr_word_share": 0.91352,
+    "missing_bytes_share": 0.00554
+   },
+   {
+    "year": 1947,
+    "documents": 3523,
+    "bytes": 3437758,
+    "bpb": 1.88515,
+    "ocr_hit": 0.95385,
+    "ocr_word_share": 0.90962,
+    "missing_bytes_share": 0.00514
+   },
+   {
+    "year": 1948,
+    "documents": 3857,
+    "bytes": 3464095,
+    "bpb": 1.85054,
+    "ocr_hit": 0.95709,
+    "ocr_word_share": 0.91453,
+    "missing_bytes_share": 0.00548
+   },
+   {
+    "year": 1949,
+    "documents": 3982,
+    "bytes": 3416357,
+    "bpb": 1.85845,
+    "ocr_hit": 0.95822,
+    "ocr_word_share": 0.91158,
+    "missing_bytes_share": 0.00728
+   },
+   {
+    "year": 1950,
+    "documents": 4248,
+    "bytes": 3467003,
+    "bpb": 1.80574,
+    "ocr_hit": 0.96374,
+    "ocr_word_share": 0.91858,
+    "missing_bytes_share": 0.00686
+   },
+   {
+    "year": 1951,
+    "documents": 4170,
+    "bytes": 3491714,
+    "bpb": 1.79022,
+    "ocr_hit": 0.96642,
+    "ocr_word_share": 0.92005,
+    "missing_bytes_share": 0.00597
+   },
+   {
+    "year": 1952,
+    "documents": 3916,
+    "bytes": 3430665,
+    "bpb": 1.84,
+    "ocr_hit": 0.96243,
+    "ocr_word_share": 0.91673,
+    "missing_bytes_share": 0.0043
+   },
+   {
+    "year": 1953,
+    "documents": 3851,
+    "bytes": 3406224,
+    "bpb": 1.84334,
+    "ocr_hit": 0.96268,
+    "ocr_word_share": 0.91456,
+    "missing_bytes_share": 0.00528
+   },
+   {
+    "year": 1954,
+    "documents": 4073,
+    "bytes": 3439808,
+    "bpb": 1.82782,
+    "ocr_hit": 0.96452,
+    "ocr_word_share": 0.91831,
+    "missing_bytes_share": 0.00456
+   },
+   {
+    "year": 1955,
+    "documents": 3927,
+    "bytes": 3424607,
+    "bpb": 1.87107,
+    "ocr_hit": 0.95948,
+    "ocr_word_share": 0.91753,
+    "missing_bytes_share": 0.00466
+   }
+  ],
+  "variants": {
+   "raw": {
+    "covariates": [],
+    "coef": {},
+    "r2_within": 0.0,
+    "years": [
+     {
+      "year": 1900,
+      "adjusted": 1.80449,
+      "ci_lo": 1.77776,
+      "ci_hi": 1.83183
+     },
+     {
+      "year": 1901,
+      "adjusted": 1.78134,
+      "ci_lo": 1.75719,
+      "ci_hi": 1.80712
+     },
+     {
+      "year": 1902,
+      "adjusted": 1.78736,
+      "ci_lo": 1.76113,
+      "ci_hi": 1.81467
+     },
+     {
+      "year": 1903,
+      "adjusted": 1.74947,
+      "ci_lo": 1.726,
+      "ci_hi": 1.77578
+     },
+     {
+      "year": 1904,
+      "adjusted": 1.77398,
+      "ci_lo": 1.75173,
+      "ci_hi": 1.79876
+     },
+     {
+      "year": 1905,
+      "adjusted": 1.78483,
+      "ci_lo": 1.76128,
+      "ci_hi": 1.80756
+     },
+     {
+      "year": 1906,
+      "adjusted": 1.78837,
+      "ci_lo": 1.76768,
+      "ci_hi": 1.81114
+     },
+     {
+      "year": 1907,
+      "adjusted": 1.73186,
+      "ci_lo": 1.71487,
+      "ci_hi": 1.74882
+     },
+     {
+      "year": 1908,
+      "adjusted": 1.74202,
+      "ci_lo": 1.72669,
+      "ci_hi": 1.75878
+     },
+     {
+      "year": 1909,
+      "adjusted": 1.74396,
+      "ci_lo": 1.72881,
+      "ci_hi": 1.75871
+     },
+     {
+      "year": 1910,
+      "adjusted": 1.77073,
+      "ci_lo": 1.75209,
+      "ci_hi": 1.79133
+     },
+     {
+      "year": 1911,
+      "adjusted": 1.73665,
+      "ci_lo": 1.72181,
+      "ci_hi": 1.75201
+     },
+     {
+      "year": 1912,
+      "adjusted": 1.73239,
+      "ci_lo": 1.71774,
+      "ci_hi": 1.74836
+     },
+     {
+      "year": 1913,
+      "adjusted": 1.74453,
+      "ci_lo": 1.72778,
+      "ci_hi": 1.76094
+     },
+     {
+      "year": 1914,
+      "adjusted": 1.74636,
+      "ci_lo": 1.72973,
+      "ci_hi": 1.76218
+     },
+     {
+      "year": 1915,
+      "adjusted": 1.74352,
+      "ci_lo": 1.72658,
+      "ci_hi": 1.76294
+     },
+     {
+      "year": 1916,
+      "adjusted": 1.73627,
+      "ci_lo": 1.72216,
+      "ci_hi": 1.75119
+     },
+     {
+      "year": 1917,
+      "adjusted": 1.71885,
+      "ci_lo": 1.7048,
+      "ci_hi": 1.73376
+     },
+     {
+      "year": 1918,
+      "adjusted": 1.74297,
+      "ci_lo": 1.72852,
+      "ci_hi": 1.75806
+     },
+     {
+      "year": 1919,
+      "adjusted": 1.7358,
+      "ci_lo": 1.71973,
+      "ci_hi": 1.75346
+     },
+     {
+      "year": 1920,
+      "adjusted": 1.75375,
+      "ci_lo": 1.73644,
+      "ci_hi": 1.77121
+     },
+     {
+      "year": 1921,
+      "adjusted": 1.73967,
+      "ci_lo": 1.72246,
+      "ci_hi": 1.75709
+     },
+     {
+      "year": 1922,
+      "adjusted": 1.7515,
+      "ci_lo": 1.73385,
+      "ci_hi": 1.7693
+     },
+     {
+      "year": 1923,
+      "adjusted": 1.68285,
+      "ci_lo": 1.67006,
+      "ci_hi": 1.6961
+     },
+     {
+      "year": 1924,
+      "adjusted": 1.69239,
+      "ci_lo": 1.67728,
+      "ci_hi": 1.70817
+     },
+     {
+      "year": 1925,
+      "adjusted": 1.66822,
+      "ci_lo": 1.65423,
+      "ci_hi": 1.68149
+     },
+     {
+      "year": 1926,
+      "adjusted": 1.69475,
+      "ci_lo": 1.68072,
+      "ci_hi": 1.7102
+     },
+     {
+      "year": 1927,
+      "adjusted": 1.64761,
+      "ci_lo": 1.63505,
+      "ci_hi": 1.66143
+     },
+     {
+      "year": 1928,
+      "adjusted": 1.70038,
+      "ci_lo": 1.68312,
+      "ci_hi": 1.71741
+     },
+     {
+      "year": 1929,
+      "adjusted": 1.66532,
+      "ci_lo": 1.65205,
+      "ci_hi": 1.67987
+     },
+     {
+      "year": 1930,
+      "adjusted": 1.65814,
+      "ci_lo": 1.64298,
+      "ci_hi": 1.67375
+     },
+     {
+      "year": 1931,
+      "adjusted": 1.61724,
+      "ci_lo": 1.60326,
+      "ci_hi": 1.63199
+     },
+     {
+      "year": 1932,
+      "adjusted": 1.61141,
+      "ci_lo": 1.59656,
+      "ci_hi": 1.62526
+     },
+     {
+      "year": 1933,
+      "adjusted": 1.62029,
+      "ci_lo": 1.60578,
+      "ci_hi": 1.63465
+     },
+     {
+      "year": 1934,
+      "adjusted": 1.62911,
+      "ci_lo": 1.61556,
+      "ci_hi": 1.64355
+     },
+     {
+      "year": 1935,
+      "adjusted": 1.63336,
+      "ci_lo": 1.61993,
+      "ci_hi": 1.64731
+     },
+     {
+      "year": 1936,
+      "adjusted": 1.64411,
+      "ci_lo": 1.6293,
+      "ci_hi": 1.66048
+     },
+     {
+      "year": 1937,
+      "adjusted": 1.64962,
+      "ci_lo": 1.63498,
+      "ci_hi": 1.66581
+     },
+     {
+      "year": 1938,
+      "adjusted": 1.65416,
+      "ci_lo": 1.63697,
+      "ci_hi": 1.67178
+     },
+     {
+      "year": 1939,
+      "adjusted": 1.66054,
+      "ci_lo": 1.64515,
+      "ci_hi": 1.67792
+     },
+     {
+      "year": 1940,
+      "adjusted": 1.71049,
+      "ci_lo": 1.69328,
+      "ci_hi": 1.72786
+     },
+     {
+      "year": 1941,
+      "adjusted": 1.75097,
+      "ci_lo": 1.73315,
+      "ci_hi": 1.76806
+     },
+     {
+      "year": 1942,
+      "adjusted": 1.75646,
+      "ci_lo": 1.73982,
+      "ci_hi": 1.77366
+     },
+     {
+      "year": 1943,
+      "adjusted": 1.77683,
+      "ci_lo": 1.75866,
+      "ci_hi": 1.79528
+     },
+     {
+      "year": 1944,
+      "adjusted": 1.7986,
+      "ci_lo": 1.77848,
+      "ci_hi": 1.82097
+     },
+     {
+      "year": 1945,
+      "adjusted": 1.83921,
+      "ci_lo": 1.81341,
+      "ci_hi": 1.86546
+     },
+     {
+      "year": 1946,
+      "adjusted": 1.86054,
+      "ci_lo": 1.82912,
+      "ci_hi": 1.89329
+     },
+     {
+      "year": 1947,
+      "adjusted": 1.88515,
+      "ci_lo": 1.85188,
+      "ci_hi": 1.92343
+     },
+     {
+      "year": 1948,
+      "adjusted": 1.85054,
+      "ci_lo": 1.81734,
+      "ci_hi": 1.88058
+     },
+     {
+      "year": 1949,
+      "adjusted": 1.85845,
+      "ci_lo": 1.82865,
+      "ci_hi": 1.88758
+     },
+     {
+      "year": 1950,
+      "adjusted": 1.80574,
+      "ci_lo": 1.78375,
+      "ci_hi": 1.82748
+     },
+     {
+      "year": 1951,
+      "adjusted": 1.79022,
+      "ci_lo": 1.77024,
+      "ci_hi": 1.81137
+     },
+     {
+      "year": 1952,
+      "adjusted": 1.84,
+      "ci_lo": 1.81672,
+      "ci_hi": 1.86363
+     },
+     {
+      "year": 1953,
+      "adjusted": 1.84334,
+      "ci_lo": 1.81658,
+      "ci_hi": 1.8698
+     },
+     {
+      "year": 1954,
+      "adjusted": 1.82782,
+      "ci_lo": 1.80575,
+      "ci_hi": 1.85085
+     },
+     {
+      "year": 1955,
+      "adjusted": 1.87107,
+      "ci_lo": 1.8496,
+      "ci_hi": 1.89487
+     }
+    ],
+    "step": {
+     "pre_slope": [
+      0.00309,
+      0.00128,
+      0.00483
+     ],
+     "jump": [
+      0.03128,
+      0.01386,
+      0.04963
+     ],
+     "slope_change": [
+      0.02198,
+      0.01692,
+      0.02699
+     ],
+     "post_slope": [
+      0.02506,
+      0.02056,
+      0.02961
+     ]
+    },
+    "local": [
+     0.00371,
+     -0.03242,
+     0.04098
+    ],
+    "gap": [
+     0.18132,
+     0.17355,
+     0.18955
+    ]
+   },
+   "ocr": {
+    "covariates": [
+     "ocr_hit",
+     "ocr_word_share",
+     "ocr_missing"
+    ],
+    "coef": {
+     "ocr_hit": [
+      -6.35779,
+      -6.42268,
+      -6.29882
+     ],
+     "ocr_word_share": [
+      -2.27094,
+      -2.30752,
+      -2.23325
+     ],
+     "ocr_missing": [
+      0.19536,
+      0.18666,
+      0.20533
+     ]
+    },
+    "r2_within": 0.64772,
+    "years": [
+     {
+      "year": 1900,
+      "adjusted": 1.8069,
+      "ci_lo": 1.79388,
+      "ci_hi": 1.8202
+     },
+     {
+      "year": 1901,
+      "adjusted": 1.79657,
+      "ci_lo": 1.78253,
+      "ci_hi": 1.8097
+     },
+     {
+      "year": 1902,
+      "adjusted": 1.80105,
+      "ci_lo": 1.78632,
+      "ci_hi": 1.81527
+     },
+     {
+      "year": 1903,
+      "adjusted": 1.78432,
+      "ci_lo": 1.76937,
+      "ci_hi": 1.79899
+     },
+     {
+      "year": 1904,
+      "adjusted": 1.80261,
+      "ci_lo": 1.7897,
+      "ci_hi": 1.81692
+     },
+     {
+      "year": 1905,
+      "adjusted": 1.79548,
+      "ci_lo": 1.78212,
+      "ci_hi": 1.80941
+     },
+     {
+      "year": 1906,
+      "adjusted": 1.78698,
+      "ci_lo": 1.77438,
+      "ci_hi": 1.79858
+     },
+     {
+      "year": 1907,
+      "adjusted": 1.78114,
+      "ci_lo": 1.76983,
+      "ci_hi": 1.79117
+     },
+     {
+      "year": 1908,
+      "adjusted": 1.77715,
+      "ci_lo": 1.76669,
+      "ci_hi": 1.78724
+     },
+     {
+      "year": 1909,
+      "adjusted": 1.77412,
+      "ci_lo": 1.76463,
+      "ci_hi": 1.78292
+     },
+     {
+      "year": 1910,
+      "adjusted": 1.77619,
+      "ci_lo": 1.76633,
+      "ci_hi": 1.78618
+     },
+     {
+      "year": 1911,
+      "adjusted": 1.76973,
+      "ci_lo": 1.76067,
+      "ci_hi": 1.77849
+     },
+     {
+      "year": 1912,
+      "adjusted": 1.76458,
+      "ci_lo": 1.75591,
+      "ci_hi": 1.77381
+     },
+     {
+      "year": 1913,
+      "adjusted": 1.76591,
+      "ci_lo": 1.75503,
+      "ci_hi": 1.77632
+     },
+     {
+      "year": 1914,
+      "adjusted": 1.7647,
+      "ci_lo": 1.75533,
+      "ci_hi": 1.77383
+     },
+     {
+      "year": 1915,
+      "adjusted": 1.75497,
+      "ci_lo": 1.74614,
+      "ci_hi": 1.76571
+     },
+     {
+      "year": 1916,
+      "adjusted": 1.75158,
+      "ci_lo": 1.74235,
+      "ci_hi": 1.76115
+     },
+     {
+      "year": 1917,
+      "adjusted": 1.74338,
+      "ci_lo": 1.73464,
+      "ci_hi": 1.75194
+     },
+     {
+      "year": 1918,
+      "adjusted": 1.75855,
+      "ci_lo": 1.74851,
+      "ci_hi": 1.76739
+     },
+     {
+      "year": 1919,
+      "adjusted": 1.73755,
+      "ci_lo": 1.72848,
+      "ci_hi": 1.74763
+     },
+     {
+      "year": 1920,
+      "adjusted": 1.74087,
+      "ci_lo": 1.73135,
+      "ci_hi": 1.75018
+     },
+     {
+      "year": 1921,
+      "adjusted": 1.73399,
+      "ci_lo": 1.72392,
+      "ci_hi": 1.74385
+     },
+     {
+      "year": 1922,
+      "adjusted": 1.73379,
+      "ci_lo": 1.72422,
+      "ci_hi": 1.74335
+     },
+     {
+      "year": 1923,
+      "adjusted": 1.72286,
+      "ci_lo": 1.71274,
+      "ci_hi": 1.73257
+     },
+     {
+      "year": 1924,
+      "adjusted": 1.7188,
+      "ci_lo": 1.70949,
+      "ci_hi": 1.72822
+     },
+     {
+      "year": 1925,
+      "adjusted": 1.71286,
+      "ci_lo": 1.70342,
+      "ci_hi": 1.72129
+     },
+     {
+      "year": 1926,
+      "adjusted": 1.7112,
+      "ci_lo": 1.7023,
+      "ci_hi": 1.72043
+     },
+     {
+      "year": 1927,
+      "adjusted": 1.69152,
+      "ci_lo": 1.6825,
+      "ci_hi": 1.70129
+     },
+     {
+      "year": 1928,
+      "adjusted": 1.70288,
+      "ci_lo": 1.69346,
+      "ci_hi": 1.71211
+     },
+     {
+      "year": 1929,
+      "adjusted": 1.68986,
+      "ci_lo": 1.68043,
+      "ci_hi": 1.69994
+     },
+     {
+      "year": 1930,
+      "adjusted": 1.67911,
+      "ci_lo": 1.66929,
+      "ci_hi": 1.68918
+     },
+     {
+      "year": 1931,
+      "adjusted": 1.66385,
+      "ci_lo": 1.65469,
+      "ci_hi": 1.6735
+     },
+     {
+      "year": 1932,
+      "adjusted": 1.6616,
+      "ci_lo": 1.65184,
+      "ci_hi": 1.67117
+     },
+     {
+      "year": 1933,
+      "adjusted": 1.66732,
+      "ci_lo": 1.65716,
+      "ci_hi": 1.67733
+     },
+     {
+      "year": 1934,
+      "adjusted": 1.66343,
+      "ci_lo": 1.65337,
+      "ci_hi": 1.6728
+     },
+     {
+      "year": 1935,
+      "adjusted": 1.67211,
+      "ci_lo": 1.66265,
+      "ci_hi": 1.68125
+     },
+     {
+      "year": 1936,
+      "adjusted": 1.6689,
+      "ci_lo": 1.65819,
+      "ci_hi": 1.67976
+     },
+     {
+      "year": 1937,
+      "adjusted": 1.67176,
+      "ci_lo": 1.66164,
+      "ci_hi": 1.68174
+     },
+     {
+      "year": 1938,
+      "adjusted": 1.67283,
+      "ci_lo": 1.66239,
+      "ci_hi": 1.68377
+     },
+     {
+      "year": 1939,
+      "adjusted": 1.67604,
+      "ci_lo": 1.66565,
+      "ci_hi": 1.68624
+     },
+     {
+      "year": 1940,
+      "adjusted": 1.70314,
+      "ci_lo": 1.69351,
+      "ci_hi": 1.71321
+     },
+     {
+      "year": 1941,
+      "adjusted": 1.72775,
+      "ci_lo": 1.71779,
+      "ci_hi": 1.73803
+     },
+     {
+      "year": 1942,
+      "adjusted": 1.7557,
+      "ci_lo": 1.74573,
+      "ci_hi": 1.76715
+     },
+     {
+      "year": 1943,
+      "adjusted": 1.77377,
+      "ci_lo": 1.76458,
+      "ci_hi": 1.7838
+     },
+     {
+      "year": 1944,
+      "adjusted": 1.77055,
+      "ci_lo": 1.76096,
+      "ci_hi": 1.78124
+     },
+     {
+      "year": 1945,
+      "adjusted": 1.78224,
+      "ci_lo": 1.77278,
+      "ci_hi": 1.79273
+     },
+     {
+      "year": 1946,
+      "adjusted": 1.75569,
+      "ci_lo": 1.74484,
+      "ci_hi": 1.76664
+     },
+     {
+      "year": 1947,
+      "adjusted": 1.75625,
+      "ci_lo": 1.74452,
+      "ci_hi": 1.76865
+     },
+     {
+      "year": 1948,
+      "adjusted": 1.75335,
+      "ci_lo": 1.74139,
+      "ci_hi": 1.76475
+     },
+     {
+      "year": 1949,
+      "adjusted": 1.76149,
+      "ci_lo": 1.74913,
+      "ci_hi": 1.7736
+     },
+     {
+      "year": 1950,
+      "adjusted": 1.75923,
+      "ci_lo": 1.74781,
+      "ci_hi": 1.76944
+     },
+     {
+      "year": 1951,
+      "adjusted": 1.76424,
+      "ci_lo": 1.75336,
+      "ci_hi": 1.77399
+     },
+     {
+      "year": 1952,
+      "adjusted": 1.78176,
+      "ci_lo": 1.7713,
+      "ci_hi": 1.79261
+     },
+     {
+      "year": 1953,
+      "adjusted": 1.78151,
+      "ci_lo": 1.76971,
+      "ci_hi": 1.79335
+     },
+     {
+      "year": 1954,
+      "adjusted": 1.78637,
+      "ci_lo": 1.77516,
+      "ci_hi": 1.79666
+     },
+     {
+      "year": 1955,
+      "adjusted": 1.79582,
+      "ci_lo": 1.78432,
+      "ci_hi": 1.80692
+     }
+    ],
+    "step": {
+     "pre_slope": [
+      0.00071,
+      -0.00043,
+      0.00187
+     ],
+     "jump": [
+      0.01707,
+      0.00647,
+      0.02757
+     ],
+     "slope_change": [
+      0.01657,
+      0.01421,
+      0.01886
+     ],
+     "post_slope": [
+      0.01728,
+      0.01523,
+      0.0193
+     ]
+    },
+    "local": [
+     -0.00895,
+     -0.02967,
+     0.01173
+    ],
+    "gap": [
+     0.09407,
+     0.0899,
+     0.09836
+    ]
+   },
+   "ocr_length": {
+    "covariates": [
+     "ocr_hit",
+     "ocr_word_share",
+     "ocr_missing",
+     "log_bytes"
+    ],
+    "coef": {
+     "ocr_hit": [
+      -6.34649,
+      -6.41137,
+      -6.2893
+     ],
+     "ocr_word_share": [
+      -2.28191,
+      -2.31928,
+      -2.24369
+     ],
+     "ocr_missing": [
+      0.22867,
+      0.22033,
+      0.2388
+     ],
+     "log_bytes": [
+      0.0128,
+      0.0113,
+      0.01444
+     ]
+    },
+    "r2_within": 0.64839,
+    "years": [
+     {
+      "year": 1900,
+      "adjusted": 1.80539,
+      "ci_lo": 1.79261,
+      "ci_hi": 1.81863
+     },
+     {
+      "year": 1901,
+      "adjusted": 1.79525,
+      "ci_lo": 1.78146,
+      "ci_hi": 1.80855
+     },
+     {
+      "year": 1902,
+      "adjusted": 1.79979,
+      "ci_lo": 1.78542,
+      "ci_hi": 1.81392
+     },
+     {
+      "year": 1903,
+      "adjusted": 1.78307,
+      "ci_lo": 1.76814,
+      "ci_hi": 1.79783
+     },
+     {
+      "year": 1904,
+      "adjusted": 1.8018,
+      "ci_lo": 1.78933,
+      "ci_hi": 1.81603
+     },
+     {
+      "year": 1905,
+      "adjusted": 1.79441,
+      "ci_lo": 1.7813,
+      "ci_hi": 1.80817
+     },
+     {
+      "year": 1906,
+      "adjusted": 1.78609,
+      "ci_lo": 1.77376,
+      "ci_hi": 1.79741
+     },
+     {
+      "year": 1907,
+      "adjusted": 1.78101,
+      "ci_lo": 1.76981,
+      "ci_hi": 1.79134
+     },
+     {
+      "year": 1908,
+      "adjusted": 1.77641,
+      "ci_lo": 1.7661,
+      "ci_hi": 1.78627
+     },
+     {
+      "year": 1909,
+      "adjusted": 1.77372,
+      "ci_lo": 1.76434,
+      "ci_hi": 1.78243
+     },
+     {
+      "year": 1910,
+      "adjusted": 1.77582,
+      "ci_lo": 1.76603,
+      "ci_hi": 1.78566
+     },
+     {
+      "year": 1911,
+      "adjusted": 1.76987,
+      "ci_lo": 1.761,
+      "ci_hi": 1.77863
+     },
+     {
+      "year": 1912,
+      "adjusted": 1.76433,
+      "ci_lo": 1.75563,
+      "ci_hi": 1.77341
+     },
+     {
+      "year": 1913,
+      "adjusted": 1.76564,
+      "ci_lo": 1.7549,
+      "ci_hi": 1.776
+     },
+     {
+      "year": 1914,
+      "adjusted": 1.7648,
+      "ci_lo": 1.75543,
+      "ci_hi": 1.77373
+     },
+     {
+      "year": 1915,
+      "adjusted": 1.75502,
+      "ci_lo": 1.74607,
+      "ci_hi": 1.76567
+     },
+     {
+      "year": 1916,
+      "adjusted": 1.75181,
+      "ci_lo": 1.74248,
+      "ci_hi": 1.76115
+     },
+     {
+      "year": 1917,
+      "adjusted": 1.74363,
+      "ci_lo": 1.73495,
+      "ci_hi": 1.75222
+     },
+     {
+      "year": 1918,
+      "adjusted": 1.75826,
+      "ci_lo": 1.74824,
+      "ci_hi": 1.76694
+     },
+     {
+      "year": 1919,
+      "adjusted": 1.73709,
+      "ci_lo": 1.72774,
+      "ci_hi": 1.74721
+     },
+     {
+      "year": 1920,
+      "adjusted": 1.74099,
+      "ci_lo": 1.73162,
+      "ci_hi": 1.7502
+     },
+     {
+      "year": 1921,
+      "adjusted": 1.73379,
+      "ci_lo": 1.72378,
+      "ci_hi": 1.7437
+     },
+     {
+      "year": 1922,
+      "adjusted": 1.73384,
+      "ci_lo": 1.72415,
+      "ci_hi": 1.74347
+     },
+     {
+      "year": 1923,
+      "adjusted": 1.72273,
+      "ci_lo": 1.71247,
+      "ci_hi": 1.73249
+     },
+     {
+      "year": 1924,
+      "adjusted": 1.71793,
+      "ci_lo": 1.70841,
+      "ci_hi": 1.72723
+     },
+     {
+      "year": 1925,
+      "adjusted": 1.71324,
+      "ci_lo": 1.70389,
+      "ci_hi": 1.72181
+     },
+     {
+      "year": 1926,
+      "adjusted": 1.7117,
+      "ci_lo": 1.70275,
+      "ci_hi": 1.72104
+     },
+     {
+      "year": 1927,
+      "adjusted": 1.69154,
+      "ci_lo": 1.68247,
+      "ci_hi": 1.70112
+     },
+     {
+      "year": 1928,
+      "adjusted": 1.70238,
+      "ci_lo": 1.6931,
+      "ci_hi": 1.71132
+     },
+     {
+      "year": 1929,
+      "adjusted": 1.68961,
+      "ci_lo": 1.68002,
+      "ci_hi": 1.69978
+     },
+     {
+      "year": 1930,
+      "adjusted": 1.67912,
+      "ci_lo": 1.66937,
+      "ci_hi": 1.6891
+     },
+     {
+      "year": 1931,
+      "adjusted": 1.66408,
+      "ci_lo": 1.65502,
+      "ci_hi": 1.67395
+     },
+     {
+      "year": 1932,
+      "adjusted": 1.6607,
+      "ci_lo": 1.65101,
+      "ci_hi": 1.67032
+     },
+     {
+      "year": 1933,
+      "adjusted": 1.66698,
+      "ci_lo": 1.65699,
+      "ci_hi": 1.67699
+     },
+     {
+      "year": 1934,
+      "adjusted": 1.6635,
+      "ci_lo": 1.65361,
+      "ci_hi": 1.6729
+     },
+     {
+      "year": 1935,
+      "adjusted": 1.67203,
+      "ci_lo": 1.66268,
+      "ci_hi": 1.68106
+     },
+     {
+      "year": 1936,
+      "adjusted": 1.66888,
+      "ci_lo": 1.6581,
+      "ci_hi": 1.67975
+     },
+     {
+      "year": 1937,
+      "adjusted": 1.6725,
+      "ci_lo": 1.66226,
+      "ci_hi": 1.68243
+     },
+     {
+      "year": 1938,
+      "adjusted": 1.67369,
+      "ci_lo": 1.66338,
+      "ci_hi": 1.68446
+     },
+     {
+      "year": 1939,
+      "adjusted": 1.67648,
+      "ci_lo": 1.66606,
+      "ci_hi": 1.68669
+     },
+     {
+      "year": 1940,
+      "adjusted": 1.70312,
+      "ci_lo": 1.69344,
+      "ci_hi": 1.71318
+     },
+     {
+      "year": 1941,
+      "adjusted": 1.72906,
+      "ci_lo": 1.71905,
+      "ci_hi": 1.7394
+     },
+     {
+      "year": 1942,
+      "adjusted": 1.7569,
+      "ci_lo": 1.74696,
+      "ci_hi": 1.76831
+     },
+     {
+      "year": 1943,
+      "adjusted": 1.77522,
+      "ci_lo": 1.76583,
+      "ci_hi": 1.78517
+     },
+     {
+      "year": 1944,
+      "adjusted": 1.77157,
+      "ci_lo": 1.76226,
+      "ci_hi": 1.78218
+     },
+     {
+      "year": 1945,
+      "adjusted": 1.78196,
+      "ci_lo": 1.77256,
+      "ci_hi": 1.79214
+     },
+     {
+      "year": 1946,
+      "adjusted": 1.75435,
+      "ci_lo": 1.74368,
+      "ci_hi": 1.76492
+     },
+     {
+      "year": 1947,
+      "adjusted": 1.75436,
+      "ci_lo": 1.74251,
+      "ci_hi": 1.76675
+     },
+     {
+      "year": 1948,
+      "adjusted": 1.75294,
+      "ci_lo": 1.74099,
+      "ci_hi": 1.76406
+     },
+     {
+      "year": 1949,
+      "adjusted": 1.76155,
+      "ci_lo": 1.7494,
+      "ci_hi": 1.77371
+     },
+     {
+      "year": 1950,
+      "adjusted": 1.76042,
+      "ci_lo": 1.74898,
+      "ci_hi": 1.77052
+     },
+     {
+      "year": 1951,
+      "adjusted": 1.76514,
+      "ci_lo": 1.75432,
+      "ci_hi": 1.77496
+     },
+     {
+      "year": 1952,
+      "adjusted": 1.78229,
+      "ci_lo": 1.77184,
+      "ci_hi": 1.79328
+     },
+     {
+      "year": 1953,
+      "adjusted": 1.78173,
+      "ci_lo": 1.76998,
+      "ci_hi": 1.79338
+     },
+     {
+      "year": 1954,
+      "adjusted": 1.78754,
+      "ci_lo": 1.77645,
+      "ci_hi": 1.79781
+     },
+     {
+      "year": 1955,
+      "adjusted": 1.79655,
+      "ci_lo": 1.78523,
+      "ci_hi": 1.80763
+     }
+    ],
+    "step": {
+     "pre_slope": [
+      0.00083,
+      -0.0003,
+      0.00198
+     ],
+     "jump": [
+      0.01729,
+      0.00669,
+      0.02778
+     ],
+     "slope_change": [
+      0.01643,
+      0.01408,
+      0.01869
+     ],
+     "post_slope": [
+      0.01726,
+      0.01518,
+      0.01927
+     ]
+    },
+    "local": [
+     -0.00905,
+     -0.02986,
+     0.01147
+    ],
+    "gap": [
+     0.09437,
+     0.09023,
+     0.09863
+    ]
+   }
+  },
+  "paired_minus_main_s335m": {
+   "raw": {
+    "pre_slope": [
+     0.00074,
+     1e-05,
+     0.00145
+    ],
+    "jump": [
+     -0.01698,
+     -0.02294,
+     -0.01112
+    ],
+    "slope_change": [
+     -0.00566,
+     -0.00697,
+     -0.00425
+    ],
+    "post_slope": [
+     -0.00492,
+     -0.0061,
+     -0.00374
+    ],
+    "local": [
+     -0.00903,
+     -0.02151,
+     0.00255
+    ],
+    "gap": [
+     -0.03098,
+     -0.0332,
+     -0.02869
+    ]
+   },
+   "ocr": {
+    "pre_slope": [
+     0.00034,
+     -0.00027,
+     0.00094
+    ],
+    "jump": [
+     -0.01761,
+     -0.02263,
+     -0.01271
+    ],
+    "slope_change": [
+     -0.00659,
+     -0.00775,
+     -0.0054
+    ],
+    "post_slope": [
+     -0.00624,
+     -0.00725,
+     -0.00516
+    ],
+    "local": [
+     -0.00947,
+     -0.01922,
+     -1e-05
+    ],
+    "gap": [
+     -0.04574,
+     -0.04769,
+     -0.04372
+    ]
+   },
+   "ocr_length": {
+    "pre_slope": [
+     0.00051,
+     -9e-05,
+     0.0011
+    ],
+    "jump": [
+     -0.01729,
+     -0.02221,
+     -0.01237
+    ],
+    "slope_change": [
+     -0.00678,
+     -0.00796,
+     -0.00561
+    ],
+    "post_slope": [
+     -0.00628,
+     -0.00726,
+     -0.00524
+    ],
+    "local": [
+     -0.0096,
+     -0.01887,
+     -0.00038
+    ],
+    "gap": [
+     -0.04531,
+     -0.04728,
+     -0.04333
+    ]
+   }
+  }
+ },
+ "de": {
+  "info": {
+   "documents": 7328,
+   "ocr_missing_documents": 0,
+   "ocr_missing_bytes_share": 0.0,
+   "undated_documents": 0,
+   "window_documents": 2558,
+   "local_pre_documents": 139,
+   "local_post_documents": 47,
+   "scores_sha256": "a130d10a38d4cd7748f7554ef0ce085d5594e252151796337ece1ff1a249b91e",
+   "covariates_sha256": "8175407633c9f834e7a73501eefc4e6945e8f2fdabdeff538b35188ff4a8ee96",
+   "set_sha256": "b26dc60ba722ecb057db4397cd49e32709bd9649826007495c0c4a9d07ef5d65"
+  },
+  "years": [
+   {
+    "year": 1900,
+    "documents": 154,
+    "bytes": 2800695,
+    "bpb": 2.36099,
+    "ocr_hit": 0.87166,
+    "ocr_word_share": 0.84464,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1901,
+    "documents": 154,
+    "bytes": 2631768,
+    "bpb": 2.36818,
+    "ocr_hit": 0.86653,
+    "ocr_word_share": 0.85213,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1902,
+    "documents": 136,
+    "bytes": 2474071,
+    "bpb": 2.37577,
+    "ocr_hit": 0.8689,
+    "ocr_word_share": 0.84975,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1903,
+    "documents": 139,
+    "bytes": 2517374,
+    "bpb": 2.36696,
+    "ocr_hit": 0.86102,
+    "ocr_word_share": 0.83974,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1904,
+    "documents": 137,
+    "bytes": 2341049,
+    "bpb": 2.43031,
+    "ocr_hit": 0.86118,
+    "ocr_word_share": 0.82844,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1905,
+    "documents": 150,
+    "bytes": 2541178,
+    "bpb": 2.29876,
+    "ocr_hit": 0.87594,
+    "ocr_word_share": 0.82722,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1906,
+    "documents": 110,
+    "bytes": 1954230,
+    "bpb": 2.32584,
+    "ocr_hit": 0.87716,
+    "ocr_word_share": 0.82826,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1907,
+    "documents": 142,
+    "bytes": 2570047,
+    "bpb": 2.35493,
+    "ocr_hit": 0.87234,
+    "ocr_word_share": 0.81637,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1908,
+    "documents": 140,
+    "bytes": 2355113,
+    "bpb": 2.23457,
+    "ocr_hit": 0.88827,
+    "ocr_word_share": 0.83075,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1909,
+    "documents": 143,
+    "bytes": 2347752,
+    "bpb": 2.28908,
+    "ocr_hit": 0.87918,
+    "ocr_word_share": 0.83303,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1910,
+    "documents": 136,
+    "bytes": 2200462,
+    "bpb": 2.37642,
+    "ocr_hit": 0.85672,
+    "ocr_word_share": 0.83695,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1911,
+    "documents": 135,
+    "bytes": 2420119,
+    "bpb": 2.29048,
+    "ocr_hit": 0.8693,
+    "ocr_word_share": 0.81911,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1912,
+    "documents": 168,
+    "bytes": 3109936,
+    "bpb": 2.32785,
+    "ocr_hit": 0.87104,
+    "ocr_word_share": 0.81543,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1913,
+    "documents": 165,
+    "bytes": 3148615,
+    "bpb": 2.22958,
+    "ocr_hit": 0.88198,
+    "ocr_word_share": 0.81758,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1914,
+    "documents": 168,
+    "bytes": 3073357,
+    "bpb": 2.31904,
+    "ocr_hit": 0.86712,
+    "ocr_word_share": 0.79981,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1915,
+    "documents": 206,
+    "bytes": 3506725,
+    "bpb": 2.02362,
+    "ocr_hit": 0.90666,
+    "ocr_word_share": 0.86407,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1916,
+    "documents": 184,
+    "bytes": 3459290,
+    "bpb": 2.11025,
+    "ocr_hit": 0.89147,
+    "ocr_word_share": 0.86365,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1917,
+    "documents": 176,
+    "bytes": 3212339,
+    "bpb": 2.33051,
+    "ocr_hit": 0.85275,
+    "ocr_word_share": 0.82988,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1918,
+    "documents": 179,
+    "bytes": 3127631,
+    "bpb": 2.43239,
+    "ocr_hit": 0.83893,
+    "ocr_word_share": 0.81854,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1919,
+    "documents": 169,
+    "bytes": 3243967,
+    "bpb": 2.37393,
+    "ocr_hit": 0.84528,
+    "ocr_word_share": 0.83675,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1920,
+    "documents": 167,
+    "bytes": 3184878,
+    "bpb": 2.33027,
+    "ocr_hit": 0.85959,
+    "ocr_word_share": 0.82563,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1921,
+    "documents": 167,
+    "bytes": 3310888,
+    "bpb": 2.14399,
+    "ocr_hit": 0.89235,
+    "ocr_word_share": 0.83085,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1922,
+    "documents": 168,
+    "bytes": 3281252,
+    "bpb": 2.14468,
+    "ocr_hit": 0.88174,
+    "ocr_word_share": 0.81824,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1923,
+    "documents": 159,
+    "bytes": 3332329,
+    "bpb": 2.13168,
+    "ocr_hit": 0.88479,
+    "ocr_word_share": 0.83645,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1924,
+    "documents": 176,
+    "bytes": 3313358,
+    "bpb": 2.15731,
+    "ocr_hit": 0.88381,
+    "ocr_word_share": 0.8352,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1925,
+    "documents": 167,
+    "bytes": 3248916,
+    "bpb": 2.10192,
+    "ocr_hit": 0.89243,
+    "ocr_word_share": 0.82041,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1926,
+    "documents": 168,
+    "bytes": 3351272,
+    "bpb": 2.16597,
+    "ocr_hit": 0.87844,
+    "ocr_word_share": 0.84727,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1927,
+    "documents": 166,
+    "bytes": 3217510,
+    "bpb": 2.27284,
+    "ocr_hit": 0.86602,
+    "ocr_word_share": 0.82636,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1928,
+    "documents": 167,
+    "bytes": 3198675,
+    "bpb": 2.23533,
+    "ocr_hit": 0.87898,
+    "ocr_word_share": 0.82664,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1929,
+    "documents": 174,
+    "bytes": 3337874,
+    "bpb": 2.10129,
+    "ocr_hit": 0.88939,
+    "ocr_word_share": 0.84284,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1930,
+    "documents": 182,
+    "bytes": 3423276,
+    "bpb": 2.04086,
+    "ocr_hit": 0.89731,
+    "ocr_word_share": 0.85399,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1931,
+    "documents": 188,
+    "bytes": 3368006,
+    "bpb": 2.01654,
+    "ocr_hit": 0.90016,
+    "ocr_word_share": 0.84477,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1932,
+    "documents": 179,
+    "bytes": 3508689,
+    "bpb": 2.00933,
+    "ocr_hit": 0.90413,
+    "ocr_word_share": 0.87151,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1933,
+    "documents": 180,
+    "bytes": 3322012,
+    "bpb": 2.15186,
+    "ocr_hit": 0.88662,
+    "ocr_word_share": 0.84374,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1934,
+    "documents": 185,
+    "bytes": 3535189,
+    "bpb": 1.97695,
+    "ocr_hit": 0.90569,
+    "ocr_word_share": 0.86833,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1935,
+    "documents": 188,
+    "bytes": 3589904,
+    "bpb": 1.92989,
+    "ocr_hit": 0.91955,
+    "ocr_word_share": 0.87674,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1936,
+    "documents": 182,
+    "bytes": 3482639,
+    "bpb": 2.04289,
+    "ocr_hit": 0.89405,
+    "ocr_word_share": 0.86542,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1937,
+    "documents": 196,
+    "bytes": 3466933,
+    "bpb": 1.9743,
+    "ocr_hit": 0.90582,
+    "ocr_word_share": 0.85953,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1938,
+    "documents": 181,
+    "bytes": 3380434,
+    "bpb": 2.04204,
+    "ocr_hit": 0.90369,
+    "ocr_word_share": 0.84781,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1939,
+    "documents": 186,
+    "bytes": 3483534,
+    "bpb": 2.01803,
+    "ocr_hit": 0.90255,
+    "ocr_word_share": 0.86166,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1940,
+    "documents": 211,
+    "bytes": 3504015,
+    "bpb": 1.79867,
+    "ocr_hit": 0.93365,
+    "ocr_word_share": 0.84668,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1941,
+    "documents": 193,
+    "bytes": 3350082,
+    "bpb": 1.85677,
+    "ocr_hit": 0.92192,
+    "ocr_word_share": 0.83908,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1942,
+    "documents": 169,
+    "bytes": 3223072,
+    "bpb": 1.83452,
+    "ocr_hit": 0.92065,
+    "ocr_word_share": 0.81352,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1943,
+    "documents": 106,
+    "bytes": 1874531,
+    "bpb": 1.9305,
+    "ocr_hit": 0.90557,
+    "ocr_word_share": 0.8143,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1944,
+    "documents": 29,
+    "bytes": 535174,
+    "bpb": 1.87749,
+    "ocr_hit": 0.90856,
+    "ocr_word_share": 0.82618,
+    "missing_bytes_share": 0.0
+   },
+   {
+    "year": 1945,
+    "documents": 3,
+    "bytes": 53094,
+    "bpb": 2.04101,
+    "ocr_hit": 0.88062,
+    "ocr_word_share": 0.70206,
+    "missing_bytes_share": 0.0
+   }
+  ],
+  "variants": {
+   "raw": {
+    "covariates": [],
+    "coef": {},
+    "r2_within": 0.0,
+    "years": [
+     {
+      "year": 1900,
+      "adjusted": 2.36099,
+      "ci_lo": 2.253,
+      "ci_hi": 2.49089
+     },
+     {
+      "year": 1901,
+      "adjusted": 2.36818,
+      "ci_lo": 2.28307,
+      "ci_hi": 2.46729
+     },
+     {
+      "year": 1902,
+      "adjusted": 2.37577,
+      "ci_lo": 2.26681,
+      "ci_hi": 2.49547
+     },
+     {
+      "year": 1903,
+      "adjusted": 2.36696,
+      "ci_lo": 2.2318,
+      "ci_hi": 2.50136
+     },
+     {
+      "year": 1904,
+      "adjusted": 2.43031,
+      "ci_lo": 2.30839,
+      "ci_hi": 2.56845
+     },
+     {
+      "year": 1905,
+      "adjusted": 2.29876,
+      "ci_lo": 2.20303,
+      "ci_hi": 2.40303
+     },
+     {
+      "year": 1906,
+      "adjusted": 2.32584,
+      "ci_lo": 2.18041,
+      "ci_hi": 2.49032
+     },
+     {
+      "year": 1907,
+      "adjusted": 2.35493,
+      "ci_lo": 2.23454,
+      "ci_hi": 2.48847
+     },
+     {
+      "year": 1908,
+      "adjusted": 2.23457,
+      "ci_lo": 2.13828,
+      "ci_hi": 2.34103
+     },
+     {
+      "year": 1909,
+      "adjusted": 2.28908,
+      "ci_lo": 2.16983,
+      "ci_hi": 2.40608
+     },
+     {
+      "year": 1910,
+      "adjusted": 2.37642,
+      "ci_lo": 2.2611,
+      "ci_hi": 2.49227
+     },
+     {
+      "year": 1911,
+      "adjusted": 2.29048,
+      "ci_lo": 2.15574,
+      "ci_hi": 2.42888
+     },
+     {
+      "year": 1912,
+      "adjusted": 2.32785,
+      "ci_lo": 2.22553,
+      "ci_hi": 2.43341
+     },
+     {
+      "year": 1913,
+      "adjusted": 2.22958,
+      "ci_lo": 2.14426,
+      "ci_hi": 2.31832
+     },
+     {
+      "year": 1914,
+      "adjusted": 2.31904,
+      "ci_lo": 2.22823,
+      "ci_hi": 2.41689
+     },
+     {
+      "year": 1915,
+      "adjusted": 2.02362,
+      "ci_lo": 1.96637,
+      "ci_hi": 2.08139
+     },
+     {
+      "year": 1916,
+      "adjusted": 2.11025,
+      "ci_lo": 2.04807,
+      "ci_hi": 2.17359
+     },
+     {
+      "year": 1917,
+      "adjusted": 2.33051,
+      "ci_lo": 2.24774,
+      "ci_hi": 2.4138
+     },
+     {
+      "year": 1918,
+      "adjusted": 2.43239,
+      "ci_lo": 2.33482,
+      "ci_hi": 2.52484
+     },
+     {
+      "year": 1919,
+      "adjusted": 2.37393,
+      "ci_lo": 2.27075,
+      "ci_hi": 2.47991
+     },
+     {
+      "year": 1920,
+      "adjusted": 2.33027,
+      "ci_lo": 2.23209,
+      "ci_hi": 2.43254
+     },
+     {
+      "year": 1921,
+      "adjusted": 2.14399,
+      "ci_lo": 2.05158,
+      "ci_hi": 2.2388
+     },
+     {
+      "year": 1922,
+      "adjusted": 2.14468,
+      "ci_lo": 2.06699,
+      "ci_hi": 2.24082
+     },
+     {
+      "year": 1923,
+      "adjusted": 2.13168,
+      "ci_lo": 2.03959,
+      "ci_hi": 2.22676
+     },
+     {
+      "year": 1924,
+      "adjusted": 2.15731,
+      "ci_lo": 2.07147,
+      "ci_hi": 2.23949
+     },
+     {
+      "year": 1925,
+      "adjusted": 2.10192,
+      "ci_lo": 2.00829,
+      "ci_hi": 2.19778
+     },
+     {
+      "year": 1926,
+      "adjusted": 2.16597,
+      "ci_lo": 2.06195,
+      "ci_hi": 2.28069
+     },
+     {
+      "year": 1927,
+      "adjusted": 2.27284,
+      "ci_lo": 2.16869,
+      "ci_hi": 2.38986
+     },
+     {
+      "year": 1928,
+      "adjusted": 2.23533,
+      "ci_lo": 2.13723,
+      "ci_hi": 2.33147
+     },
+     {
+      "year": 1929,
+      "adjusted": 2.10129,
+      "ci_lo": 2.01155,
+      "ci_hi": 2.1929
+     },
+     {
+      "year": 1930,
+      "adjusted": 2.04086,
+      "ci_lo": 1.96935,
+      "ci_hi": 2.12051
+     },
+     {
+      "year": 1931,
+      "adjusted": 2.01654,
+      "ci_lo": 1.94444,
+      "ci_hi": 2.08964
+     },
+     {
+      "year": 1932,
+      "adjusted": 2.00933,
+      "ci_lo": 1.93064,
+      "ci_hi": 2.09444
+     },
+     {
+      "year": 1933,
+      "adjusted": 2.15186,
+      "ci_lo": 2.06151,
+      "ci_hi": 2.2394
+     },
+     {
+      "year": 1934,
+      "adjusted": 1.97695,
+      "ci_lo": 1.90017,
+      "ci_hi": 2.04603
+     },
+     {
+      "year": 1935,
+      "adjusted": 1.92989,
+      "ci_lo": 1.86783,
+      "ci_hi": 1.99734
+     },
+     {
+      "year": 1936,
+      "adjusted": 2.04289,
+      "ci_lo": 1.97277,
+      "ci_hi": 2.11097
+     },
+     {
+      "year": 1937,
+      "adjusted": 1.9743,
+      "ci_lo": 1.89333,
+      "ci_hi": 2.05112
+     },
+     {
+      "year": 1938,
+      "adjusted": 2.04204,
+      "ci_lo": 1.96673,
+      "ci_hi": 2.1134
+     },
+     {
+      "year": 1939,
+      "adjusted": 2.01803,
+      "ci_lo": 1.95166,
+      "ci_hi": 2.08565
+     },
+     {
+      "year": 1940,
+      "adjusted": 1.79867,
+      "ci_lo": 1.75814,
+      "ci_hi": 1.84204
+     },
+     {
+      "year": 1941,
+      "adjusted": 1.85677,
+      "ci_lo": 1.81772,
+      "ci_hi": 1.89935
+     },
+     {
+      "year": 1942,
+      "adjusted": 1.83452,
+      "ci_lo": 1.7826,
+      "ci_hi": 1.88585
+     },
+     {
+      "year": 1943,
+      "adjusted": 1.9305,
+      "ci_lo": 1.86254,
+      "ci_hi": 1.99682
+     },
+     {
+      "year": 1944,
+      "adjusted": 1.87749,
+      "ci_lo": 1.74405,
+      "ci_hi": 2.01947
+     },
+     {
+      "year": 1945,
+      "adjusted": 2.04101,
+      "ci_lo": 1.84196,
+      "ci_hi": 2.37013
+     }
+    ],
+    "step": {
+     "pre_slope": [
+      -0.00314,
+      -0.0116,
+      0.00528
+     ],
+     "jump": [
+      -0.18462,
+      -0.25074,
+      -0.1135
+     ],
+     "slope_change": [
+      0.01764,
+      -0.00527,
+      0.03941
+     ],
+     "post_slope": [
+      0.01451,
+      -0.00589,
+      0.03432
+     ]
+    },
+    "local": [
+     -0.08049,
+     -0.24052,
+     0.08144
+    ],
+    "gap": [
+     -0.13069,
+     -0.18468,
+     -0.07012
+    ]
+   },
+   "ocr": {
+    "covariates": [
+     "ocr_hit",
+     "ocr_word_share",
+     "ocr_missing"
+    ],
+    "coef": {
+     "ocr_hit": [
+      -5.77295,
+      -5.89657,
+      -5.66588
+     ],
+     "ocr_word_share": [
+      -0.87248,
+      -0.94597,
+      -0.79447
+     ],
+     "ocr_missing": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "r2_within": 0.87202,
+    "years": [
+     {
+      "year": 1900,
+      "adjusted": 2.28412,
+      "ci_lo": 2.24599,
+      "ci_hi": 2.32071
+     },
+     {
+      "year": 1901,
+      "adjusted": 2.26827,
+      "ci_lo": 2.24071,
+      "ci_hi": 2.29354
+     },
+     {
+      "year": 1902,
+      "adjusted": 2.28745,
+      "ci_lo": 2.25967,
+      "ci_hi": 2.31775
+     },
+     {
+      "year": 1903,
+      "adjusted": 2.22442,
+      "ci_lo": 2.18376,
+      "ci_hi": 2.26351
+     },
+     {
+      "year": 1904,
+      "adjusted": 2.27878,
+      "ci_lo": 2.24025,
+      "ci_hi": 2.3252
+     },
+     {
+      "year": 1905,
+      "adjusted": 2.23143,
+      "ci_lo": 2.19641,
+      "ci_hi": 2.26532
+     },
+     {
+      "year": 1906,
+      "adjusted": 2.26643,
+      "ci_lo": 2.22938,
+      "ci_hi": 2.30136
+     },
+     {
+      "year": 1907,
+      "adjusted": 2.25731,
+      "ci_lo": 2.22087,
+      "ci_hi": 2.29183
+     },
+     {
+      "year": 1908,
+      "adjusted": 2.2415,
+      "ci_lo": 2.21503,
+      "ci_hi": 2.26927
+     },
+     {
+      "year": 1909,
+      "adjusted": 2.24547,
+      "ci_lo": 2.2122,
+      "ci_hi": 2.27497
+     },
+     {
+      "year": 1910,
+      "adjusted": 2.20659,
+      "ci_lo": 2.16648,
+      "ci_hi": 2.24574
+     },
+     {
+      "year": 1911,
+      "adjusted": 2.17773,
+      "ci_lo": 2.14533,
+      "ci_hi": 2.21059
+     },
+     {
+      "year": 1912,
+      "adjusted": 2.22194,
+      "ci_lo": 2.18461,
+      "ci_hi": 2.25771
+     },
+     {
+      "year": 1913,
+      "adjusted": 2.18869,
+      "ci_lo": 2.15662,
+      "ci_hi": 2.22095
+     },
+     {
+      "year": 1914,
+      "adjusted": 2.17686,
+      "ci_lo": 2.13972,
+      "ci_hi": 2.2144
+     },
+     {
+      "year": 1915,
+      "adjusted": 2.16579,
+      "ci_lo": 2.14089,
+      "ci_hi": 2.19076
+     },
+     {
+      "year": 1916,
+      "adjusted": 2.16431,
+      "ci_lo": 2.13655,
+      "ci_hi": 2.19186
+     },
+     {
+      "year": 1917,
+      "adjusted": 2.13158,
+      "ci_lo": 2.10208,
+      "ci_hi": 2.16388
+     },
+     {
+      "year": 1918,
+      "adjusted": 2.14381,
+      "ci_lo": 2.1109,
+      "ci_hi": 2.17631
+     },
+     {
+      "year": 1919,
+      "adjusted": 2.1379,
+      "ci_lo": 2.10489,
+      "ci_hi": 2.16962
+     },
+     {
+      "year": 1920,
+      "adjusted": 2.16713,
+      "ci_lo": 2.13427,
+      "ci_hi": 2.2006
+     },
+     {
+      "year": 1921,
+      "adjusted": 2.17457,
+      "ci_lo": 2.14285,
+      "ci_hi": 2.20516
+     },
+     {
+      "year": 1922,
+      "adjusted": 2.10299,
+      "ci_lo": 2.0733,
+      "ci_hi": 2.13332
+     },
+     {
+      "year": 1923,
+      "adjusted": 2.12347,
+      "ci_lo": 2.09126,
+      "ci_hi": 2.15351
+     },
+     {
+      "year": 1924,
+      "adjusted": 2.14233,
+      "ci_lo": 2.11079,
+      "ci_hi": 2.17478
+     },
+     {
+      "year": 1925,
+      "adjusted": 2.12379,
+      "ci_lo": 2.0832,
+      "ci_hi": 2.16742
+     },
+     {
+      "year": 1926,
+      "adjusted": 2.13053,
+      "ci_lo": 2.09839,
+      "ci_hi": 2.16083
+     },
+     {
+      "year": 1927,
+      "adjusted": 2.14745,
+      "ci_lo": 2.11296,
+      "ci_hi": 2.18241
+     },
+     {
+      "year": 1928,
+      "adjusted": 2.18499,
+      "ci_lo": 2.1379,
+      "ci_hi": 2.23298
+     },
+     {
+      "year": 1929,
+      "adjusted": 2.12521,
+      "ci_lo": 2.08579,
+      "ci_hi": 2.16745
+     },
+     {
+      "year": 1930,
+      "adjusted": 2.12022,
+      "ci_lo": 2.09173,
+      "ci_hi": 2.14634
+     },
+     {
+      "year": 1931,
+      "adjusted": 2.10434,
+      "ci_lo": 2.06689,
+      "ci_hi": 2.136
+     },
+     {
+      "year": 1932,
+      "adjusted": 2.14338,
+      "ci_lo": 2.11145,
+      "ci_hi": 2.1772
+     },
+     {
+      "year": 1933,
+      "adjusted": 2.16058,
+      "ci_lo": 2.12747,
+      "ci_hi": 2.19325
+     },
+     {
+      "year": 1934,
+      "adjusted": 2.11721,
+      "ci_lo": 2.08368,
+      "ci_hi": 2.14999
+     },
+     {
+      "year": 1935,
+      "adjusted": 2.15751,
+      "ci_lo": 2.11759,
+      "ci_hi": 2.19707
+     },
+     {
+      "year": 1936,
+      "adjusted": 2.11339,
+      "ci_lo": 2.07303,
+      "ci_hi": 2.15145
+     },
+     {
+      "year": 1937,
+      "adjusted": 2.10764,
+      "ci_lo": 2.07056,
+      "ci_hi": 2.14448
+     },
+     {
+      "year": 1938,
+      "adjusted": 2.15287,
+      "ci_lo": 2.12041,
+      "ci_hi": 2.1854
+     },
+     {
+      "year": 1939,
+      "adjusted": 2.13434,
+      "ci_lo": 2.1017,
+      "ci_hi": 2.16726
+     },
+     {
+      "year": 1940,
+      "adjusted": 2.08147,
+      "ci_lo": 2.04796,
+      "ci_hi": 2.11542
+     },
+     {
+      "year": 1941,
+      "adjusted": 2.06522,
+      "ci_lo": 2.03229,
+      "ci_hi": 2.0962
+     },
+     {
+      "year": 1942,
+      "adjusted": 2.0133,
+      "ci_lo": 1.9737,
+      "ci_hi": 2.05044
+     },
+     {
+      "year": 1943,
+      "adjusted": 2.02291,
+      "ci_lo": 1.9799,
+      "ci_hi": 2.06243
+     },
+     {
+      "year": 1944,
+      "adjusted": 1.99754,
+      "ci_lo": 1.89574,
+      "ci_hi": 2.09054
+     },
+     {
+      "year": 1945,
+      "adjusted": 1.89147,
+      "ci_lo": 1.68503,
+      "ci_hi": 2.10602
+     }
+    ],
+    "step": {
+     "pre_slope": [
+      0.00131,
+      -0.00189,
+      0.00495
+     ],
+     "jump": [
+      -0.02684,
+      -0.06556,
+      0.01256
+     ],
+     "slope_change": [
+      -0.02719,
+      -0.04154,
+      -0.01406
+     ],
+     "post_slope": [
+      -0.02588,
+      -0.03956,
+      -0.01376
+     ]
+    },
+    "local": [
+     -0.00925,
+     -0.0856,
+     0.05909
+    ],
+    "gap": [
+     -0.11881,
+     -0.15972,
+     -0.07915
+    ]
+   },
+   "ocr_length": {
+    "covariates": [
+     "ocr_hit",
+     "ocr_word_share",
+     "ocr_missing",
+     "log_bytes"
+    ],
+    "coef": {
+     "ocr_hit": [
+      -5.75868,
+      -5.88221,
+      -5.65141
+     ],
+     "ocr_word_share": [
+      -0.88512,
+      -0.96084,
+      -0.80901
+     ],
+     "ocr_missing": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "log_bytes": [
+      0.03137,
+      0.01717,
+      0.04471
+     ]
+    },
+    "r2_within": 0.87241,
+    "years": [
+     {
+      "year": 1900,
+      "adjusted": 2.28344,
+      "ci_lo": 2.24635,
+      "ci_hi": 2.31939
+     },
+     {
+      "year": 1901,
+      "adjusted": 2.26964,
+      "ci_lo": 2.24144,
+      "ci_hi": 2.2954
+     },
+     {
+      "year": 1902,
+      "adjusted": 2.28663,
+      "ci_lo": 2.25923,
+      "ci_hi": 2.31707
+     },
+     {
+      "year": 1903,
+      "adjusted": 2.22432,
+      "ci_lo": 2.18263,
+      "ci_hi": 2.26441
+     },
+     {
+      "year": 1904,
+      "adjusted": 2.27955,
+      "ci_lo": 2.24106,
+      "ci_hi": 2.32615
+     },
+     {
+      "year": 1905,
+      "adjusted": 2.23359,
+      "ci_lo": 2.19897,
+      "ci_hi": 2.2666
+     },
+     {
+      "year": 1906,
+      "adjusted": 2.26662,
+      "ci_lo": 2.22999,
+      "ci_hi": 2.30172
+     },
+     {
+      "year": 1907,
+      "adjusted": 2.25622,
+      "ci_lo": 2.21989,
+      "ci_hi": 2.29067
+     },
+     {
+      "year": 1908,
+      "adjusted": 2.24345,
+      "ci_lo": 2.21712,
+      "ci_hi": 2.27206
+     },
+     {
+      "year": 1909,
+      "adjusted": 2.24769,
+      "ci_lo": 2.21514,
+      "ci_hi": 2.27717
+     },
+     {
+      "year": 1910,
+      "adjusted": 2.21019,
+      "ci_lo": 2.16972,
+      "ci_hi": 2.24968
+     },
+     {
+      "year": 1911,
+      "adjusted": 2.17807,
+      "ci_lo": 2.14574,
+      "ci_hi": 2.21131
+     },
+     {
+      "year": 1912,
+      "adjusted": 2.22123,
+      "ci_lo": 2.18334,
+      "ci_hi": 2.25566
+     },
+     {
+      "year": 1913,
+      "adjusted": 2.18732,
+      "ci_lo": 2.15508,
+      "ci_hi": 2.22013
+     },
+     {
+      "year": 1914,
+      "adjusted": 2.17674,
+      "ci_lo": 2.14028,
+      "ci_hi": 2.21351
+     },
+     {
+      "year": 1915,
+      "adjusted": 2.16748,
+      "ci_lo": 2.14268,
+      "ci_hi": 2.19243
+     },
+     {
+      "year": 1916,
+      "adjusted": 2.16393,
+      "ci_lo": 2.13645,
+      "ci_hi": 2.19149
+     },
+     {
+      "year": 1917,
+      "adjusted": 2.13242,
+      "ci_lo": 2.10246,
+      "ci_hi": 2.16417
+     },
+     {
+      "year": 1918,
+      "adjusted": 2.14646,
+      "ci_lo": 2.11311,
+      "ci_hi": 2.17871
+     },
+     {
+      "year": 1919,
+      "adjusted": 2.13787,
+      "ci_lo": 2.10501,
+      "ci_hi": 2.16962
+     },
+     {
+      "year": 1920,
+      "adjusted": 2.16618,
+      "ci_lo": 2.1342,
+      "ci_hi": 2.19984
+     },
+     {
+      "year": 1921,
+      "adjusted": 2.17278,
+      "ci_lo": 2.14112,
+      "ci_hi": 2.20352
+     },
+     {
+      "year": 1922,
+      "adjusted": 2.10163,
+      "ci_lo": 2.07195,
+      "ci_hi": 2.13201
+     },
+     {
+      "year": 1923,
+      "adjusted": 2.11995,
+      "ci_lo": 2.08816,
+      "ci_hi": 2.15101
+     },
+     {
+      "year": 1924,
+      "adjusted": 2.1418,
+      "ci_lo": 2.11037,
+      "ci_hi": 2.17453
+     },
+     {
+      "year": 1925,
+      "adjusted": 2.12199,
+      "ci_lo": 2.08193,
+      "ci_hi": 2.16424
+     },
+     {
+      "year": 1926,
+      "adjusted": 2.12864,
+      "ci_lo": 2.09639,
+      "ci_hi": 2.15885
+     },
+     {
+      "year": 1927,
+      "adjusted": 2.14599,
+      "ci_lo": 2.11179,
+      "ci_hi": 2.18129
+     },
+     {
+      "year": 1928,
+      "adjusted": 2.18379,
+      "ci_lo": 2.137,
+      "ci_hi": 2.23118
+     },
+     {
+      "year": 1929,
+      "adjusted": 2.12403,
+      "ci_lo": 2.08543,
+      "ci_hi": 2.16558
+     },
+     {
+      "year": 1930,
+      "adjusted": 2.11993,
+      "ci_lo": 2.09185,
+      "ci_hi": 2.14638
+     },
+     {
+      "year": 1931,
+      "adjusted": 2.10558,
+      "ci_lo": 2.06776,
+      "ci_hi": 2.13724
+     },
+     {
+      "year": 1932,
+      "adjusted": 2.14262,
+      "ci_lo": 2.11061,
+      "ci_hi": 2.1767
+     },
+     {
+      "year": 1933,
+      "adjusted": 2.16127,
+      "ci_lo": 2.12855,
+      "ci_hi": 2.19393
+     },
+     {
+      "year": 1934,
+      "adjusted": 2.11716,
+      "ci_lo": 2.08351,
+      "ci_hi": 2.1501
+     },
+     {
+      "year": 1935,
+      "adjusted": 2.15692,
+      "ci_lo": 2.11759,
+      "ci_hi": 2.19671
+     },
+     {
+      "year": 1936,
+      "adjusted": 2.11284,
+      "ci_lo": 2.07241,
+      "ci_hi": 2.15098
+     },
+     {
+      "year": 1937,
+      "adjusted": 2.10889,
+      "ci_lo": 2.07178,
+      "ci_hi": 2.14535
+     },
+     {
+      "year": 1938,
+      "adjusted": 2.15217,
+      "ci_lo": 2.12001,
+      "ci_hi": 2.18427
+     },
+     {
+      "year": 1939,
+      "adjusted": 2.13405,
+      "ci_lo": 2.10136,
+      "ci_hi": 2.16719
+     },
+     {
+      "year": 1940,
+      "adjusted": 2.08547,
+      "ci_lo": 2.05204,
+      "ci_hi": 2.11984
+     },
+     {
+      "year": 1941,
+      "adjusted": 2.06759,
+      "ci_lo": 2.03493,
+      "ci_hi": 2.09875
+     },
+     {
+      "year": 1942,
+      "adjusted": 2.01214,
+      "ci_lo": 1.97325,
+      "ci_hi": 2.04857
+     },
+     {
+      "year": 1943,
+      "adjusted": 2.02397,
+      "ci_lo": 1.98075,
+      "ci_hi": 2.06327
+     },
+     {
+      "year": 1944,
+      "adjusted": 1.99793,
+      "ci_lo": 1.89871,
+      "ci_hi": 2.08929
+     },
+     {
+      "year": 1945,
+      "adjusted": 1.8933,
+      "ci_lo": 1.6854,
+      "ci_hi": 2.11016
+     }
+    ],
+    "step": {
+     "pre_slope": [
+      0.00126,
+      -0.00191,
+      0.00489
+     ],
+     "jump": [
+      -0.02265,
+      -0.06106,
+      0.01618
+     ],
+     "slope_change": [
+      -0.02817,
+      -0.0423,
+      -0.01553
+     ],
+     "post_slope": [
+      -0.02691,
+      -0.04048,
+      -0.01499
+     ]
+    },
+    "local": [
+     -0.00801,
+     -0.08304,
+     0.06112
+    ],
+    "gap": [
+     -0.11742,
+     -0.15829,
+     -0.07744
+    ]
+   }
+  },
+  "paired_minus_main_s335m": {
+   "raw": {
+    "pre_slope": [
+     -0.00315,
+     -0.0058,
+     -0.00047
+    ],
+    "jump": [
+     -0.02062,
+     -0.04585,
+     0.00557
+    ],
+    "slope_change": [
+     -0.00156,
+     -0.00972,
+     0.00672
+    ],
+    "post_slope": [
+     -0.00471,
+     -0.01231,
+     0.00312
+    ],
+    "local": [
+     -0.03208,
+     -0.07109,
+     0.01161
+    ],
+    "gap": [
+     -0.01972,
+     -0.05131,
+     0.02164
+    ]
+   },
+   "ocr": {
+    "pre_slope": [
+     -0.00288,
+     -0.00507,
+     -0.00077
+    ],
+    "jump": [
+     -0.01327,
+     -0.03454,
+     0.01005
+    ],
+    "slope_change": [
+     -0.00799,
+     -0.01556,
+     -0.00059
+    ],
+    "post_slope": [
+     -0.01086,
+     -0.01757,
+     -0.00363
+    ],
+    "local": [
+     -0.01682,
+     -0.05073,
+     0.02368
+    ],
+    "gap": [
+     -0.0374,
+     -0.06837,
+     0.00053
+    ]
+   },
+   "ocr_length": {
+    "pre_slope": [
+     -0.00291,
+     -0.00506,
+     -0.00083
+    ],
+    "jump": [
+     -0.01015,
+     -0.03128,
+     0.01273
+    ],
+    "slope_change": [
+     -0.00872,
+     -0.01622,
+     -0.00128
+    ],
+    "post_slope": [
+     -0.01163,
+     -0.01831,
+     -0.00446
+    ],
+    "local": [
+     -0.01589,
+     -0.05043,
+     0.02436
+    ],
+    "gap": [
+     -0.03637,
+     -0.06696,
+     0.00125
+    ]
+   }
+  }
+ }
+}

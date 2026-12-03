@@ -48,7 +48,11 @@ Dates are hard (HANDOFF §4). Rewritten 2026-10-19 for the current plan (no tran
   Gate: run finished; loss and Val curves in `reports/`. Passed 2026-10-28.
 
 ## Phase 5 — evaluation harness (during the main run)
-- [ ] OCR-quality covariate regression in `bpb_by_year.py`.
+- [x] OCR-quality covariate regression (done 2026-12-03): `bpb_by_year.py` saves per-document NLL (rescored all
+      five models, yearly numbers unchanged), `src/eval/ocr_covariate.py` (design agreed 12-03), `reports/ocr_covariate/`
+      (README = reading), `reports/figures/ocr_adjusted_bpb_by_year`. Adjusted English curve flat before the cutoff,
+      four-year ramp after it, no immediate step; Transformer gap 0.212 raw -> 0.140 adjusted, larger than every
+      recurrent baseline (paired CIs).
 - [ ] `probes/rq1_terms.csv` (~200 terms, controls, ≥5 contexts each) and `src/eval/probes.py` (Δ_c,
       bootstrap over terms, C4 forced choice). Freeze with `probes/CHECKSUMS` before scoring.
 - [ ] `probes/rq3_propositions.csv` (≥120, three tiers, US and DE contexts June / late August 1939, three

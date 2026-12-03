@@ -1,9 +1,13 @@
 {
  "run": "ngram_kn5",
- "created_at": "2026-10-19T13:29:07+00:00",
+ "created_at": "2026-12-03T15:14:11+00:00",
  "sets_sha256": {
   "en": "522290378170ba1dffc379aea96eb4f54024b3ff7ca3e632a24ebd75ddc7685a",
   "de": "b26dc60ba722ecb057db4397cd49e32709bd9649826007495c0c4a9d07ef5d65"
+ },
+ "scores_sha256": {
+  "en": "4a7616ce81370b8e77a2eee0a3d9ecc5b38cd2b1c520c4833abaa893df7d2d81",
+  "de": "987d2f0b618a26664f9b2a74b56c47584a9a8802420147706a3e9589a313c57a"
  },
  "rows": [
   {
