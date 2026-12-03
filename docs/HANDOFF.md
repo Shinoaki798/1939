@@ -767,6 +767,14 @@ Dated entries; each supersedes anything above it that it contradicts.
   pooled OCR quality. Step vs slope: piecewise-linear fit (jump and slope change at 1939-07-01) on 1930-01 .. 1945-12
   by document date, plus 1939-09..12 minus 1939-01..06. Log length only as a robustness variant. All five models
   (paired differences from shared resamples); German reported. Results in `reports/ocr_covariate/README.md`.
+- **2026-12-03 — RQ1 design and probe set (user, my proposal; §6.3).** Candidate list `probes/rq1_candidates.csv` (112
+  terms) reviewed by the user. `src/eval/probe_build.py`: control = the candidate whose 1930-39.06 training frequency is
+  closest in log to the term's 1939-09..1955 frequency; 10 frames per term from post-cutoff American Stories (first
+  occurrence, ~600 characters before it, OCR gates, sense patterns for C3 and some C4); first 25 per class in file
+  order; C1 / C2 must have training frequency < 10 % of post-cutoff (added after the first build; drops superpower).
+  Frozen 12-03 (CHECKSUMS) before scoring: 99 terms, 990 frames, 31 C4 choice pairs. Primary measure: summed bits of
+  the printed term minus the control; per-byte gaps added after the first scoring as a robustness check. Results in
+  `reports/rq1/README.md` (criterion 1 not met).
 
 ---
 

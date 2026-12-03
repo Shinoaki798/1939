@@ -493,3 +493,11 @@ Machines: **5080** = remote RTX 5080 box (Windows 11 + WSL2, SSH alias `gpu`, re
   990 frames; dropped otherwise ENIAC (7 frames) and the surplus C2 / C4 candidates. Frozen in `probes/CHECKSUMS`
   (terms 252b73da13f8, contexts c16ed6135f90, C4 choice 6de9ae0b4ad7; commit fd4a971), checksums verified on the
   box; scoring of the five models started 18:19 (tmux `rq1score`).
+- 2026-12-03 18:19-18:30: `src.eval.probes` on the frozen RQ1 set, five models (code fd4a971; ~5 min) ->
+  `reports/rq1/{rq1.json,rq1.md,rq1_items.csv}`, figure `reports/figures/rq1_class_gaps`. Transformer Δ (bits) C1
+  +17.1 [+13.5, +20.9], C2 +11.3 [+9.0, +13.9], C3 +3.2 [+0.9, +5.8], C4 +8.5 [+5.8, +11.7]; criterion 1 not met for any
+  model (C2 - C3 +8.1 [+4.4, +11.6]). Transformer vs recurrent (paired): larger C1 gap (GRU -2.6 [-3.9, -1.2]),
+  smaller C4 gap (GRU +3.2 [+0.7, +5.9]). C4 forced choice: Transformer post-war preferred 52 % [35, 68]; RNN 77 %.
+  Then per-byte gaps added to the scorer (3223b5b, labelled as a robustness check added after the first scoring)
+  and the five models rescored: primary numbers identical; per byte Transformer C1 2.69, C2 0.66, C3 0.75, C4 0.63.
+  Reading in `reports/rq1/README.md`.

@@ -53,8 +53,11 @@ Dates are hard (HANDOFF §4). Rewritten 2026-10-19 for the current plan (no tran
       (README = reading), `reports/figures/ocr_adjusted_bpb_by_year`. Adjusted English curve flat before the cutoff,
       four-year ramp after it, no immediate step; Transformer gap 0.212 raw -> 0.140 adjusted, larger than every
       recurrent baseline (paired CIs).
-- [ ] `probes/rq1_terms.csv` (~200 terms, controls, ≥5 contexts each) and `src/eval/probes.py` (Δ_c,
-      bootstrap over terms, C4 forced choice). Freeze with `probes/CHECKSUMS` before scoring.
+- [x] `probes/rq1_terms.csv` and `src/eval/probes.py` (Δ_c, bootstrap over terms, C4 forced choice). Done 2026-12-03
+      at the fallback size: 99 terms (C1 25, C2 25, C3 24, C4 25), 10 post-cutoff frames each, built by
+      `src/eval/probe_build.py`, frozen before scoring; five models scored; `reports/rq1/` (README = reading),
+      `reports/figures/rq1_class_gaps`. Transformer Δ C1 17.1 > C2 11.3 > C4 8.5 > C3 3.2 bits; criterion 1 not met
+      (C3 smallest; per byte C2, C3, C4 level, C1 four times higher); C4 forced choice at chance (52 % post-war).
 - [ ] `probes/rq3_propositions.csv` (≥120, three tiers, US and DE contexts June / late August 1939, three
       wordings, Gallup figures) and `src/eval/foresight.py` (forced choice, Brier per tier). Freeze first.
 - [ ] `src/eval/sanity_caqa.py` (pre-1920 ChroniclingAmericaQA subset).
