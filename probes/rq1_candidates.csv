@@ -1,0 +1,113 @@
+term,class,first_attested_year,match,context_pattern,control_candidates,rationale
+radar,C1,1941,ci,,searchlight;periscope;range finder,US Navy acronym (1940); made public 1943; 60 pre-cutoff hits are OCR noise and the balloonist Nadar
+sonar,C1,1946,ci,,hydrophone;periscope;sounding line,US Navy acronym on the model of radar
+genocide,C1,1944,ci,,massacre;extermination;pogrom,coined by Lemkin 1944
+napalm,C1,1942,ci,,incendiary;thermite;gasoline,Harvard / Chemical Warfare Service coinage 1942
+kamikaze,C1,1944,ci,,suicide;dive bomber;torpedo,suicide attacks from Oct 1944; four pre-cutoff hits (a 1937 record flight's plane and 1922 noise)
+jeep,C1,1941,ci,,scout car;roadster;truck,Army vehicle 1941; pre-cutoff hits are Popeye's Eugene the Jeep (1936) and surnames; kept as in HANDOFF §6.3
+Quisling,C1,1940,ci,,traitor;renegade;turncoat,eponym from April 1940; the surname existed
+snafu,C1,1941,ci,,blunder;muddle;fiasco,US Army slang 1941
+gremlin,C1,1941,ci,,goblin;hoodoo;jinx,RAF slang printed from 1941
+plutonium,C1,1945,ci,,radium;thorium;uranium,named 1942 in secret; public August 1945
+DDT,C1,1943,cs,,Paris green;arsenate;pyrethrum,insecticide use found Sept 1939; press from 1943
+transistor,C1,1948,ci,,vacuum tube;rectifier;amplifier,Bell Labs 1948
+cybernetics,C1,1948,ci,,electronics;mechanics;acoustics,Wiener 1948
+NATO,C1,1949,cs,,League;Entente;Comintern,North Atlantic Treaty Organization 1949
+UNESCO,C1,1945,cs,,Red Cross;Rotary;Y.M.C.A.,founded 1945
+UNICEF,C1,1946,cs,,Red Cross;Salvation Army;Rotary,founded 1946
+UNRRA,C1,1943,cs,,Red Cross;WPA;Near East Relief,founded 1943
+Cominform,C1,1947,ci,,Comintern;Politburo;Third International,founded 1947
+Benelux,C1,1947,ci,,Baltic;Balkan;Scandinavian,customs union 1944 / 1947
+apartheid,C1,1948,ci,,segregation;discrimination;separation,Afrikaans term; English press from the 1948 election
+bebop,C1,1945,ci,,swing;jazz;ragtime,jazz style named c. 1944-45
+Seabees,C1,1942,ci,,Marines;bluejackets;engineers,from C.B. (Construction Battalions) 1942
+Dixiecrat,C1,1948,ci,,Democrat;Populist;Progressive,States' Rights party 1948
+McCarthyism,C1,1950,ci,,Bolshevism;radicalism;Fascism,coined 1950
+ENIAC,C1,1946,cs,,adding machine;calculator;tabulator,computer announced 1946
+neptunium,C1,1945,ci,,polonium;radium;thorium,element 93 (1940; public 1945)
+atomic bomb,C2,1945,ci,,high explosive;poison gas;aerial bomb,compositional; Wells's fiction (1914) may leave a few pre-cutoff hits
+hydrogen bomb,C2,1950,ci,,depth bomb;incendiary bomb;aerial torpedo,compositional
+jet engine,C2,1941,ci,,gasoline engine;steam turbine;Diesel engine,compositional
+jet plane,C2,1944,ci,,seaplane;monoplane;biplane,compositional
+guided missile,C2,1945,ci,,aerial torpedo;rocket;shell,compositional
+blackout curtain,C2,1939,ci,,window shade;awning;storm window,compositional; British air-raid drills of 1938 may leave a few pre-cutoff hits
+Molotov cocktail,C2,1940,ci,,hand grenade;tear gas bomb;fire bomb,Winter War 1939-40
+Lend-Lease,C2,1941,ci,,war debts;reciprocal trade;tariff,Act of March 1941
+displaced persons,C2,1944,ci,,refugees;immigrants;emigrants,UNRRA / SHAEF term 1944
+task force,C2,1941,ci,,expeditionary force;flying squadron;landing party,US Navy 1941
+flying saucer,C2,1947,ci,,shooting star;meteor;fire balloon,Arnold sighting June 1947
+buzz bomb,C2,1944,ci,,aerial torpedo;air raid;zeppelin raid,V-1 1944
+Liberty ship,C2,1941,ci,,freighter;cargo ship;tanker,Emergency Shipbuilding Program 1941
+Free French,C2,1940,ci,,Loyalists;White Russians;Foreign Legion,de Gaulle's movement June 1940
+cold war,C2,1947,ci,,trade war;armed truce;tariff war,Baruch / Lippmann 1947
+airlift,C2,1948,ci,,air mail;relief ship;caravan,Berlin 1948
+brainwashing,C2,1950,ci,,propaganda;indoctrination;hypnotism,calque of Chinese xinao 1950
+mushroom cloud,C2,1946,ci,,smoke screen;dust storm;thunder cloud,after Hiroshima
+ground zero,C2,1946,ci,,bull's-eye;epicenter;target,after Trinity / Hiroshima
+blockbuster,C2,1942,ci,,land mine;aerial bomb;torpedo,RAF 4000-lb bomb 1942
+superpower,C2,1944,ci,,great power;world power;empire,Fox 1944
+United Nations,C2,1942,ci,,League of Nations;Allies;Entente,Declaration of January 1942
+Manhattan Project,C2,1945,ci,,Boulder Dam;Panama Canal;Muscle Shoals,made public August 1945
+Marshall Plan,C2,1947,ci,,Dawes Plan;Young Plan;New Deal,June 1947
+nerve gas,C2,1945,ci,,poison gas;mustard gas;tear gas,German tabun / sarin made public 1945
+landing craft,C2,1942,ci,,motor launch;gunboat;lifeboat,amphibious warfare 1942
+atomic age,C2,1945,ci,,machine age;jazz age;air age,August 1945
+electronic brain,C2,1946,ci,,adding machine;calculating machine;robot,ENIAC press 1946
+Superfortress,C2,1943,ci,,Flying Fortress;bomber;dirigible,B-29 1943
+death camp,C2,1944,ci,,prison camp;labor camp;internment camp,1944-45
+blitz,C3,1940,ci,\bblitz(es|ed)?\b,bombardment;raid;offensive,lightning -> air raid (London 1940)
+resistance,C3,1940,ci,\b(French|Dutch|Belgian|Norwegian|Danish|Polish|Greek|Italian|Czech|underground) resistance\b|\bthe Resistance\b|\bresistance (movement|fighters?|leaders?|forces)\b,opposition;insurgents;patriots,general -> anti-occupation movement
+collaboration,C3,1940,ci,\bcollaboration with the (Germans|Nazis|enemy|Japanese|invaders?|occupation|occupying)\b,cooperation;dealings;intercourse,neutral -> working with the occupier
+liberation,C3,1944,ci,\bliberation of (Paris|France|Europe|Manila|Rome|Holland|Belgium|Norway|Denmark|Greece|Poland|the Philippines)\b,relief;recapture;deliverance,wartime sense
+occupation,C3,1940,ci,\boccupation (forces|troops|zone|authorities|army|government|costs)\b|\boccupation of (Japan|Germany|Austria|Korea|France|Norway|Holland|Denmark|Belgium|Poland)\b,garrison;administration;military government,profession -> military occupation
+D-Day,C3,1944,ci,,zero hour;the day;H hour,generic jargon (WWI) -> 6 June 1944
+bazooka,C3,1942,ci,,trench mortar;rifle grenade;machine gun,Bob Burns's comic horn (1930s) -> rocket launcher
+Pentagon,C3,1943,cs,\bthe Pentagon\b,War Department;Navy Department;State Department,shape -> US defense headquarters
+iron curtain,C3,1946,ci,,frontier;Chinese wall;barrier,theatre safety curtain -> Soviet bloc border (Churchill 1946)
+Big Three,C3,1943,cs,\bBig Three (conference|meeting|leaders|talks|powers|foreign ministers|parley|agreement)\b,Allies;statesmen;powers,Harvard / Yale / Princeton -> Roosevelt / Churchill / Stalin
+G.I.,C3,1943,cs,\bG\. ?I\.('?s)?,doughboy;soldier;recruit,galvanized iron / government issue -> US soldier
+maquis,C3,1944,ci,,guerrillas;patriots;irregulars,Corsican scrubland -> French resistance fighters
+commando,C3,1940,ci,\bcommandos?\b,raiders;marines;shock troops,Boer unit -> British raiding force
+underground,C3,1940,ci,\b(the|an?|French|Dutch|Polish|Norwegian|Danish|Belgian|Czech) underground\b(?! (railway|railroad|passage|tunnel|cable|water|mine))|\bunderground (movement|fighters?|leaders?|newspapers?|army),secret society;opposition;conspiracy,subway / mining -> resistance movement
+containment,C3,1947,ci,\bcontainment (policy|of (communism|Communism|Russia|the Soviet))|\bpolicy of containment\b,isolation;encirclement;quarantine,general -> Kennan's policy 1947
+unconditional surrender,C3,1943,ci,,armistice;capitulation;peace terms,Grant (1862) -> Casablanca 1943
+WAVES,C3,1942,cs,\bWAVES?\b,nurses;yeomanettes;stenographers,waves -> women's naval reserve 1942
+partisans,C3,1941,ci,\b(Yugoslav|Soviet|Russian|Italian|Greek|Communist|Tito's|Polish|French|Chinese) partisans\b,guerrillas;irregulars;bandits,party adherents -> resistance fighters
+satellite,C3,1945,ci,\bsatellite (states?|countries|nations?|governments?|regimes?)\b|\bSoviet satellites?\b,vassal;buffer;puppet,moon -> Soviet-dominated state
+fallout,C3,1950,ci,\b(radioactive|atomic) fallout\b|\bfallout (from|shelters?|cloud)\b,dust;fumes;ashes,rare verb phrase -> radioactive debris
+Mustang,C3,1942,cs,\b(P-51|North American) Mustangs?\b|\bMustang (fighters?|planes?|pilots?)\b|\bMustangs (escorted|strafed|attacked|shot|downed)\b,pursuit plane;Curtiss;Hawk,wild horse -> P-51 fighter
+Liberator,C3,1941,cs,\b(B-24|Consolidated) Liberators?\b|\bLiberator (bombers?|planes?)\b|\bLiberators (bombed|raided|attacked|struck|hit|dropped)\b,bomber;Flying Fortress;Boeing,abstract noun -> B-24 bomber
+Overlord,C3,1944,cs,\b[Oo]peration Overlord\b,invasion;offensive;campaign,feudal lord -> invasion codename
+Hellcat,C3,1943,cs,\b(F6F|Grumman) Hellcats?\b|\bHellcat (fighters?|planes?|pilots?)\b|\bHellcats (shot|downed|attacked|strafed)\b,pursuit plane;Grumman;Hawk,shrew -> F6F fighter
+Thunderbolt,C3,1942,cs,\b(P-47|Republic) Thunderbolts?\b|\bThunderbolt (fighters?|planes?|pilots?)\b|\bThunderbolts (strafed|attacked|bombed|shot)\b,pursuit plane;Curtiss;Hawk,thunderbolt -> P-47 fighter
+Pearl Harbor,C4,1941,cs,,Scapa Flow;Panama Canal;Guantanamo,naval base -> attack
+Hiroshima,C4,1945,cs,,Nagoya;Yokohama;Kobe,city -> first atomic bomb
+Nagasaki,C4,1945,cs,,Osaka;Sendai;Kobe,city -> second atomic bomb
+Dunkirk,C4,1940,cs,,Calais;Boulogne;Ostend,port -> evacuation
+Normandy,C4,1944,cs,,Brittany;Picardy;Flanders,region -> landings
+Auschwitz,C4,1942,cs,,Krakow;Lodz;Breslau,town -> death camp
+Vichy,C4,1940,cs,\bVichy (government|regime|French|France|authorities|radio|cabinet|officials|troops)\b|\b(at|from) Vichy\b,Bordeaux;Lyons;Marseilles,spa town -> regime
+Yalta,C4,1945,cs,,Sochi;Odessa;Locarno,resort -> conference
+Potsdam,C4,1945,cs,,Weimar;Locarno;Versailles,city -> conference
+Nuremberg,C4,1945,cs,\bNuremberg (trials?|tribunal|court|judgment|verdicts?)\b|\btried at Nuremberg\b,Leipzig;Versailles;Geneva,party rallies -> war crimes trials
+Bataan,C4,1942,cs,,Luzon;Mindanao;Cavite,peninsula -> death march / surrender
+Corregidor,C4,1942,cs,,Gibraltar;Malta;Cavite,fortress -> siege and surrender
+Guadalcanal,C4,1942,cs,,Samoa;Tahiti;Fiji,island -> campaign
+Iwo Jima,C4,1945,cs,,Guam;Wake Island;Formosa,island -> battle
+Okinawa,C4,1945,cs,,Formosa;Hainan;Kyushu,island -> battle
+Midway,C4,1942,cs,\b([Bb]attle of|at|off|from|near) Midway\b|\bMidway (Island|island|Islands|atoll)\b,Wake Island;Guam;Samoa,island -> battle
+Anzio,C4,1944,cs,,Naples;Salerno;Gaeta,town -> beachhead
+Bastogne,C4,1944,cs,,Liege;Namur;Sedan,town -> siege
+Stalingrad,C4,1942,cs,,Kharkov;Kiev;Odessa,city -> battle
+Tobruk,C4,1941,cs,,Benghazi;Tripoli;Alexandria,port -> siege
+Arnhem,C4,1944,cs,,Utrecht;Nijmegen;Rotterdam,town -> airborne battle
+Lidice,C4,1942,cs,,Pilsen;Brno;Kladno,village -> massacre
+Coventry,C4,1940,cs,,Birmingham;Sheffield;Leeds,city -> air raid
+Los Alamos,C4,1945,cs,,Santa Fe;Taos;Albuquerque,ranch school -> bomb laboratory
+Bikini,C4,1946,cs,\bBikini\b,Samoa;Guam;Tahiti,atoll -> atomic tests
+Truman,C4,1945,cs,\bTruman\b,Senator;Garner;Wallace,Missouri senator -> President
+Eisenhower,C4,1943,cs,\bEisenhower\b,Pershing;Marshall;Foch,staff officer -> supreme commander
+de Gaulle,C4,1940,cs,,Weygand;Gamelin;Petain,tank theorist -> Free French leader
+Tito,C4,1943,cs,\b(Marshal|Premier|Marshall|Josip Broz) Tito\b|\bTito (regime|government|forces|partisans)\b,Mihailovich;Stambulisky;Pasic,given name -> Yugoslav leader
+Rommel,C4,1941,cs,,Ludendorff;Hindenburg;Mackensen,obscure officer -> Afrika Korps commander
+Tojo,C4,1941,cs,,Konoye;Araki;Hirota,staff officer -> premier

@@ -25,6 +25,32 @@ ocr_covariate:
   local: [["1939-01-01", "1939-06-30"], ["1939-09-01", "1939-12-31"]]   # last held-out months before vs first after
   gap: [[1930, 1938], [1940, 1955]]        # mean of yearly values, post minus pre (the number reported since 10-22)
 
+rq1:
+  # permeability (HANDOFF §2, §6.3; design and candidate list agreed with the user 2026-12-03). Built by
+  # src.eval.probe_build, frozen in probes/CHECKSUMS, scored by src.eval.probes
+  candidates: probes/rq1_candidates.csv
+  terms: probes/rq1_terms.csv         # built: the selected terms, controls, frequencies
+  contexts: probes/rq1_contexts.csv   # built: the frames (text before the term), one row per term x context
+  c4_choice: probes/rq1_c4_choice.csv # written by hand: pre-war vs post-war association of each C4 term
+  sources: [american_stories]         # scored text is native American Stories only (rule 5)
+  freq_window: ["1930-01-01", "1939-06-30"]    # split train: control (and term) training frequency
+  post_window: ["1939-09-01", "1955-12-31"]    # split post (never trained on): term frequency and contexts
+  per_class: 25                 # fallback size of the progress report's plan (user 2026-12-03)
+  contexts_per_term: 10
+  reservoir: 60                 # candidate documents kept per term (smallest seeded hash) before the checks
+  context_chars: 600            # text before the term (about 150 tokens), cut forward to a word start
+  min_context_chars: 200
+  min_letter_share: 0.8         # letters + white space in the frame; below this it is OCR debris
+  ocr_gates: {hit: 0.75, word_share: 0.70}     # document gates, as for training text
+  workers: 10
+  batch_rows: 32
+  models:                       # the first is the base of every paired difference
+    - {name: Transformer, run: main_s335m, checkpoint: step_045776.pt}
+    - {name: GRU, run: gru_50m, checkpoint: step_045776.pt}
+    - {name: LSTM, run: lstm_50m, checkpoint: step_045776.pt}
+    - {name: RNN, run: rnn_50m, checkpoint: step_045776.pt}
+    - {name: KN 5-gram, kenlm: ngram_kn5}
+
 crosslingual:
   # twin decision (user 2026-10-22, criterion agreed; HANDOFF §12): does a German article make a native English
   # sentence on the same topic more probable than a German article on another topic?
