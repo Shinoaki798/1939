@@ -1,16 +1,20 @@
 # Probe sets
 
-## rq1_terms.csv (to build; freeze with CHECKSUMS before any model is evaluated)
-Columns: term, class (C1|C2|C3|C4), first_attested_year, control_term,
-control_freq_match_note, rationale, context_1 … context_5.
-
-Classes (HANDOFF §6.3): C1 coinage; C2 compositional; C3 existing word, new
-sense; C4 existing proper noun, new association. ~200 terms, roughly balanced.
-Controls: same semantic field, pre-cutoff, frequency-matched in the training
-split. Contexts: ≥5 natural sentences from post-cutoff articles with the term
-in place; the control is substituted into the same sentence frames.
-
-`rq1_seed.csv` is the starting list from the proposal; it is NOT the frozen set.
+## RQ1 (frozen 2026-12-03, before any model was scored)
+Design and candidate list agreed with the user 2026-12-03 (HANDOFF §12). `rq1_candidates.csv` (112 terms: term,
+class, first_attested_year, match cs/ci, context_pattern, control_candidates, rationale) is the input of
+`src/eval/probe_build.py`, which scans American Stories (train 1930-01-01 .. 1939-06-30 for training frequencies, post
+1939-09-01 .. 1955-12-31 for post-cutoff frequencies and frames) and writes:
+- `rq1_terms.csv`: the kept terms (first 25 per class in file order with 10 frames and a control; C1 / C2 terms must
+  have a training frequency < 10 % of their post-cutoff one), the control (the candidate whose training frequency is
+  closest in log to the term's post-cutoff frequency), the frequencies per million words, rationale.
+- `rq1_contexts.csv`: 10 frames per term (term, k, article_id, date, surface as printed, context = up to 600
+  characters printed before the first occurrence; for terms with a context_pattern, the first occurrence in the
+  post-war sense). Documents pass the OCR gates; frames hold neither the term nor any control candidate.
+- `rq1_c4_choice.csv` (written by hand): for every C4 candidate a stem and two period-English continuations, the
+  pre-war and the post-war association, for the forced-choice contamination check.
+Build report: `reports/rq1/build.md` (every candidate, its counts, the reason it was dropped). Scored by
+`src/eval/probes.py`.
 
 ## rq3_propositions.csv (to build; freeze likewise)
 Columns: id, proposition, true_continuation, false_continuation,

@@ -1,0 +1,100 @@
+term,class,first_attested_year,match,context_pattern,control_term,term_post_per_m,control_train_per_m,term_train_per_m,term_train_count,frames,rationale
+radar,C1,1941,ci,,searchlight,7.3486,0.8493,0.0015,2,10,US Navy acronym (1940); made public 1943; 60 pre-cutoff hits are OCR noise and the balloonist Nadar
+sonar,C1,1946,ci,,periscope,1.3702,0.2302,0.0721,98,10,US Navy acronym on the model of radar
+genocide,C1,1944,ci,,pogrom,0.3392,0.1655,0.0,0,10,coined by Lemkin 1944
+napalm,C1,1942,ci,,thermite,0.1479,0.0184,0.0,0,10,Harvard / Chemical Warfare Service coinage 1942
+kamikaze,C1,1944,ci,,torpedo,0.2694,2.1406,0.0007,1,10,suicide attacks from Oct 1944; four pre-cutoff hits (a 1937 record flight's plane and 1922 noise)
+jeep,C1,1941,ci,,roadster,7.231,13.6828,0.0699,95,10,Army vehicle 1941; pre-cutoff hits are Popeye's Eugene the Jeep (1936) and surnames; kept as in HANDOFF §6.3
+Quisling,C1,1940,ci,,renegade,1.4753,0.8729,0.0074,10,10,eponym from April 1940; the surname existed
+snafu,C1,1941,ci,,fiasco,0.2126,0.6412,0.0,0,10,US Army slang 1941
+gremlin,C1,1941,ci,,hoodoo,0.1946,0.3287,0.0,0,10,RAF slang printed from 1941
+plutonium,C1,1945,ci,,uranium,0.4792,0.4986,0.0007,1,10,named 1942 in secret; public August 1945
+DDT,C1,1943,cs,,arsenate,1.5428,0.9288,0.0015,2,10,insecticide use found Sept 1939; press from 1943
+transistor,C1,1948,ci,,rectifier,0.0922,0.0515,0.0,0,10,Bell Labs 1948
+cybernetics,C1,1948,ci,,electronics,0.0157,0.0566,0.0,0,10,Wiener 1948
+NATO,C1,1949,cs,,Entente,3.5115,1.3942,0.0,0,10,North Atlantic Treaty Organization 1949
+UNESCO,C1,1945,cs,,Y.M.C.A.,1.0017,0.3581,0.0,0,10,founded 1945
+UNICEF,C1,1946,cs,,Salvation Army,0.1457,6.7874,0.0,0,10,founded 1946
+UNRRA,C1,1943,cs,,WPA,4.8361,29.1893,0.0,0,10,founded 1943
+Cominform,C1,1947,ci,,Comintern,1.1137,0.6758,0.0,0,10,founded 1947
+Benelux,C1,1947,ci,,Balkan,0.2278,1.9869,0.0,0,10,customs union 1944 / 1947
+apartheid,C1,1948,ci,,segregation,0.1243,1.734,0.0,0,10,Afrikaans term; English press from the 1948 election
+bebop,C1,1945,ci,,ragtime,0.1417,0.4728,0.0,0,10,jazz style named c. 1944-45
+Seabees,C1,1942,ci,,bluejackets,1.8702,0.4817,0.0,0,10,from C.B. (Construction Battalions) 1942
+Dixiecrat,C1,1948,ci,,Populist,0.5012,0.1853,0.0,0,10,States' Rights party 1948
+McCarthyism,C1,1950,ci,,Bolshevism,0.5304,1.103,0.0,0,10,coined 1950
+neptunium,C1,1945,ci,,polonium,0.018,0.0221,0.0,0,10,element 93 (1940; public 1945)
+atomic bomb,C2,1945,ci,,poison gas,8.6546,1.3016,0.0,0,10,compositional; Wells's fiction (1914) may leave a few pre-cutoff hits
+hydrogen bomb,C2,1950,ci,,depth bomb,1.2453,0.0544,0.0,0,10,compositional
+jet engine,C2,1941,ci,,gasoline engine,0.3425,0.4758,0.0,0,10,compositional
+jet plane,C2,1944,ci,,biplane,0.6502,0.7354,0.0,0,10,compositional
+guided missile,C2,1945,ci,,rocket,0.7357,2.148,0.0,0,10,compositional
+blackout curtain,C2,1939,ci,,storm window,0.0107,0.0206,0.0,0,10,compositional; British air-raid drills of 1938 may leave a few pre-cutoff hits
+Molotov cocktail,C2,1940,ci,,fire bomb,0.0197,0.0154,0.0,0,10,Winter War 1939-40
+Lend-Lease,C2,1941,ci,,war debts,7.7063,7.0646,0.0,0,10,Act of March 1941
+displaced persons,C2,1944,ci,,immigrants,2.4754,2.0855,0.0,0,10,UNRRA / SHAEF term 1944
+task force,C2,1941,ci,,expeditionary force,5.2101,0.9346,0.0,0,10,US Navy 1941
+flying saucer,C2,1947,ci,,shooting star,0.2964,0.1309,0.0,0,10,Arnold sighting June 1947
+buzz bomb,C2,1944,ci,,aerial torpedo,0.1389,0.0316,0.0,0,10,V-1 1944
+Liberty ship,C2,1941,ci,,tanker,1.238,2.5517,0.0,0,10,Emergency Shipbuilding Program 1941
+Free French,C2,1940,ci,,Loyalists,2.5581,3.0554,0.0051,7,10,de Gaulle's movement June 1940
+cold war,C2,1947,ci,,trade war,3.3275,0.3942,0.0022,3,10,Baruch / Lippmann 1947
+airlift,C2,1948,ci,,caravan,1.2948,4.2849,0.0,0,10,Berlin 1948
+brainwashing,C2,1950,ci,,indoctrination,0.0641,0.0544,0.0,0,10,calque of Chinese xinao 1950
+mushroom cloud,C2,1946,ci,,thunder cloud,0.0264,0.0632,0.0,0,10,after Hiroshima
+ground zero,C2,1946,ci,,epicenter,0.081,0.1103,0.0,0,10,after Trinity / Hiroshima
+blockbuster,C2,1942,ci,,aerial bomb,0.1389,0.1221,0.0,0,10,RAF 4000-lb bomb 1942
+United Nations,C2,1942,ci,,League of Nations,63.1198,21.1577,0.0081,11,10,Declaration of January 1942
+Manhattan Project,C2,1945,ci,,Boulder Dam,0.1586,3.6371,0.0,0,10,made public August 1945
+Marshall Plan,C2,1947,ci,,Young Plan,5.7034,2.1267,0.0029,4,10,June 1947
+nerve gas,C2,1945,ci,,mustard gas,0.0883,0.1713,0.0007,1,10,German tabun / sarin made public 1945
+landing craft,C2,1942,ci,,gunboat,1.7555,2.0583,0.0,0,10,amphibious warfare 1942
+blitz,C3,1940,ci,\bblitz(es|ed)?\b,bombardment,2.949,3.8562,0.0809,110,10,lightning -> air raid (London 1940)
+resistance,C3,1940,ci,\b(French|Dutch|Belgian|Norwegian|Danish|Polish|Greek|Italian|Czech|underground) resistance\b|\bthe Resistance\b|\bresistance (movement|fighters?|leaders?|forces)\b,opposition,24.7681,55.8954,16.322,22196,10,general -> anti-occupation movement
+collaboration,C3,1940,ci,\bcollaboration with the (Germans|Nazis|enemy|Japanese|invaders?|occupation|occupying)\b,dealings,5.5285,8.7633,2.9841,4058,10,neutral -> working with the occupier
+liberation,C3,1944,ci,\bliberation of (Paris|France|Europe|Manila|Rome|Holland|Belgium|Norway|Denmark|Greece|Poland|the Philippines)\b,recapture,7.7148,1.5818,2.9495,4011,10,wartime sense
+occupation,C3,1940,ci,\boccupation (forces|troops|zone|authorities|army|government|costs)\b|\boccupation of (Japan|Germany|Austria|Korea|France|Norway|Holland|Denmark|Belgium|Poland)\b,garrison,25.8233,10.7127,10.3855,14123,10,profession -> military occupation
+D-Day,C3,1944,ci,,zero hour,3.4136,0.8913,0.4339,590,10,generic jargon (WWI) -> 6 June 1944
+bazooka,C3,1942,ci,,trench mortar,0.5996,0.0956,0.1302,177,10,Bob Burns's comic horn (1930s) -> rocket launcher
+Pentagon,C3,1943,cs,\bthe Pentagon\b,State Department,16.1472,16.3529,0.0265,36,10,shape -> US defense headquarters
+iron curtain,C3,1946,ci,,barrier,5.2067,6.5359,0.0029,4,10,theatre safety curtain -> Soviet bloc border (Churchill 1946)
+Big Three,C3,1943,cs,\bBig Three (conference|meeting|leaders|talks|powers|foreign ministers|parley|agreement)\b,Allies,4.8192,2.4385,0.5611,763,10,Harvard / Yale / Princeton -> Roosevelt / Churchill / Stalin
+G.I.,C3,1943,cs,\bG\. ?I\.('?s)?,doughboy,0.8296,0.3125,0.0015,2,10,galvanized iron / government issue -> US soldier
+maquis,C3,1944,ci,,guerrillas,0.4742,0.2118,0.0066,9,10,Corsican scrubland -> French resistance fighters
+commando,C3,1940,ci,\bcommandos?\b,raiders,2.4934,3.4657,0.3162,430,10,Boer unit -> British raiding force
+underground,C3,1940,ci,\b(French|Dutch|Polish|Norwegian|Danish|Belgian|Czech|Yugoslav|Greek|Italian|German|anti-Nazi) underground\b|\bunderground (movement|fighters?|leaders?|newspapers?|army|forces|organization)\b,conspiracy,11.1829,11.3164,5.5931,7606,10,subway / mining -> resistance movement
+containment,C3,1947,ci,\bcontainment (policy|of (communism|Communism|Russia|the Soviet))|\bpolicy of containment\b,encirclement,0.189,0.2191,0.0765,104,10,general -> Kennan's policy 1947
+unconditional surrender,C3,1943,ci,,peace terms,1.5333,0.4692,0.1052,143,10,Grant (1862) -> Casablanca 1943
+WAVES,C3,1942,cs,\bWAVES?\b,stenographers,4.8783,1.4575,0.0794,108,10,waves -> women's naval reserve 1942
+partisans,C3,1941,ci,\b(Yugoslav|Soviet|Russian|Italian|Greek|Communist|Tito's|Polish|French|Chinese) partisans\b,irregulars,2.445,1.8369,1.3766,1872,10,party adherents -> resistance fighters
+satellite,C3,1945,ci,\bsatellite (states?|countries|nations?|governments?|regimes?)\b|\bSoviet satellites?\b,puppet,3.5756,2.2759,0.3287,447,10,moon -> Soviet-dominated state
+fallout,C3,1950,ci,\b(radioactive|atomic) fallout\b|\bfallout (from|shelters?|cloud)\b,fumes,0.1766,4.8107,0.0007,1,10,rare verb phrase -> radioactive debris
+Mustang,C3,1942,cs,\b(P-51|North American) Mustangs?\b|\bMustang (fighters?|planes?|pilots?)\b|\bMustangs (escorted|strafed|attacked|shot|downed)\b,pursuit plane,1.2571,0.3566,0.1603,218,10,wild horse -> P-51 fighter
+Liberator,C3,1941,cs,\b(B-24|Consolidated) Liberators?\b|\bLiberator (bombers?|planes?)\b|\bLiberators (bombed|raided|attacked|struck|hit|dropped)\b,Boeing,2.8888,1.9627,0.6398,870,10,abstract noun -> B-24 bomber
+Hellcat,C3,1943,cs,\b(F6F|Grumman) Hellcats?\b|\bHellcat (fighters?|planes?|pilots?)\b|\bHellcats (shot|downed|attacked|strafed)\b,pursuit plane,0.2655,0.3566,0.0015,2,10,shrew -> F6F fighter
+Thunderbolt,C3,1942,cs,\b(P-47|Republic) Thunderbolts?\b|\bThunderbolt (fighters?|planes?|pilots?)\b|\bThunderbolts (strafed|attacked|bombed|shot)\b,pursuit plane,0.869,0.3566,0.1515,206,10,thunderbolt -> P-47 fighter
+Pearl Harbor,C4,1941,cs,,Panama Canal,22.3625,5.2997,1.2038,1637,10,naval base -> attack
+Hiroshima,C4,1945,cs,,Yokohama,1.8038,0.9766,0.0265,36,10,city -> first atomic bomb
+Nagasaki,C4,1945,cs,,Osaka,0.8623,0.8435,0.125,170,10,city -> second atomic bomb
+Dunkirk,C4,1940,cs,,Calais,1.8325,0.5214,0.439,597,10,port -> evacuation
+Normandy,C4,1944,cs,,Flanders,5.9132,2.1318,0.8839,1202,10,region -> landings
+Auschwitz,C4,1942,cs,,Lodz,0.0906,0.0691,0.0,0,10,town -> death camp
+Vichy,C4,1940,cs,\bVichy (government|regime|French|France|authorities|radio|cabinet|officials|troops)\b|\b(at|from) Vichy\b,Lyons,10.3657,13.2975,0.125,170,10,spa town -> regime
+Yalta,C4,1945,cs,,Odessa,3.7775,2.6826,0.0434,59,10,resort -> conference
+Potsdam,C4,1945,cs,,Locarno,2.8956,2.0627,0.3478,473,10,city -> conference
+Nuremberg,C4,1945,cs,\bNuremberg (trials?|tribunal|court|judgment|verdicts?)\b|\btried at Nuremberg\b,Leipzig,2.2409,1.8913,0.9898,1346,10,party rallies -> war crimes trials
+Bataan,C4,1942,cs,,Luzon,6.1061,0.6074,0.0015,2,10,peninsula -> death march / surrender
+Corregidor,C4,1942,cs,,Gibraltar,2.9856,3.1665,0.0493,67,10,fortress -> siege and surrender
+Guadalcanal,C4,1942,cs,,Fiji,5.9329,2.5921,0.0007,1,10,island -> campaign
+Iwo Jima,C4,1945,cs,,Wake Island,0.0157,0.2287,0.0,0,10,island -> battle
+Okinawa,C4,1945,cs,,Formosa,7.0466,0.6265,0.0022,3,10,island -> battle
+Midway,C4,1942,cs,\b([Bb]attle of|at|off|near) Midway\b|\bMidway (Island|island|Islands|atoll)\b,Guam,6.9678,2.7819,2.8164,3830,10,island -> battle
+Anzio,C4,1944,cs,,Naples,1.6908,3.8371,0.0074,10,10,town -> beachhead
+Bastogne,C4,1944,cs,,Liege,0.8009,0.2861,0.0022,3,10,town -> siege
+Stalingrad,C4,1942,cs,,Odessa,5.2202,2.6826,0.2103,286,10,city -> battle
+Tobruk,C4,1941,cs,,Tripoli,3.0829,0.5273,0.0118,16,10,port -> siege
+Arnhem,C4,1944,cs,,Utrecht,0.2767,0.2265,0.0022,3,10,town -> airborne battle
+Lidice,C4,1942,cs,,Pilsen,0.3701,0.2096,0.0,0,10,village -> massacre
+Coventry,C4,1940,cs,,Leeds,1.1131,2.7569,0.6449,877,10,city -> air raid
+Los Alamos,C4,1945,cs,,Taos,0.5192,0.3361,0.0074,10,10,ranch school -> bomb laboratory
+Bikini,C4,1946,cs,\bBikini\b,Samoa,1.5063,0.9236,0.0,0,10,atoll -> atomic tests

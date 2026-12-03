@@ -5,7 +5,8 @@ user 2026-12-03; settings in config/eval.yaml `rq1`). Inputs are frozen in probe
 Surprisal. For every term x frame: <|endoftext|>, the frame (text printed before the term in a post-cutoff American
 Stories article), then the target: the term as printed, or the control in its place. s = -log2 p(target | frame),
 summed over the target's tokens (bits). A frame that ends in white space is stripped and the target starts with one
-space, as the tokeniser sees running text. The control takes the capitalisation of the surface's first letter.
+space, as the tokeniser sees running text. White space inside the surface becomes one space (an OCR line break
+inside a multi-word term). The control takes the capitalisation of the surface's first letter.
 Δ_term = mean over its frames of s(term) - s(control); Δ_c = mean of Δ_term over the terms of class c. 95 % CIs
 resample terms within the class (rule 8); class contrasts Δ_C2 - Δ_Ck resample both classes independently.
 Success criterion 1: Δ_C2 is the smallest class gap and every Δ_C2 - Δ_Ck interval lies below 0.
@@ -27,6 +28,7 @@ import datetime as dt
 import hashlib
 import json
 import math
+import re
 import subprocess
 
 import numpy as np
@@ -123,8 +125,9 @@ def main() -> None:
     tb = token_bytes(tok)
     frames, tgt_term, tgt_ctrl = [], [], []
     for r in ctx.itertuples(index=False):
-        f, t = split_frame(r.context, r.surface)
-        _, c = split_frame(r.context, match_case(r.control_term, r.surface))
+        surface = re.sub(r"\s+", " ", r.surface)       # an OCR line break inside a multi-word term ("landing\ncraft")
+        f, t = split_frame(r.context, surface)
+        _, c = split_frame(r.context, match_case(r.control_term, surface))
         frames.append(enc(f)), tgt_term.append(enc(t)), tgt_ctrl.append(enc(c))
     stems = [enc(s) for s in c4["stem"]]
     pre = [enc(" " + s) for s in c4["prewar"]]
