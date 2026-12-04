@@ -26,3 +26,14 @@ progress_report/*.log
 progress_report/*.out
 progress_report/*.fls
 progress_report/*.fdb_latexmk
+# final report build: course style and private author details (as above), LaTeX by-products
+final_report/APS360.sty
+final_report/author_private.tex
+final_report/final_report_submission.pdf
+final_report/*.aux
+final_report/*.bbl
+final_report/*.blg
+final_report/*.log
+final_report/*.out
+final_report/*.fls
+final_report/*.fdb_latexmk

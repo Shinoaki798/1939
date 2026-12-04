@@ -22,7 +22,7 @@ OUT = Path(__file__).resolve().parent
 RUNS = [("main_s335m", "Transformer", "#e87ba4"), ("gru_50m", "GRU", "#2a78d6"), ("lstm_50m", "LSTM", "#eb6834"),
         ("rnn_50m", "RNN", "#1baf7a"), ("ngram_kn5", "KN 5-gram", "#eda100")]
 CLASSES = ("C1", "C2", "C3", "C4")
-CNAME = {"C1": "C1 new\nword", "C2": "C2 new\ncompound", "C3": "C3 new\nsense", "C4": "C4 new\nassociation"}
+CNAME = {"C1": "C1\ncoinage", "C2": "C2\ncompound", "C3": "C3\nnew sense", "C4": "C4\nold name"}
 INK, GRID = "#222222", "#e4e3df"
 
 plt.rcParams.update({"font.family": "serif", "font.serif": ["Times New Roman", "STIXGeneral", "DejaVu Serif"], "font.size": 8,
