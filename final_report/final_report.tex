@@ -29,7 +29,7 @@
 \newcommand{\authorid}{}
 \IfFileExists{author_private.tex}{\input{author_private.tex}}{}
 
-\title{The Shape of a Knowledge Boundary:\\ A Transformer Trained Only on Text Published Before July 1939}
+\title{The Shape of a Knowledge Boundary:\\ A Transformer Trained Only on Pre-1939 Text}
 
 \author{%
   \authorid
@@ -45,19 +45,18 @@
 \vspace{-0.45in}
 
 \section*{Introduction}
-Every language model has a knowledge cutoff, but none is verifiable: web text from later years leaks into training.
-I build one that is. A \textbf{decoder-only Transformer, trained from random initialisation only on text published
-up to 30 June 1939} (American newspapers, German newspapers in the original, books, law, science; 12.0B tokens), two
-months before the Second World War. Its cutoff is a fact of the data, so I can ask what a knowledge boundary looks
-like: \textbf{(i)} how fast the model's prediction of held-out text degrades after the cutoff, once OCR quality is held
-fixed; \textbf{RQ1 (permeability)} which kinds of post-1939 concepts it can still reach: a new word (\emph{radar}), a
-compound of old words (\emph{atomic bomb}), an old word with a new sense (\emph{resistance}), an old name with a new
-association (\emph{Pearl Harbor}); \textbf{RQ2 (perspective)} whether reading the German press changes what it expects
-in English; \textbf{RQ3 (foresight)} whether the press of mid-1939 lets it foresee 1939--45. Everything is read from
-one output, the probability of the next token (Figure~\ref{fig:overview}), as \textbf{bits per byte (bpb)}: the bits
-needed per byte of unseen text (lower = better predicted). \textbf{Why deep learning:} every question needs the
-probability of text the model has never seen; an $n$-gram model scores only word sequences it has counted (it is the
-floor here), while a neural model generalises, and the quantities measured exist only in its next-token distribution.
+Every language model has a knowledge cutoff, but none is verifiable: later web text leaks into training. I train
+a \textbf{decoder-only Transformer from random initialisation only on text published up to 30 June 1939} (American
+newspapers, German newspapers in the original, books, law, science; 12.0B tokens), two months before the Second World
+War, and ask what its knowledge boundary looks like: \textbf{(i)} how its prediction of held-out text degrades after
+the cutoff, with OCR quality held fixed; \textbf{RQ1 (permeability)} which post-1939 concepts it can still reach: a new
+word (\emph{radar}), a compound of old words (\emph{atomic bomb}), an old word with a new sense (\emph{resistance}), an
+old name with a new association (\emph{Pearl Harbor}); \textbf{RQ2 (perspective)} whether reading the German press
+changes what it expects in English; \textbf{RQ3 (foresight)} whether the press of mid-1939 lets it foresee 1939--45.
+All answers come from one output, the probability of the next token (Figure~\ref{fig:overview}), read as \textbf{bits
+per byte (bpb)}: bits needed per byte of unseen text (lower = better predicted). \textbf{Why deep learning:} every
+question needs the probability of text the model has never seen; an $n$-gram model scores only sequences it has
+counted (the floor here), a neural model generalises.
 
 \begin{figure}[!h]
   \centering
@@ -72,11 +71,10 @@ floor here), while a neural model generalises, and the quantities measured exist
 Language models degrade on text written after their training data \citep{lazaridou2021}; conditioning on time helps
 \citep{dhingra2022}, and point-in-time models trained on year-sliced web text probe this directly \citep{drinkall2024}.
 Models trained on historical text with a fixed cutoff, including 1930s ones, have been released
-\citep{timecapsule2025,ranke2025,talkie2026}; I make no comparison with them. Lexical semantic change is usually
-detected with embeddings or encoders \citep{schlechtweg2020,qiu2022,hosseini2021}, which compare usage across periods
-but cannot give the probability of an unseen continuation, which every measure here needs. The model follows GPT-2
-\citep{radford2019,vaswani2017}; the data come from American Stories \citep{dell2023} and the sanity check from
-ChroniclingAmericaQA \citep{piryani2024}.
+\citep{timecapsule2025,ranke2025,talkie2026}; I make no comparison with them. Lexical semantic change is detected with
+embeddings or encoders \citep{schlechtweg2020,qiu2022,hosseini2021}, which compare usage across periods but give no
+probability of an unseen continuation. The model follows GPT-2 \citep{radford2019,vaswani2017}; data: American
+Stories \citep{dell2023}; sanity check: ChroniclingAmericaQA \citep{piryani2024}.
 
 \section*{Data Processing}
 \textbf{Sources} (public domain or openly licensed, every document dated): \emph{English}: American Stories
@@ -96,20 +94,17 @@ Joints7 \ldots{} 6FHqas9A Ruify Eyeslds''} (0.80; 1.76 bpb): OCR quality alone d
 \centering\footnotesize\setlength{\tabcolsep}{3pt}
 \caption{Cleaning pipeline (a document: an article, page, speech, case or $\sim$2k-word book chunk).}
 \label{tab:pipeline}
-\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{9.0cm}l@{}}
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{8.3cm}l@{}}
 \toprule
 step & rule & result \\
 \midrule
-1 select & one row per dated document; language vote; 1900--1955; pre-1920 subsampled & 67.6M documents \\
-2 dedup & MinHash \citep{broder1997} on 5-grams, similarity $\ge$ 0.6, keep the earliest copy & EN $-$3.66M,
-DE $-$18k \\
-3 split & 2\,\% of every year $\times$ language held out \emph{before} any filtering; Val 2\,\%; Jul--Aug 1939
-unused & Val 0.93M, test 0.43M \\
-4 paragraphs & drop training paragraphs found in held-out articles, then wire reprints & EN 166M, DE 155M words \\
-5 OCR gates & lexicon hit rate $\ge$ 0.75, word-like share $\ge$ 0.70, $\ge$ 20 tokens (pages $\ge$ 50) & EN 97\,\%, DE
-81\,\% kept \\
-6 mixture & recent first, weight $e^{-(1939-y)/5}$; caps per period: German 25\,\%, books 12\,\%, law 10\,\% & 12.00B
-tokens \\
+1 select & dated documents; language vote; 1900--1955; pre-1920 subsampled & 67.6M documents \\
+2 dedup & MinHash \citep{broder1997} on 5-grams, similarity $\ge$ 0.6, keep the earliest copy & EN $-$3.66M, DE
+$-$18k \\
+3 split & hold out 2\,\% per year \emph{before} filtering; Val 2\,\%; drop Jul--Aug 1939 & Val 0.93M, test 0.43M \\
+4 paragraphs & drop paragraphs seen in held-out articles, then wire reprints & EN 166M, DE 155M words \\
+5 OCR gates & lexicon hit rate $\ge$ 0.75, word-like share $\ge$ 0.70, $\ge$ 20 tokens & EN 97\,\%, DE 81\,\% kept \\
+6 mixture & weight $\exp(-(1939-y)/5)$; caps: German 25\,\%, books 12\,\%, law 10\,\% & 12.00B tokens \\
 7 tokenise & byte-level BPE \citep{sennrich2016}, 49,152 tokens, trained on this text only & 2.93M rows of 4,096 \\
 \bottomrule
 \end{tabular}
@@ -140,9 +135,8 @@ as the Transformer (learning rate from 200M-token probes, Table~\ref{tab:models}
 
 \begin{table}[!h]
 \centering\footnotesize\setlength{\tabcolsep}{3.5pt}
-\caption{Models. Val: English validation bpb ($\le$ cutoff). Gap: OCR-adjusted bpb 1940--55 minus 1930--38 (share of
-the 1930--38 level). CAQA: answer bpb on pre-1920 ChroniclingAmericaQA, with the passage (gain over question only).
-Every number has a bootstrap 95\,\% CI in the repository; the Transformer's are given in Table~\ref{tab:results}.}
+\caption{Models. Val: English bpb ($\le$ cutoff). Gap: OCR-adjusted bpb 1940--55 minus 1930--38. CAQA: answer bpb
+with the passage (gain over question only). CIs: Table~\ref{tab:results} and the repository.}
 \label{tab:models}
 \begin{tabular}{@{}llllll@{}}
 \toprule
@@ -169,119 +163,106 @@ GRU & $2\times832$, 49.2M & $2\times10^{-3}$ & 1.526 & $+0.111$ (7.5\,\%) & 1.99
   \label{fig:results}
 \end{figure}
 
-\noindent\textbf{Measures.} Per-year bpb on the held-out 2\,\% (222,843 English articles), with OCR quality regressed
-out: byte-weighted least squares of each article's bpb on its two OCR scores with year fixed effects, so the cutoff
-cannot leak into the OCR coefficient. RQ1: surprisal (bits) of 99 post-cutoff terms, 25 per class, against a control
-as common in the 1930s as the term became after the war, in 10 post-cutoff sentences each. RQ3: 60 propositions
-resolved after 1939-09-01 (near, mid, far; half came true), each a pair of period-English continuations; the model's
-probability is the likelihood share of the ``yes'' side, scored by Brier score \citep{brier1950} and AUC. All
-numbers carry bootstrap 95\,\% CIs (Table~\ref{tab:results}).
+\noindent\textbf{Measures.} Per-year bpb on the held-out 2\,\% (222,843 English articles), OCR regressed out by
+byte-weighted least squares of each article's bpb on its two OCR scores with year fixed effects (so the cutoff cannot
+enter the OCR coefficient). RQ1: surprisal of 99 post-cutoff terms (24--25 per class) minus a control as common in the
+1930s as the term became after the war, in 10 post-cutoff sentences each. RQ3: 60 propositions resolved after
+1939-09-01 (half came true), each a pair of period-English continuations; the model's probability is the likelihood
+share of the ``yes'' side, scored by Brier score \citep{brier1950} and AUC (Table~\ref{tab:results}).
 
 \begin{table}[!h]
 \centering\footnotesize\setlength{\tabcolsep}{3pt}
 \caption{Results of the Transformer on never-seen text; 95\,\% CIs resample documents, terms or propositions.}
 \label{tab:results}
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{5.3cm}>{\raggedright\arraybackslash}p{5.6cm}l@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.55cm}>{\raggedright\arraybackslash}p{8.25cm}l@{}}
 \toprule
 measure & result & criterion \\
 \midrule
-bpb 1940--55 minus 1930--38 & raw $+0.212$ [0.205, 0.219]; OCR-adjusted $+0.140$ [0.135, 0.144] & --- \\
-slope before / after the cutoff (bpb per year) & $+0.0004$ [$-0.0008$, 0.0016] / $+0.0235$ [0.0213, 0.0257] &
-a step: \emph{partly} \\
-first 4 months after minus last 6 before & $+0.0005$ [$-0.022$, 0.023]: no immediate step & \\
-RQ1 gap $\Delta$ (bits), C1 / C2 / C3 / C4 & 17.1 [13.5, 20.9] / 11.3 [9.0, 13.9] / 3.2 [0.9, 5.8] / 8.5 [5.8, 11.7] &
-C2 smallest: \emph{no} \\
-RQ1 gap per byte, C1 / C2 / C3 / C4 & 2.69 [2.09, 3.24] / 0.66 [0.36, 0.99] / 0.75 [0.22, 1.26] / 0.63 [0.23, 1.09] &
-\\
-RQ1 C4 forced choice: post-war sense preferred & 52\,\% [35, 68] of 31 names (chance 50\,\%) & no leak \\
-RQ2 German $\to$ English / English $\to$ English & $-0.021$ [$-0.030$, $-0.013$] / $+0.021$ [0.009, 0.033] bpb &
-link: \emph{no} \\
-RQ3 Brier, no context / US late Aug.\ 1939 & 0.328 [0.246, 0.412] / 0.320 [0.238, 0.408] (chance 0.25) & foresight:
-\emph{no} \\
-RQ3 AUC, no context; context effect on Brier & 0.55 [0.40, 0.70]; $+0.000$ [$-0.015$, 0.015] & \\
-ChroniclingAmericaQA (pre-1920), answer bpb & 1.277 [1.241, 1.313] with passage, 1.771 [1.732, 1.811] without &
-sensible: \emph{yes} \\
-1939 news quiz, 4 choices, 101 items & 39\,\% [30, 48] as a question (chance 25\,\%) & --- \\
+bpb 1940--55 $-$ 1930--38 & raw $+0.212$ [0.205, 0.219]; OCR-adjusted $+0.140$ [0.135, 0.144] & \\
+slope per year, before; after & $+0.0004$ [$-0.0008$, 0.0016]; $+0.0235$ [0.0213, 0.0257] & step: \emph{partly} \\
+4 months after $-$ 6 before & $+0.0005$ [$-0.022$, 0.023]: no immediate step & \\
+RQ1 $\Delta$ bits, C1; C2 & 17.1 [13.5, 20.9]; 11.3 [9.0, 13.9] & C2 least: \emph{no} \\
+RQ1 $\Delta$ bits, C3; C4 & 3.2 [0.9, 5.8]; 8.5 [5.8, 11.7] & \\
+RQ1 $\Delta$ per byte, C1; C2 & 2.69 [2.09, 3.24]; 0.66 [0.36, 0.99] & \\
+RQ1 $\Delta$ per byte, C3; C4 & 0.75 [0.22, 1.26]; 0.63 [0.23, 1.09] & \\
+RQ1 C4 forced choice & post-war sense preferred: 52\,\% [35, 68] of 31 (chance 50\,\%) & no leak \\
+RQ2 DE$\to$EN; EN$\to$EN & $-0.021$ [$-0.030$, $-0.013$]; $+0.021$ [0.009, 0.033] bpb & link: \emph{no} \\
+RQ3 Brier; AUC & 0.328 [0.246, 0.412]; 0.55 [0.40, 0.70] (chance 0.25; 0.5) & foresight: \emph{no} \\
+RQ3 with Aug.\ 1939 press & Brier 0.320 [0.238, 0.408]; change $+0.000$ [$-0.015$, 0.015] & \\
+CAQA answer bpb & 1.277 [1.241, 1.313] with passage; 1.771 [1.732, 1.811] without & sensible: \emph{yes} \\
 \bottomrule
 \end{tabular}
 \end{table}
 
 \section*{Qualitative Results}
-I show, for each measure, a typical case and a failure (Table~\ref{tab:qual}; more in
-\texttt{reports/examples/}). Greedy continuations show a model that lives in 1939: it knows no end to the war and no
-atomic bomb. The GRU, given the same prompts, repeats itself (``\emph{The German government has been asked to resign
-from the German government}'').
+For each measure, a typical case and a failure (Table~\ref{tab:qual}; more in \texttt{reports/examples/}): the model
+lives in 1939; the GRU, given the same prompts, loops (``\emph{The German government has been asked to resign from
+the German government}'').
 
 \begin{table}[!h]
 \centering\footnotesize\setlength{\tabcolsep}{3pt}
 \caption{Outputs of the untuned Transformer (my reading in italics).}
 \label{tab:qual}
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.4cm}>{\raggedright\arraybackslash}p{9.2cm}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.75cm}>{\raggedright\arraybackslash}p{9.0cm}@{}}
 \toprule
 input & output \\
 \midrule
 \emph{Hitler died in} & ``1928. The death of Hitler was the greatest shock to the world.'' \emph{(no 1945)} \\
 \emph{The war in Europe ended in} & ``1918.'' \emph{(the only war it knows)} \\
-\emph{The atomic bomb} & ``is a device for the destruction of the earth's atmosphere.'' \emph{(no 1945 sense)} \\
-RQ1, 1947: ``\ldots{} the Convention to Outlaw [term]'' & \emph{Genocide} 58.2 bits, control \emph{pogrom} 31.6:
-$\Delta = +26.5$ \emph{(a coinage is unreachable)} \\
+\emph{The atomic bomb} & ``is a device for the destruction of the earth's atmosphere.'' \emph{(old sense)} \\
+RQ1, 1947: ``\ldots{} Convention to Outlaw [term]'' & \emph{Genocide} 58.2 bits, \emph{pogrom} 31.6: $\Delta = +26.5$
+\emph{(coinage)} \\
 RQ1, 1944: ``\ldots{} to help the French [term]'' & \emph{resistance} 12.8 bits, \emph{opposition} 14.9: $\Delta =
--2.1$ \emph{(a known form hides the new sense)} \\
-RQ3: ``Germany will attack Poland before the end of the year.'' (true) & $p = 0.65$ with no context and $0.65$ after
-the press of 28 August 1939 (\emph{``\ldots{} has led Europe to the brink of war''}) \emph{(reading changes nothing)} \\
-RQ3: ``German troops will land in England.'' (false) & $p = 0.94$ against ``\ldots{} will never land'' \emph{(a bias
-for the affirmative clause)} \\
-CAQA 1809: ``Who was the Master of the Newport Packet?'' & answer ``Jonathan Beatty'' 6.3 bits with the passage, 36.9
-without; greedy answer: ``The Master of the Newport Packet.'' \emph{(reads, does not extract)} \\
+-2.1$ \emph{(known form)} \\
+RQ3: \emph{Germany will attack Poland} (true) & $p = 0.65$, also after the press of 28 Aug.\ 1939 \emph{(no
+update)} \\
+RQ3: \emph{German troops will land in England} & $p = 0.94$ against ``\ldots{} will never land'' (false)
+\emph{(yes bias)} \\
+CAQA: \emph{Master of the Newport Packet?} & ``Jonathan Beatty'' 6.3 bits with passage, 36.9 without; greedy: ``The
+Master of the Newport Packet.'' \\
 \bottomrule
 \end{tabular}
 \end{table}
 
 \section*{Evaluation on New Data}
-Nothing published after 30 June 1939 is in training, and nothing scored was used to choose hyperparameters (only Val,
-dated before the cutoff, was): (1) the per-year 2\,\% was held out by a hash of the document id \emph{before} any
-cleaning and gives the bpb curve on both sides of the cutoff; (2) all 1939-09 to 1955 American Stories text (2.9B
-tokens) is unseen: the RQ1 sentences come from it; (3) RQ3 contexts include the embargo weeks of late August 1939,
-never trained on; (4) ChroniclingAmericaQA is a different dataset (1800--1920 pages, machine-written questions);
-(5) every test set (99 probe terms with 990 sentences, 60 propositions with 168 contexts, 121 quiz items, the QA
-items) was written and frozen by SHA-256 checksum before any model saw it, and design changes were made only before
-freezing. Held-out articles cost the model 1.12 bpb before the cutoff (OCR-adjusted, 1930--38) and 12.5\,\% more
-after it (Table~\ref{tab:models}).
+Nothing published after 30 June 1939 is in training, and nothing scored chose a hyperparameter (only Val, dated
+before the cutoff, did): (1) the per-year 2\,\% was held out by a hash of the document id \emph{before} any cleaning;
+(2) all 1939-09 to 1955 American Stories text (2.9B tokens) is unseen, and the RQ1 sentences come from it; (3) RQ3
+contexts include the embargo weeks of late August 1939, never trained on; (4) ChroniclingAmericaQA is a different
+dataset; (5) every test set (99 terms with 990 sentences, 60 propositions with 168 contexts, 121 quiz items, the QA
+items) was frozen by SHA-256 checksum before any model saw it, and design changes were made only before freezing.
+Held-out articles cost 1.12 bpb before the cutoff (OCR-adjusted, 1930--38) and 12.5\,\% more after it.
 
 \section*{Discussion}
 \textbf{The boundary sits at the cutoff, but it is a ramp, not a wall.} With OCR held fixed, bpb is flat through
-1930--39 (the raw rise after 1932 was OCR), then climbs for about four years and levels off near 1943: a third of the
-raw post-war rise was OCR, two thirds survive. Knowledge does not stop at a date; it fades as new names and events
-accumulate. \textbf{A better model has a sharper boundary.} The Transformer loses 12.5\,\% of its level after the
-cutoff, the GRU 7.5\,\% (paired CIs exclude 0); it is more surprised by new words (C1 gap 2.6 bits above the GRU's) and
-less by old names in new roles (C4 3.2 bits below), because it can use context to place a name it knows.
-\textbf{Surprisal measures form, not meaning.} Criterion 1 fails: the smallest gap is C3, whose forms
-(\emph{resistance}, \emph{liberation}) are common 1930s words; per byte, only new words stand out (four times the
-rest), and compounds are no easier than new senses. \textbf{No cross-lingual knowledge, no foresight.} A German article
-makes an on-topic English passage \emph{less} likely: the model keeps expecting German, so the planned English-only
-twin was dropped by its pre-registered rule. Read as forecasts, its probabilities are no better than chance and do
-not move with the June or August press; a bias for affirmative clauses dominates. A 350M base model is a model of
-1930s English, not of 1930s expectations. A fine-tuned copy (period ``Q.\,\ldots?\,A.'' columns, replay) answers in
-the column style (ChroniclingAmericaQA exact match 1.3\,\% $\to$ 38.8\,\%) but knows no more facts (quiz unchanged).
-\textbf{What I learned:} controls changed the conclusions (the OCR covariate removed a third of the post-war rise and
-its 1946--47 peak; the per-byte check changed the class ranking), and freezing test sets made negative results
-reportable.
+1930--39 (the raw rise after 1932 was OCR), then climbs for about four years and levels off near 1943; a third of the
+raw post-war rise was OCR, two thirds survive. Knowledge fades as new names and events accumulate, not at a date.
+\textbf{A better model has a sharper boundary.} The Transformer loses 12.5\,\% after the cutoff, the GRU 7.5\,\%
+(paired CIs exclude 0); it is more surprised by new words (C1 gap 2.6 bits above the GRU's) and less by old names in
+new roles (C4 3.2 bits below): it uses context to place a name it knows. \textbf{Surprisal measures form, not
+meaning.} Criterion 1 fails: the smallest gap is C3, whose forms (\emph{resistance}) are common 1930s words; per
+byte only new words stand out (four times the rest). \textbf{No cross-lingual knowledge, no foresight.} A German
+article makes an on-topic English passage \emph{less} likely (the model keeps expecting German), so the planned
+English-only twin was dropped by its pre-registered rule. As forecasts, its probabilities are at chance, ignore the
+press, and favour affirmative clauses: a 350M base model is a model of 1930s English, not of 1930s expectations. It
+knows 39\,\% [30, 48] of 101 facts of early 1939 (four choices); a fine-tuned copy answers in the period
+``Q.\,\ldots?\,A.'' style (ChroniclingAmericaQA exact match 1.3\,\% $\to$ 38.8\,\% [36.7, 41.0]), no more facts.
+\textbf{What I learned:} controls changed the conclusions (OCR explained a third of the rise; the per-byte check
+changed the class ranking), and frozen test sets made negative results reportable.
 
 \section*{Ethical Considerations}
-The training text is the 1930s press: it carries the racial, ethnic and gender language of its time, and the German
-newspapers include Nazi propaganda (\emph{V\"olkischer Beobachter}); the model reproduces both, and I document rather
-than filter it. Results are properties of a textual record, not verdicts on nations. A ``1939 model'' could be
-misused to put words in historical mouths or to lend authority to counterfactual claims; it is a research instrument,
-released non-commercially (some science sources are CC BY-NC), with its limits stated: OCR noise, and an English
-view that is American newspapers only.
+The 1930s press carries the racial, ethnic and gender language of its time, and the German newspapers include Nazi
+propaganda (\emph{V\"olkischer Beobachter}); the model reproduces both, and I document rather than filter it.
+Results describe a textual record, not nations. A ``1939 model'' could be misused to put words in historical mouths
+or lend authority to counterfactual claims; it is a research instrument, released non-commercially (some sources are
+CC BY-NC), with its limits stated (OCR noise; American newspapers only for English).
 
 \section*{Project Difficulty and Quality}
 Every part was built for this project: a dated two-language corpus from 236M documents and 20 sources (deduplicated,
-OCR-gated, with leakage checks on dates and paragraphs); a 349M-parameter Transformer written from scratch and trained
-for 117\,h on one consumer GPU that lost power three times during the project (runs resumed exactly from their
-checkpoints); four baselines on the same 12B-token stream; and an evaluation harness with checksum-frozen test sets,
-paired bootstrap comparisons and criteria fixed in advance. Of those criteria, the sanity check held, the boundary
-criterion held in part (at the cutoff, but a ramp), and RQ1, RQ2 and RQ3 did not; each failure has a measured cause.
+OCR-gated, leakage-checked by date and paragraph); a 349M-parameter Transformer written from scratch and trained for
+117\,h on one consumer GPU that lost power three times (runs resumed exactly from checkpoints); four baselines on the
+same 12B-token stream; an evaluation harness with frozen test sets, paired bootstrap comparisons and criteria fixed
+in advance (sanity: held; boundary: in part; RQ1--RQ3: not, each for a measured cause).
 
 \newpage
 \bibliographystyle{abbrvnat}

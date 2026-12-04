@@ -528,3 +528,13 @@ Machines: **5080** = remote RTX 5080 box (Windows 11 + WSL2, SSH alias `gpu`, re
   steps, statistics and examples), Architecture 4 (reproducible), Baseline Model 4, Quantitative Results 4, Qualitative
   Results 4 (sample outputs, why chosen, where the model fails), Evaluate Model on New Data 10 (samples never used for
   tuning), Discussion 8, Ethical Considerations 2, Project Difficulty / Quality 6, Structure, Grammar & Mechanics 8.
+- 2026-12-03: final report first draft (branch `report/final`): `final_report/final_report.tex` in the course template
+  (APS360.sty as for the proposal and progress report), sections named after the 13 rubric items; Figure 1 redrawn with
+  a real held-out sentence (1944-01-26, "... a Pearl Harbor in reverse") and the model's top-3 next-token guesses (the
+  TA's progress-report remark); Figure 3 = OCR-adjusted per-year curve + RQ1 class gaps; Table 3 = every result of the
+  Transformer with its CI; Table 4 = qualitative examples chosen with the user (12-03). Figures rendered on the 5080
+  (no matplotlib locally; STIXGeneral as the Times-metric fallback, box widths re-fitted), every figure label >= 7.5 pt
+  (only table math superscripts are smaller). Trimmed from 4.5 to 4 pages of main text (references from page 5).
+  Public build `final_report.pdf` without name, student number or e-mail (checked by text extraction);
+  `final_report_submission.pdf` (gitignored) with them. 11 references added to `docs/references.bib` (Transformer,
+  GPT-2, RoPE, SwiGLU, LSTM, GRU, KenLM, MinHash, AdamW, BPE, Brier).
