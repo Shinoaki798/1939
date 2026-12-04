@@ -25,7 +25,7 @@ CLASSES = ("C1", "C2", "C3", "C4")
 CNAME = {"C1": "C1 new\nword", "C2": "C2 new\ncompound", "C3": "C3 new\nsense", "C4": "C4 new\nassociation"}
 INK, GRID = "#222222", "#e4e3df"
 
-plt.rcParams.update({"font.family": "serif", "font.serif": ["Times New Roman", "DejaVu Serif"], "font.size": 8,
+plt.rcParams.update({"font.family": "serif", "font.serif": ["Times New Roman", "STIXGeneral", "DejaVu Serif"], "font.size": 8,
                      "xtick.labelsize": 7.5, "ytick.labelsize": 7.5, "axes.labelsize": 8,
                      "axes.spines.top": False, "axes.spines.right": False, "pdf.fonttype": 42,
                      "axes.titlesize": 8.5, "axes.titleweight": "bold", "xtick.major.size": 2.5,

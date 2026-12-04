@@ -25,7 +25,7 @@ EXAMPLE = [(" Pearl", 17.3, ["successful .06", "new .04", "great .03"]),
            (" Harbor", 0.1, ["Harbor .95", "Har .02", "harbor .01"]),
            (" reverse", 20.9, ["the .41", "Hawaii .11", "Alaska .09"])]
 
-plt.rcParams.update({"font.family": "serif", "font.serif": ["Times New Roman", "DejaVu Serif"], "pdf.fonttype": 42})
+plt.rcParams.update({"font.family": "serif", "font.serif": ["Times New Roman", "STIXGeneral", "DejaVu Serif"], "pdf.fonttype": 42})
 fig = plt.figure(figsize=(W, H))
 ax = fig.add_axes([0, 0, 1, 1])
 ax.set_xlim(0, W)
