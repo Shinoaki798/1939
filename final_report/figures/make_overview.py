@@ -51,14 +51,14 @@ def arrow(x0, x1, y=TOP + TH / 2):
 
 box(0.02, 1.46, "Input", ["text up to 30 June 1939:", "US newspapers, German", "newspapers in the original,",
                           "books, law, science"], FILL["in"])
-box(1.61, 0.80, "Tokenizer", ["byte-level BPE,", "49,152 tokens,", "trained on the", "same text"], FILL["tok"])
-box(2.54, 0.94, "Transformer", ["decoder-only,", "349M parameters,", "random init.,", "12.0B tokens seen"],
+box(1.60, 0.84, "Tokenizer", ["byte-level BPE,", "49,152 tokens,", "trained on the", "same text"], FILL["tok"])
+box(2.56, 0.98, "Transformer", ["decoder-only,", "349M parameters,", "random init.,", "12.0B tokens seen"],
     FILL["model"])
-box(3.61, 1.87, "Output: p(next token | text)", ["bits per byte by year:", "where knowledge ends;",
-                                                  "surprisal and forced", "choice: RQ1, RQ3"], FILL["out"])
-arrow(1.48, 1.61)
-arrow(2.41, 2.54)
-arrow(3.48, 3.61)
+box(3.66, 1.82, "Output: p(next token)", ["bits per byte by year:", "where knowledge ends;",
+                                           "surprisal and forced", "choice: RQ1, RQ3"], FILL["out"])
+arrow(1.48, 1.60)
+arrow(2.44, 2.56)
+arrow(3.54, 3.66)
 
 # example row
 EY, EH = 0.50, 0.90
@@ -100,9 +100,13 @@ ax.text(X(1939.58), 0.02, "Jul–Aug 1939: never trained on or scored", ha="cent
 fig.canvas.draw()
 r = fig.canvas.get_renderer()
 inch = fig.dpi
+bad = []
 for t, (x, w) in texts:                            # every label must sit inside its box with a margin
     bb = t.get_window_extent(r)
-    assert bb.x0 / inch >= x + 0.03 and bb.x1 / inch <= x + w - 0.03, (t.get_text(), bb.x0 / inch, bb.x1 / inch)
+    if not (bb.x0 / inch >= x + 0.03 and bb.x1 / inch <= x + w - 0.03):
+        bad.append(f"{t.get_text()[:30]!r}: text {bb.x0 / inch:.3f}..{bb.x1 / inch:.3f} "
+                   f"(width {bb.width / inch:.3f}), box {x:.3f}..{x + w:.3f}")
+assert not bad, "\n".join(bad)
 for ext in ("pdf", "png"):
     fig.savefig(OUT / f"overview.{ext}", dpi=220)
 print("wrote", OUT / "overview.pdf")
