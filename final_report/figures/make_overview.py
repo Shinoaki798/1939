@@ -49,16 +49,16 @@ def arrow(x0, x1, y=TOP + TH / 2):
                                  shrinkA=0, shrinkB=0))
 
 
-box(0.02, 1.36, "Input", ["text up to 30 June 1939:", "US newspapers, German", "newspapers in the original,",
+box(0.02, 1.46, "Input", ["text up to 30 June 1939:", "US newspapers, German", "newspapers in the original,",
                           "books, law, science"], FILL["in"])
-box(1.53, 0.80, "Tokenizer", ["byte-level BPE,", "49,152 tokens,", "trained on the", "same text"], FILL["tok"])
-box(2.48, 0.94, "Transformer", ["decoder-only,", "349M parameters,", "random init.,", "12.0B tokens seen"],
+box(1.61, 0.80, "Tokenizer", ["byte-level BPE,", "49,152 tokens,", "trained on the", "same text"], FILL["tok"])
+box(2.54, 0.94, "Transformer", ["decoder-only,", "349M parameters,", "random init.,", "12.0B tokens seen"],
     FILL["model"])
-box(3.57, 1.91, "Output: p(next token | text)", ["bits per byte by year:", "where knowledge ends;",
+box(3.61, 1.87, "Output: p(next token | text)", ["bits per byte by year:", "where knowledge ends;",
                                                   "surprisal and forced", "choice: RQ1, RQ3"], FILL["out"])
-arrow(1.38, 1.53)
-arrow(2.33, 2.48)
-arrow(3.42, 3.57)
+arrow(1.48, 1.61)
+arrow(2.41, 2.54)
+arrow(3.48, 3.61)
 
 # example row
 EY, EH = 0.50, 0.90
