@@ -516,3 +516,15 @@ Machines: **5080** = remote RTX 5080 box (Windows 11 + WSL2, SSH alias `gpu`, re
   question only (bpb): Transformer 1.277 / 1.771 (gain +0.494 [+0.467, +0.522]), GRU 1.990 / 2.098, LSTM 1.954 /
   2.037, RNN 2.136 / 2.150, KN 5-gram 2.264 / 2.264 (gain 0: the 5-gram never sees the passage). The Transformer's
   1.2766 matches the fine-tuning evaluation's "before" 1.2765. Reading in `reports/caqa_sanity/README.md`.
+- 2026-12-03: Quercus read in the user's Chrome (user OK). Progress report graded 19.5/20 (4.88/5; TA Ali Tohidifar,
+  11-30): Project Description 4.5/5 (Figure 1 describes input and output in words but shows no real snippet of period
+  text or actual prediction; add an example sentence and the model's top next-token guesses or its bpb), Data
+  Processing 5/5, Baseline 5/5, Primary Model 5/5; "for the final report: Figure 3b shows a ramp rather than a clean step
+  at the cutoff, so regress out the OCR covariate before scoring RQ1 and RQ3, and report how much of the rise survives"
+  (done 12-03: 0.212 -> 0.140, about two thirds survive). Final report (due Tue 2026-12-08 23:59, 10 % of the course;
+  "final report rubric.pdf", 60 points): LaTeX course template (aps360.sty, template.tex in the project module), main
+  text <= 4 pages (5 pages -20 %, longer 0), references unlimited, concise preferred. Rubric: Introduction 2,
+  Illustration / Figure 2, Background & Related Work 2 (>= 5 related works), Data Processing 4 (sources, reproducible
+  steps, statistics and examples), Architecture 4 (reproducible), Baseline Model 4, Quantitative Results 4, Qualitative
+  Results 4 (sample outputs, why chosen, where the model fails), Evaluate Model on New Data 10 (samples never used for
+  tuning), Discussion 8, Ethical Considerations 2, Project Difficulty / Quality 6, Structure, Grammar & Mechanics 8.
