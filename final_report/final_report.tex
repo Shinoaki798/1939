@@ -135,19 +135,19 @@ as the Transformer (learning rate from 200M-token probes, Table~\ref{tab:models}
 
 \begin{table}[!h]
 \centering\footnotesize\setlength{\tabcolsep}{3.5pt}
-\caption{Models. Val: English bpb ($\le$ cutoff). Gap: OCR-adjusted bpb 1940--55 minus 1930--38. CAQA: answer bpb
-with the passage (gain over question only). CIs: Table~\ref{tab:results} and the repository.}
+\caption{Models, best first. Val: English bpb ($\le$ cutoff). Gap: OCR-adjusted bpb 1940--55 $-$ 1930--38. CAQA:
+answer bpb with passage (gain over question only). CIs: Table~\ref{tab:results}.}
 \label{tab:models}
 \begin{tabular}{@{}llllll@{}}
 \toprule
 model & layers $\times$ width, params & learning rate & Val bpb & gap after cutoff & CAQA bpb (gain) \\
 \midrule
-KN 5-gram & order 5, 1.7B $n$-grams & --- & --- & $+0.159$ (8.8\,\%) & 2.264 ($+0.000$) \\
-RNN (tanh) & $2\times960$, 50.9M & $2.5\times10^{-4}$ & 1.711 & $+0.094$ (5.6\,\%) & 2.136 ($+0.014$) \\
-LSTM & $2\times800$, 49.6M & $2\times10^{-3}$ & 1.545 & $+0.107$ (7.2\,\%) & 1.954 ($+0.083$) \\
-GRU & $2\times832$, 49.2M & $2\times10^{-3}$ & 1.526 & $+0.111$ (7.5\,\%) & 1.990 ($+0.109$) \\
 \textbf{Transformer} & $24\times1{,}024$, 349.2M & $3\times10^{-4}$ & \textbf{1.181} & $\mathbf{+0.140}$
 (12.5\,\%) & \textbf{1.277} ($\mathbf{+0.494}$) \\
+GRU & $2\times832$, 49.2M & $2\times10^{-3}$ & 1.526 & $+0.111$ (7.5\,\%) & 1.990 ($+0.109$) \\
+LSTM & $2\times800$, 49.6M & $2\times10^{-3}$ & 1.545 & $+0.107$ (7.2\,\%) & 1.954 ($+0.083$) \\
+RNN (tanh) & $2\times960$, 50.9M & $2.5\times10^{-4}$ & 1.711 & $+0.094$ (5.6\,\%) & 2.136 ($+0.014$) \\
+KN 5-gram & order 5, 1.7B $n$-grams & --- & --- & $+0.159$ (8.8\,\%) & 2.264 ($+0.000$) \\
 \bottomrule
 \end{tabular}
 \end{table}
