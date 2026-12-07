@@ -23,7 +23,7 @@
 \setlength{\abovecaptionskip}{2pt}
 \setlength{\belowcaptionskip}{0pt}
 \let\oldsection\section
-\renewcommand{\section}{\vspace{-0.55em}\oldsection}
+\renewcommand{\section}{\vspace{-0.7em}\oldsection}
 % Name, student number and e-mail are kept out of the public repository: final_report/author_private.tex
 % (gitignored) holds \renewcommand{\authorid}{<name> \\ <student number>, <email> \\} for the submitted build.
 \newcommand{\authorid}{}
@@ -42,21 +42,22 @@
 
 \maketitle
 
-\vspace{-0.45in}
+\vspace{-0.5in}
 
 \section*{Introduction}
 Every language model has a knowledge cutoff, but none is verifiable: later web text leaks into training. I train
 a \textbf{decoder-only Transformer from random initialisation only on text published up to 30 June 1939} (US and
 German newspapers, books, law, science; 12.0B tokens), two months before the Second World War, and ask what its
 knowledge boundary looks like: \textbf{(i)} how its prediction of held-out text degrades after the cutoff, OCR quality
-held fixed; \textbf{RQ1 (permeability)} which post-1939 concepts it can still reach: a new
-word (\emph{radar}), a compound of old words (\emph{atomic bomb}), an old word with a new sense (\emph{resistance}), an
-old name with a new association (\emph{Pearl Harbor}); \textbf{RQ2 (perspective)} whether reading the German press
+held fixed; \textbf{RQ1 (permeability)} which post-1939 concepts it can still reach: new words
+(\emph{radar}), compounds of old words (\emph{atomic bomb}), new senses (\emph{resistance}), old names with new
+associations (\emph{Pearl Harbor}); \textbf{RQ2 (perspective)} whether reading the German press
 changes what it expects in English; \textbf{RQ3 (foresight)} whether the press of mid-1939 lets it foresee 1939--45.
 All answers come from the probability of the next token (Figure~\ref{fig:overview}), read as \textbf{bits per byte
 (bpb)} of unseen text (lower = better predicted). \textbf{Why deep learning:} every question needs the probability of
 text the model has never seen; an $n$-gram model scores only sequences it has counted, a neural model generalises.
 
+\section*{Illustration}
 \begin{figure}[!h]
   \centering
   \includegraphics[width=\textwidth]{overview.pdf}
@@ -65,28 +66,25 @@ text the model has never seen; an $n$-gram model scores only sequences it has co
   \label{fig:overview}
 \end{figure}
 
-\section*{Background and Related Work}
+\section*{Background \& Related Work}
 \citet{lazaridou2021} showed that language models predict text worse the later it was written after their training
 data; I measure this decay year by year after a clean cutoff, with OCR held fixed. \citet{dhingra2022} prefix each
 training text with its year so that facts of different years stay apart; my model gets no date token, so its boundary
 lies in the data alone. Time Machine GPT \citep{drinkall2024} trains one model per year to keep look-ahead bias out of
 forecasts; RQ3 tests whether such a model can forecast at all. TimeCapsuleLLM (1800--75) \citep{timecapsule2025},
 Ranke-4B \citep{ranke2025} and Talkie (1930) \citep{talkie2026} are trained only on text before their cutoffs, as
-models of their period; I measure where such a model's knowledge stops, against baselines on the same data.
+models of their period; I measure where such a model's knowledge stops.
 SemEval-2020 Task~1 \citep{schlechtweg2020} benchmarks the detection of words whose meaning changed; HistBERT
-\citep{qiu2022} and the 19th-century models of \citet{hosseini2021} are encoders and embeddings for such work. They
-compare uses of existing words; RQ1 scores words and senses that did not exist yet, which needs a causal model with a
-hard cutoff.
+\citep{qiu2022} and the 19th-century models of \citet{hosseini2021} are encoders and embeddings for such work,
+comparing uses of existing words, while RQ1 scores words and senses that did not yet exist.
 
 \section*{Data Processing}
 \textbf{Sources} (public domain or openly licensed, every document dated): Table~\ref{tab:sources}; only American
 Stories articles are scored. \textbf{Steps}: Table~\ref{tab:pipeline} (code in \texttt{src/data/}, each stage writes
-a manifest). \textbf{Statistics:} 236.3M
-documents ingested, 14.4B words after deduplication, 93\,\% of them pass the OCR gates, 22.4B tokens left after all
-filters; the run sees 12.00B (1934--39 twice, nothing else repeated); German fills its 25\,\% cap in every
-period. \textbf{Examples} (held-out 1938
+a manifest). \textbf{Statistics:} 236.3M documents ingested, 14.4B words after deduplication, 93\,\% of them pass the
+OCR gates, 22.4B tokens after all filters; the run sees 12.00B (1934--39 twice, nothing else repeated). \textbf{Examples} (held-out 1938
 advertisements): \emph{``DODGE 1936 de luxe rumble seat coupe. This car offers not only Dodge's famed performance''}
-(OCR lexicon hit rate 0.99; the model needs 0.80 bpb) and \emph{``Are you Run Down, Nervous \ldots{} Asfsf1g or Swollen
+(OCR hit rate 0.99; 0.80 bpb) and \emph{``Are you Run Down, Nervous \ldots{} Asfsf1g or Swollen
 Joints7 \ldots{} 6FHqas9A Ruify Eyeslds''} (0.80; 1.76 bpb): OCR quality alone doubles the cost of a text.
 
 \begin{table}[!h]
@@ -157,7 +155,7 @@ tokenizer, batch and schedule are the Transformer's, the learning rate the best 
 \textbf{Kneser--Ney 5-gram} (KenLM \citep{heafield2011}, unpruned) on the first 1B tokens is the non-neural floor.
 The GRU is the best baseline; the Transformer's Val bpb is 23\,\% lower.
 
-\begin{table}[!h]
+\begin{table}[!htb]
 \centering\footnotesize\setlength{\tabcolsep}{3.5pt}
 \caption{Models, best first. Val: English bpb $\le$ cutoff (not run for the 5-gram). Gap: OCR-adjusted bpb
 1940--55 $-$ 1930--38. CAQA: answer bpb with passage (gain over question only).}
@@ -194,7 +192,7 @@ resolved after 1939-09-01 (half true), each a pair of period-English continuatio
 is the likelihood share of the ``yes'' side, scored by Brier score \citep{brier1950} and AUC. Sanity check: answers
 of ChroniclingAmericaQA \citep{piryani2024} with and without their passage.
 
-\begin{table}[!h]
+\begin{table}[!htb]
 \centering\footnotesize\setlength{\tabcolsep}{3pt}
 \caption{Results of the Transformer on never-seen text (95\,\% CIs over items).}
 \label{tab:results}
@@ -223,7 +221,7 @@ its term's mean gap; a true and a false RQ3 proposition; a QA item. The model wr
 events before mid-1939; the GRU, given the same prompts, loops (``\emph{The German government has been asked to
 resign from the German government}'').
 
-\begin{table}[!h]
+\begin{table}[!htb]
 \centering\footnotesize\setlength{\tabcolsep}{3pt}
 \caption{Outputs of the untuned Transformer (my reading in italics).}
 \label{tab:qual}

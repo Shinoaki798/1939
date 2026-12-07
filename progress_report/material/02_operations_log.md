@@ -556,3 +556,11 @@ Machines: **5080** = remote RTX 5080 box (Windows 11 + WSL2, SSH alias `gpu`, re
   to Ethics. Cut for space: the fine-tuned copy's sentence, the RQ1 per-byte rows of Table 4 (now in the Discussion
   with CIs), a few clauses. Main text 4 pages, references from page 5; public PDF without name, student number,
   e-mail (checked), submission PDF with them.
+- 2026-12-07: the user uploaded the course's final-report `template.tex` and `aps360.sty`. The style file is
+  byte-identical to the `APS360.sty` used by the proposal, progress and final reports (sha256 964c020de86b...). The
+  template has its own `Illustration` section (as the proposal had); the final report had Figure 1 inside the
+  Introduction, so `\section*{Illustration}` was added and "Background and Related Work" renamed to the template's
+  "Background \& Related Work"; `\vspace{-0.5in}` after the title as in the template. To stay at 4 pages: tables 3-5
+  may float to the top or bottom of a page, section headings 0.15em tighter, and a few clauses shorter (the RQ1
+  example list, one Background clause, the German-cap clause now only in Table 2, the example's OCR note). Main text 4
+  pages, references from page 5; public PDF without name, student number, e-mail (checked), submission PDF with them.
