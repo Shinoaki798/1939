@@ -538,3 +538,21 @@ Machines: **5080** = remote RTX 5080 box (Windows 11 + WSL2, SSH alias `gpu`, re
   Public build `final_report.pdf` without name, student number or e-mail (checked by text extraction);
   `final_report_submission.pdf` (gitignored) with them. 11 references added to `docs/references.bib` (Transformer,
   GPT-2, RoPE, SwiGLU, LSTM, GRU, KenLM, MinHash, AdamW, BPE, Brier).
+- 2026-12-07: final report checked again against the rubric and both earlier feedbacks (user: "don't repeat the
+  errors of the first two reports"). The proposal feedback was re-read on Quercus in full (only a summary had been
+  logged): Background -0.5 "several works share a single compressed clause ... give each key work its own sentence and
+  one clause tying it to your design"; Data -0.5 "report approximate raw and post-filter token counts per source and
+  language"; Illustration -0.5 small, crowded figure text with one label running into another. The 12-03 draft had
+  repeated the first two. Changes in `final_report/final_report.tex`: Background rewritten (one sentence per key work
+  and what this project takes or does differently); per-source table restored (words after dedup, share kept by the
+  OCR gates, tokens seen per period; the progress report's Table 2) and 22.4B tokens left after all filters (sum of
+  `reports/audit_v1.md` section 8) stated against the 12.00B seen; Figure 3b labels "compound" / "new sense" no longer
+  touch (panel widened; `make_results.py` now fails on tick labels closer than 4 pt, a legend within 3 pt of a panel
+  title, or text outside the figure); the 5-gram's missing Val bpb explained; RQ1 and RQ3 say why OCR cancels (same
+  sentence / same context: the progress-report TA's request); baselines and initialisation made reproducible (zero
+  state per row, full backprop, forget-gate bias 1, KenLM unpruned, N(0, 0.02^2) with output projections / sqrt(48),
+  no dropout); qualitative selection rules stated; "the pre-registered criterion (C2 smallest)" named in place of
+  "criterion 1"; "20 sources" corrected to 41 (`reports/audit_v1.md` section 1); private people in the papers added
+  to Ethics. Cut for space: the fine-tuned copy's sentence, the RQ1 per-byte rows of Table 4 (now in the Discussion
+  with CIs), a few clauses. Main text 4 pages, references from page 5; public PDF without name, student number,
+  e-mail (checked), submission PDF with them.

@@ -142,3 +142,7 @@ Each entry: problem → cause → fix → effect. Material for the "challenges" 
     reused `crosslingual.hits` / `passage`, which ignore case, so "poles to a stake" (a surveyor's unit) counted as
     "Poles". -> Both functions take `ignore_case` (default unchanged, so the cross-lingual check is untouched); the RQ3
     builder matches case-sensitively; rebuilt before freezing.
+35. **The final-report draft repeated two proposal deductions** (found 2026-12-07): the proposal feedback had been
+    logged only as a summary ("Background -0.5", "Data -0.5: per-source counts"), so the 12-03 draft again packed
+    three related works into one clause each and dropped the per-source table the progress report had. -> Full
+    feedback text read on Quercus and checked item by item; both fixed. Lesson: log graders' feedback verbatim.

@@ -30,7 +30,7 @@ plt.rcParams.update({"font.family": "serif", "font.serif": ["Times New Roman", "
                      "axes.spines.top": False, "axes.spines.right": False, "pdf.fonttype": 42,
                      "axes.titlesize": 8.5, "axes.titleweight": "bold", "xtick.major.size": 2.5,
                      "ytick.major.size": 2.5, "axes.linewidth": 0.6})
-fig, (a, b) = plt.subplots(1, 2, figsize=(5.5, 1.95), gridspec_kw={"width_ratios": [1.55, 1], "wspace": 0.22})
+fig, (a, b) = plt.subplots(1, 2, figsize=(5.5, 1.8), gridspec_kw={"width_ratios": [1.12, 1], "wspace": 0.25})
 
 for run, label, color in RUNS:
     en = json.loads((REPO / "reports" / "ocr_covariate" / f"{run}.json").read_text(encoding="utf-8"))["en"]
@@ -69,7 +69,35 @@ b.grid(axis="y", color=GRID, lw=0.6)
 handles, labels = a.get_legend_handles_labels()
 fig.legend(handles, labels, loc="upper center", ncol=6, frameon=False, fontsize=8, handlelength=1.5,
            columnspacing=1.0, bbox_to_anchor=(0.52, 1.0))
-fig.subplots_adjust(left=0.075, right=0.995, bottom=0.25, top=0.80)
+fig.subplots_adjust(left=0.085, right=0.995, bottom=0.25, top=0.775)
+
+# The proposal's figure lost marks for labels running into each other: fail if any two tick labels of panel (b)
+# overlap (with 4 pt to spare) or any text leaves the figure.
+fig.canvas.draw()
+r = fig.canvas.get_renderer()
+boxes = [t.get_window_extent(r) for t in b.get_xticklabels()]
+gaps = [boxes[i + 1].x0 - boxes[i].x1 for i in range(len(boxes) - 1)]
+pad = 4 / 72 * fig.dpi
+problems = [f"tick labels {i + 1}/{i + 2} gap {g * 72 / fig.dpi:.1f} pt" for i, g in enumerate(gaps) if g < pad]
+leg = fig.legends[0].get_window_extent(r)
+for ax in (a, b):
+    g = (leg.y0 - ax.title.get_window_extent(r).y1) * 72 / fig.dpi
+    if g < 3:
+        problems.append(f"legend {g:.1f} pt above the title {ax.get_title()!r}")
+W, H = fig.get_size_inches() * fig.dpi
+hidden = set()
+for ax in (a, b):                                    # tick labels outside the axis limits are never drawn
+    for axis, lim in ((ax.xaxis, ax.get_xlim()), (ax.yaxis, ax.get_ylim())):
+        for tick in axis.get_major_ticks():
+            if not min(lim) <= tick.get_loc() <= max(lim):
+                hidden.update({id(tick.label1), id(tick.label2)})
+for t in fig.findobj(matplotlib.text.Text):
+    if t.get_text() and t.get_visible() and id(t) not in hidden:
+        e = t.get_window_extent(r)
+        if e.x0 < 0 or e.y0 < 0 or e.x1 > W or e.y1 > H:
+            problems.append(f"text outside the figure: {t.get_text()!r}")
+assert not problems, "; ".join(problems)
+print("tick-label gaps (pt):", [round(g * 72 / fig.dpi, 1) for g in gaps])
 for ext in ("pdf", "png"):
     fig.savefig(OUT / f"results.{ext}", dpi=220)
 print("wrote", OUT / "results.pdf")
